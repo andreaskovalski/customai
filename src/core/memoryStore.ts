@@ -33,6 +33,7 @@ export function createMemoryStore(storePath: string = 'memorystore.json'): Memor
   }
 
   function persist(data: MemoryStoreData): void {
+    fs.mkdirSync(path.dirname(filePath), { recursive: true });
     fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
   }
 

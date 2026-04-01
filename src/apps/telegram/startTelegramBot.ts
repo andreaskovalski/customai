@@ -1,39 +1,58 @@
+import fs from 'fs';
+import path from 'path';
 import TelegramBot from 'node-telegram-bot-api';
 
 import { createContextStore } from '../../core/contextStore';
 import { createLLMClient } from '../../core/llmClient';
-import { loadTelegramConfig } from './config';
+import { loadTelegramBotsConfig, TelegramBotRuntimeConfig } from './config';
 import { createMessageHandler } from './messageHandler';
 import { createTextStore, createMemoryStore, CachedFile, UserFileCache, LastMessageCache } from './types';
 
-export function startTelegramBot(): TelegramBot {
-  const config = loadTelegramConfig();
+export interface StartedTelegramBot {
+  id: string;
+  purpose: string;
+  scopeKey: string;
+  bot: TelegramBot;
+}
+
+function ensureParentDir(filePath: string): void {
+  const dir = path.dirname(path.resolve(process.cwd(), filePath));
+  fs.mkdirSync(dir, { recursive: true });
+}
+
+export function startTelegramBotInstance(config: TelegramBotRuntimeConfig): StartedTelegramBot {
+  ensureParentDir(config.contextFile);
+  ensureParentDir(config.textStoreFile);
+  ensureParentDir(config.memoryStoreFile);
 
   const contextStore = createContextStore({
-    contextFile: process.env.CONTEXT_FILE || 'context.json',
+    contextFile: config.contextFile,
     fallbackContext: {
       traits: { name: 'CustomAI', character: 'утилитарный инструмент', style: 'без лишних слов' },
-      mission: '',
+      mission: config.purpose,
       logs: []
     }
   });
 
   const llmClient = createLLMClient({
-    engine: (process.env.LLM_ENGINE || 'mistral').toLowerCase(),
-    maxTokens: parseInt(process.env.MAX_TOKENS || '500', 10),
-    timeout: config.timeout
+    engine: config.llm.engine,
+    maxTokens: config.llm.maxTokens,
+    timeout: config.llm.timeout
   });
 
-  const textStore   = createTextStore(process.env.TEXT_STORE_FILE || 'textstore.json');
-  const memoryStore = createMemoryStore(process.env.MEMORY_STORE_FILE || 'memorystore.json');
+  const textStore = createTextStore(config.textStoreFile);
+  const memoryStore = createMemoryStore(config.memoryStoreFile);
 
-  const userFileCache: UserFileCache    = {} as Record<number, CachedFile>;
+  const userFileCache: UserFileCache = {} as Record<string, CachedFile>;
   const lastMessageCache: LastMessageCache = {};
 
   const bot = new TelegramBot(config.token, { polling: true });
 
   const handler = createMessageHandler({
     bot,
+    botId: config.id,
+    purpose: config.purpose,
+    scopeKey: config.scopeKey,
     contextStore,
     llmClient,
     textStore,
@@ -48,5 +67,15 @@ export function startTelegramBot(): TelegramBot {
   });
 
   bot.on('message', handler);
-  return bot;
+  return {
+    id: config.id,
+    purpose: config.purpose,
+    scopeKey: config.scopeKey,
+    bot
+  };
+}
+
+export function startTelegramBots(): StartedTelegramBot[] {
+  const configs = loadTelegramBotsConfig();
+  return configs.map((cfg) => startTelegramBotInstance(cfg));
 }

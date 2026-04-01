@@ -10,10 +10,10 @@
 
 - `src/server.ts` — основной express-entrypoint веб-сервера.
 - `src/bot.ts` — основной entrypoint Telegram-бота.
+- `bots.config.json` — конфигурация нескольких Telegram-ботов (id/purpose/tokenEnv/LLM).
 - `chat.html` — фронтенд в стиле Threads (лента сообщений, аватары, composer, кнопки "Скачать лог" и "Очистить контекст").
 - `context.json` — файл с личностью CustomAI и логами диалогов.
 - `.env` — шаблон файла для переменных окружения (ключи и настройки). Не храните сюда реальные ключи в публичных репозиториях.
-- `test-client.js` — простой Node.js скрипт для тестирования endpoint `/chat`.
 - `package.json` — скрипты: `start`, `dev`.
 
 ---
@@ -111,13 +111,39 @@ curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" 
 
 ---
 
-## Тестирование (Node)
+## Multi-bot режим (Telegram)
 
-Есть `test-client.js` — простой скрипт, который отправляет сообщение и печатает ответ:
+Теперь `npm run start:bot` поднимает один или несколько ботов:
+
+- Если есть `bots.config.json`, запускаются все боты из массива `bots`.
+- Если файла нет, используется legacy-режим с `TELEGRAM_BOT_TOKEN`.
+
+Для каждого бота создается изолированное хранилище в `.runtime/bots/<botId>__<purpose>/`:
+
+- `context.json`
+- `textstore.json`
+- `memorystore.json`
+
+Токены лучше хранить только в `.env`, а в `bots.config.json` указывать `tokenEnv`.
+
+Назначение (`purpose`) влияет на системные инструкции бота:
+
+- `assistant` — универсальный режим
+- `support` — режим поддержки (диагностика + шаги)
+- `analysis` — аналитический режим (выводы/риски/рекомендации)
+
+Можно добавить свои значения `purpose`; для неизвестных значений используется поведение `assistant`.
+
+### Миграция legacy stores
+
+Если нужно перенести существующие root-файлы (`context.json`, `textstore.json`, `memorystore.json`) в scoped runtime без удаления оригиналов:
 
 ```powershell
-node test-client.js
+npm run migrate:legacy:stores
 ```
+
+По умолчанию миграция идет в scope `default__assistant`.
+Можно указать другой scope через переменную `MIGRATE_SCOPE_KEY`.
 
 ---
 

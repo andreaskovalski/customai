@@ -1,0 +1,18 @@
+{
+  "bots": [
+    {
+      "id": "default",
+      "purpose": "assistant",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN",
+      "allowedUsers": [123456789],
+      "contextWindow": 8,
+      "timeout": 20000,
+      "defaultSearchCountry": "PL",
+      "llm": {
+        "engine": "mistral",
+        "maxTokens": 500,
+        "timeout": 20000
+      }
+    }
+  ]
+}

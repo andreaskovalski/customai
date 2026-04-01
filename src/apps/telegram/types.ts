@@ -17,8 +17,8 @@ export interface LastBotMessage {
   timestamp: number;
 }
 
-export type UserFileCache = Record<number, CachedFile>;
-export type LastMessageCache = Record<number, LastBotMessage>;
+export type UserFileCache = Record<string, CachedFile>;
+export type LastMessageCache = Record<string, LastBotMessage>;
 
 export type ContextStore = ReturnType<typeof createContextStore>;
 export type LLMClient = ReturnType<typeof createLLMClient>;
@@ -26,6 +26,9 @@ export type { TextStore, MemoryStore, MemoryEntry };
 
 export interface MessageHandlerDeps {
   bot: TelegramBot;
+  botId: string;
+  purpose: string;
+  scopeKey: string;
   contextStore: ContextStore;
   llmClient: LLMClient;
   textStore: TextStore;

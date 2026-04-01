@@ -19,18 +19,18 @@ function isAllowed(userId: number, allowedUsers: number[]): boolean {
 async function processSearch(
   deps: MessageHandlerDeps,
   chatId: number,
-  userId: number,
+  cacheKey: string,
   query: string,
   logMessage: string,
   memoryContext: string
 ): Promise<void> {
-  const { bot, llmClient, contextStore, defaultSearchCountry, timeout, contextWindow, lastMessageCache } = deps;
+  const { bot, llmClient, contextStore, defaultSearchCountry, timeout, contextWindow, purpose, lastMessageCache } = deps;
   await bot.sendChatAction(chatId, 'typing');
   const searchResults = await searchBrave(query, { country: defaultSearchCountry, timeout });
   const searchPrompt = TELEGRAM_PROMPTS.SEARCH(query, searchResults);
-  const answer = await llmClient.callLLM(buildBotMessages(contextStore, searchPrompt, contextWindow, memoryContext));
+  const answer = await llmClient.callLLM(buildBotMessages(contextStore, searchPrompt, contextWindow, purpose, memoryContext));
   contextStore.appendConversation(logMessage, answer);
-  lastMessageCache[userId] = { userMessage: query, botResponse: answer, timestamp: Date.now() };
+  lastMessageCache[cacheKey] = { userMessage: query, botResponse: answer, timestamp: Date.now() };
   await sendStructuredText(bot, chatId, answer);
 }
 
@@ -42,13 +42,15 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
   return async function onMessage(msg: TelegramBot.Message): Promise<void> {
     const {
       bot, contextStore, llmClient, textStore, memoryStore,
-      userFileCache, lastMessageCache, allowedUsers,
+      userFileCache, lastMessageCache, allowedUsers, scopeKey, purpose,
       contextWindow, timeout, fileCacheTtlMs
     } = deps;
 
     const userId = msg.from?.id;
     const chatId = msg.chat?.id;
     if (!userId || !chatId) return;
+
+    const cacheKey = `${scopeKey}:${userId}`;
 
     if (!isAllowed(userId, allowedUsers)) {
       await bot.sendMessage(chatId, TELEGRAM_MESSAGES.ACCESS_DENIED);
@@ -95,7 +97,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
     // ── Долговременная память ─────────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.BUTTON_REMEMBER || msg.text === TELEGRAM_UI.CMD_REMEMBER) {
-      const last = lastMessageCache[userId];
+      const last = lastMessageCache[cacheKey];
       if (!last) {
         await bot.sendMessage(chatId, TELEGRAM_MESSAGES.MEMORY_NOTHING_TO_SAVE);
         return;
@@ -137,7 +139,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       const query = (msg.text || '').trim();
       if (!query) { await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SEARCH_EMPTY); return; }
       try {
-        await processSearch(deps, chatId, userId, query, TELEGRAM_UI.LOG_SEARCH(query), memoryContext);
+          await processSearch(deps, chatId, cacheKey, query, TELEGRAM_UI.LOG_SEARCH(query), memoryContext);
       } catch (err) {
         console.error('Search error:', err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR);
         await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SEARCH_ERROR);
@@ -149,7 +151,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       const query = msg.text.slice(TELEGRAM_UI.CMD_SEARCH_PREFIX.length).trim();
       if (!query) { await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SEARCH_USAGE); return; }
       try {
-        await processSearch(deps, chatId, userId, query, TELEGRAM_UI.LOG_SEARCH_COMMAND(query), memoryContext);
+          await processSearch(deps, chatId, cacheKey, query, TELEGRAM_UI.LOG_SEARCH_COMMAND(query), memoryContext);
       } catch (err) {
         console.error('Search error:', err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR);
         await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SEARCH_ERROR);
@@ -177,7 +179,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
 
         contextStore.appendLog({ role: 'user', message: `[photo:${savedName}]`, file: savedName, textStoreId: storeId });
 
-        userFileCache[userId] = { fileName: savedName, textStoreId: storeId, timestamp: Date.now() };
+        userFileCache[cacheKey] = { fileName: savedName, textStoreId: storeId, timestamp: Date.now() };
 
         const resultMsg = recognizedText.length > 0
           ? TELEGRAM_MESSAGES.PHOTO_RECOGNIZED(recognizedText)
@@ -211,7 +213,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
 
         contextStore.appendLog({ role: 'user', message: `[file:${savedName}]`, file: savedName, textStoreId: storeId });
 
-        userFileCache[userId] = { fileName: savedName, textStoreId: storeId, timestamp: Date.now() };
+        userFileCache[cacheKey] = { fileName: savedName, textStoreId: storeId, timestamp: Date.now() };
 
         await bot.sendMessage(chatId, TELEGRAM_MESSAGES.PDF_READY(extractedText.length));
       } catch (err) {
@@ -230,33 +232,33 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
     }
 
     try {
-      const cachedFile = userFileCache[userId];
+      const cachedFile = userFileCache[cacheKey];
       const isFreshCache = cachedFile && (Date.now() - cachedFile.timestamp) < fileCacheTtlMs;
 
       if (isFreshCache) {
         const entry = textStore.get(cachedFile.textStoreId);
         if (!entry) {
           await bot.sendMessage(chatId, TELEGRAM_MESSAGES.TEXT_NOT_FOUND);
-          delete userFileCache[userId];
+          delete userFileCache[cacheKey];
           return;
         }
 
         await bot.sendChatAction(chatId, 'typing');
         const taskPrompt = TELEGRAM_PROMPTS.TASK_FROM_FILE(entry.text, userMessage);
-        const answer = await llmClient.callLLM(buildBotMessages(contextStore, taskPrompt, contextWindow, memoryContext));
+        const answer = await llmClient.callLLM(buildBotMessages(contextStore, taskPrompt, contextWindow, purpose, memoryContext));
         contextStore.appendConversation(TELEGRAM_UI.LOG_TASK(userMessage), answer, {
           related_file: cachedFile.fileName,
           textStoreId: cachedFile.textStoreId
         });
 
-        lastMessageCache[userId] = { userMessage, botResponse: answer, timestamp: Date.now() };
+        lastMessageCache[cacheKey] = { userMessage, botResponse: answer, timestamp: Date.now() };
         await sendStructuredText(bot, chatId, answer);
         return;
       }
 
       // Обычный диалог
-      const answer = await askLLM(llmClient, contextStore, userMessage, contextWindow, memoryContext);
-      lastMessageCache[userId] = { userMessage, botResponse: answer, timestamp: Date.now() };
+      const answer = await askLLM(llmClient, contextStore, userMessage, contextWindow, purpose, memoryContext);
+      lastMessageCache[cacheKey] = { userMessage, botResponse: answer, timestamp: Date.now() };
       await sendStructuredText(bot, chatId, answer);
     } catch (err) {
       console.error('Bot error:', err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR);

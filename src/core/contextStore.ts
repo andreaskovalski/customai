@@ -1,4 +1,5 @@
 import fs from 'fs';
+import path from 'path';
 import { ContextLogEntry, CustomAIContext } from './types';
 
 interface ContextStoreOptions {
@@ -14,11 +15,16 @@ const defaultFallbackContext: CustomAIContext = {
 
 export function createContextStore(options: ContextStoreOptions = {}) {
   const contextFile = options.contextFile || 'context.json';
+  const contextFilePath = path.resolve(process.cwd(), contextFile);
   const fallbackContext = options.fallbackContext || defaultFallbackContext;
+
+  function ensureParentDir(): void {
+    fs.mkdirSync(path.dirname(contextFilePath), { recursive: true });
+  }
 
   let context: CustomAIContext;
   try {
-    context = JSON.parse(fs.readFileSync(contextFile, 'utf-8')) as CustomAIContext;
+    context = JSON.parse(fs.readFileSync(contextFilePath, 'utf-8')) as CustomAIContext;
   } catch {
     context = { ...fallbackContext, logs: Array.isArray(fallbackContext.logs) ? [...fallbackContext.logs] : [] };
   }
@@ -32,7 +38,8 @@ export function createContextStore(options: ContextStoreOptions = {}) {
   }
 
   function save(): void {
-    fs.writeFileSync(contextFile, JSON.stringify(context, null, 2));
+    ensureParentDir();
+    fs.writeFileSync(contextFilePath, JSON.stringify(context, null, 2));
   }
 
   function clearLogs(): void {

@@ -37,6 +37,7 @@ export function createTextStore(storePath: string = 'textstore.json'): TextStore
   }
 
   function persist(data: TextStoreData): void {
+    fs.mkdirSync(path.dirname(filePath), { recursive: true });
     fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
   }
 

@@ -140,6 +140,26 @@ export const TELEGRAM_PROMPTS = {
   ),
 } as const;
 
+const TELEGRAM_PURPOSE_RULES: Record<string, string> = {
+  assistant:
+    '- Режим: универсальный ассистент.\n' +
+    '- Дай прямой практичный ответ, если нужно — короткий пошаговый план.\n' +
+    '- Уточняющие вопросы задавай только при реальной нехватке данных.',
+  support:
+    '- Режим: поддержка пользователей.\n' +
+    '- Сначала дай решение/проверки, затем кратко объясни причину проблемы.\n' +
+    '- Если это баг, предложи минимальный воспроизводимый сценарий.',
+  analysis:
+    '- Режим: аналитик.\n' +
+    '- Структурируй вывод в виде: выводы -> риски -> рекомендации.\n' +
+    '- Явно отмечай допущения и границы достоверности данных.'
+};
+
+export function getTelegramPurposeRules(purpose: string): string {
+  const normalized = purpose.trim().toLowerCase();
+  return TELEGRAM_PURPOSE_RULES[normalized] || TELEGRAM_PURPOSE_RULES.assistant;
+}
+
 export const WEB_PROMPTS = {
   SYSTEM: (contextSnippet: string, mission: string): string => {
     const currentDate = new Date().toLocaleDateString('ru-RU');
