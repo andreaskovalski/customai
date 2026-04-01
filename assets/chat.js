@@ -117,7 +117,7 @@ class ChatApp {
         }
     }
     async clearContext() {
-        if (!confirm('Очистить контекст и логи Мира?'))
+        if (!confirm('Очистить контекст и логи Custom AI?'))
             return;
         try {
             const r = await fetch('/clear', { method: 'POST' });
@@ -312,7 +312,7 @@ class ChatApp {
         const bubbleWrap = document.createElement('div');
         const meta = document.createElement('div');
         meta.className = 'meta';
-        meta.textContent = (role === 'user' ? 'Вы' : 'Мира') + ' • ' + formatTime(time);
+        meta.textContent = (role === 'user' ? 'Вы' : 'Custom AI') + ' • ' + formatTime(time);
         const bubble = document.createElement('div');
         bubble.className = 'bubble ' + (role === 'user' ? 'user' : '');
         bubble.innerHTML = escapeHtml(text).replace(/\n/g, '<br>');

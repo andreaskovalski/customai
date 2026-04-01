@@ -1,12 +1,12 @@
 import fs from 'fs';
-import { ContextLogEntry, MiraContext } from './types';
+import { ContextLogEntry, CustomAIContext } from './types';
 
 interface ContextStoreOptions {
   contextFile?: string;
-  fallbackContext?: MiraContext;
+  fallbackContext?: CustomAIContext;
 }
 
-const defaultFallbackContext: MiraContext = {
+const defaultFallbackContext: CustomAIContext = {
   traits: { name: 'CustomAI', character: 'утилитарный инструмент', style: 'без лишних слов' },
   mission: '',
   logs: []
@@ -16,9 +16,9 @@ export function createContextStore(options: ContextStoreOptions = {}) {
   const contextFile = options.contextFile || 'context.json';
   const fallbackContext = options.fallbackContext || defaultFallbackContext;
 
-  let context: MiraContext;
+  let context: CustomAIContext;
   try {
-    context = JSON.parse(fs.readFileSync(contextFile, 'utf-8')) as MiraContext;
+    context = JSON.parse(fs.readFileSync(contextFile, 'utf-8')) as CustomAIContext;
   } catch {
     context = { ...fallbackContext, logs: Array.isArray(fallbackContext.logs) ? [...fallbackContext.logs] : [] };
   }
@@ -27,7 +27,7 @@ export function createContextStore(options: ContextStoreOptions = {}) {
     if (!Array.isArray(context.logs)) context.logs = [];
   }
 
-  function getContext(): MiraContext {
+  function getContext(): CustomAIContext {
     return context;
   }
 

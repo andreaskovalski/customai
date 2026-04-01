@@ -77,7 +77,7 @@ npm start
 2. Введите сообщение в поле ввода и нажмите "Отправить" или Enter.
 3. Ответ от CustomAI появится в ленте.
 4. Кнопка "Скачать лог" скачивает текущий `context.json`.
-5. Кнопка "Очистить контекст" удалит логи (`miraContext.logs`) и перезапишет `context.json`.
+5. Кнопка "Очистить контекст" удалит логи (`context.logs`) и перезапишет `context.json`.
 
 ---
 
@@ -97,7 +97,7 @@ Invoke-WebRequest -Uri http://localhost:3000/chat -Method POST -Headers @{ 'Cont
 Или с `curl.exe`:
 
 ```powershell
-curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" -d '{"message":"Привет, Мира!"}'
+curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" -d '{"message":"Привет, Custom AI!"}'
 ```
 
 ---

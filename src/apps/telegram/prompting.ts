@@ -1,5 +1,5 @@
 import { buildMessages } from '../../core/messages';
-import { MiraContext } from '../../core/types';
+import { CustomAIContext } from '../../core/types';
 import { MemoryEntry } from '../../core/memoryStore';
 import { TELEGRAM_PROMPTS } from '../../config/prompts';
 import { ContextStore, LLMClient } from './types';
@@ -17,7 +17,7 @@ export function formatMemoryContext(entries: MemoryEntry[], maxEntries = 10): st
     .join('\n');
 }
 
-export function createSystemPrompt(context: MiraContext, memoryContext?: string): string {
+export function createSystemPrompt(context: CustomAIContext, memoryContext?: string): string {
   const contextSnippet = context?.traits
     ? `Name: ${context.traits.name}; Traits: ${context.traits.character}`
     : '';

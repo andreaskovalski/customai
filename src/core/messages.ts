@@ -1,7 +1,7 @@
-import { ChatMessage, MiraContext } from './types';
+import { ChatMessage, CustomAIContext } from './types';
 
 interface BuildMessagesOptions {
-  context?: MiraContext;
+  context?: CustomAIContext;
   userMessage?: string;
   windowSize?: number;
   systemPrompt?: string;

@@ -8,14 +8,14 @@ export interface ContextLogEntry {
   [key: string]: unknown;
 }
 
-export interface MiraTraits {
+export interface CustomAITraits {
   name?: string;
   character?: string;
   style?: string;
 }
 
-export interface MiraContext {
-  traits?: MiraTraits;
+export interface CustomAIContext {
+  traits?: CustomAITraits;
   mission?: string;
   logs: ContextLogEntry[];
 }

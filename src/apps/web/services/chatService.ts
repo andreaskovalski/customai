@@ -1,13 +1,13 @@
 import { buildMessages } from '../../../core/messages';
 import { createLLMClient } from '../../../core/llmClient';
 import { createContextStore } from '../../../core/contextStore';
-import { MiraContext } from '../../../core/types';
+import { CustomAIContext } from '../../../core/types';
 import { WEB_PROMPTS } from '../../../config/prompts';
 
 export type ContextStore = ReturnType<typeof createContextStore>;
 export type LLMClient = ReturnType<typeof createLLMClient>;
 
-export function createSystemPrompt(context: MiraContext): string {
+export function createSystemPrompt(context: CustomAIContext): string {
   const contextSnippet = context?.traits
     ? `Name: ${context.traits.name}; Traits: ${context.traits.character}`
     : '';
