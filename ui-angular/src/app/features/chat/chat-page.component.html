@@ -1,0 +1,69 @@
+<ng-container *ngIf="facade.vm$ | async as vm">
+  <div class="app-shell">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <div class="title">Custom AI</div>
+          <div class="subtitle">Angular UI</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <label class="field">
+          <span>Purpose</span>
+          <select [ngModel]="vm.selectedPurpose" (ngModelChange)="onPurposeChange($event)">
+            <option value="assistant">assistant</option>
+            <option value="support">support</option>
+            <option value="analysis">analysis</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Model</span>
+          <select [ngModel]="vm.selectedEngine" (ngModelChange)="onEngineChange($event)" [disabled]="!vm.models.length">
+            <option *ngFor="let model of vm.models" [value]="model.engine">{{ model.label }}</option>
+          </select>
+        </label>
+
+        <button class="btn" type="button" (click)="downloadContext(vm.selectedPurpose)">Скачать лог</button>
+        <button class="btn" type="button" (click)="clearContext()" [disabled]="vm.isBusy">Очистить контекст</button>
+      </div>
+    </header>
+
+    <main class="feed">
+      <div *ngIf="!vm.messages.length" class="empty">Отправьте сообщение, чтобы начать диалог.</div>
+
+      <article *ngFor="let item of vm.messages" class="post" [class.user]="item.role === 'user'">
+        <div class="avatar">{{ item.role === 'user' ? 'Я' : 'C' }}</div>
+        <div class="bubble-wrap">
+          <div class="meta">{{ item.role === 'user' ? 'Вы' : 'Custom AI' }} • {{ formatTime(item.time) }}</div>
+          <div class="bubble">{{ item.text }}</div>
+        </div>
+      </article>
+    </main>
+
+    <section class="upload" *ngIf="vm.activeUpload">
+      <span>Файл: {{ vm.activeUpload.fileName }} ({{ vm.activeUpload.chars }} символов)</span>
+      <button class="btn ghost" type="button" (click)="removeUpload()">Убрать файл</button>
+    </section>
+
+    <footer class="composer">
+      <input #fileInput type="file" hidden accept=".txt,.md,.csv,.json,.log,.pdf,image/*" (change)="onFileSelected($event)">
+      <button class="btn" type="button" (click)="fileInput.click()" [disabled]="vm.isBusy">Файл</button>
+
+      <input
+        class="input"
+        type="text"
+        [(ngModel)]="inputText"
+        (keydown)="onEnter($event)"
+        [disabled]="vm.isBusy"
+        placeholder="Напишите сообщение..."
+        autocomplete="off"
+      >
+
+      <button class="btn" type="button" (click)="sendMessage()" [disabled]="vm.isBusy || !inputText.trim()">Отправить</button>
+      <div class="loader" *ngIf="vm.isBusy" aria-label="loading"></div>
+    </footer>
+  </div>
+</ng-container>

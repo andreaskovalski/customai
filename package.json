@@ -6,8 +6,10 @@
   "scripts": {
     "start": "tsx src/server.ts",
     "start:bot": "tsx src/bot.ts",
-    "start:all": "concurrently -n web,bot -c cyan,green \"npm run start\" \"npm run start:bot\"",
-    "dev": "npm start & start http://localhost:3000/chat.html",
+    "start:app:bot": "npm run ui:build && concurrently -n web,bot -c cyan,green \"npm run start\" \"npm run start:bot\"",
+    "dev": "npm start & start http://localhost:3000/",
+    "ui:dev": "npm --prefix ui-angular run start",
+    "ui:build": "npm --prefix ui-angular run build",
     "build": "tsc -p tsconfig.json && npm run build:web:client",
     "build:web:client": "tsc -p tsconfig.webclient.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
