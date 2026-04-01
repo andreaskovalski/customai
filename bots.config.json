@@ -1,9 +1,9 @@
 {
   "bots": [
     {
-      "id": "default",
+      "id": "support",
       "purpose": "assistant",
-      "tokenEnv": "TELEGRAM_BOT_TOKEN",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN_SUPPORT",
       "allowedUsers": [123456789],
       "contextWindow": 8,
       "timeout": 20000,

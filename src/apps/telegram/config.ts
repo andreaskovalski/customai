@@ -2,22 +2,19 @@ import fs from 'fs';
 import path from 'path';
 import { buildScopeKey, resolveScopedStorePaths } from '../../core/runtimeScope';
 
-export interface TelegramConfig {
-  token: string;
-  allowedUsers: number[];
-  contextWindow: number;
-  timeout: number;
-  defaultSearchCountry: string;
-  fileCacheTtlMs: number;
-}
-
 export interface TelegramBotLLMConfig {
   engine: string;
   maxTokens: number;
   timeout: number;
 }
 
-export interface TelegramBotRuntimeConfig extends TelegramConfig {
+export interface TelegramBotRuntimeConfig {
+  token: string;
+  allowedUsers: number[];
+  contextWindow: number;
+  timeout: number;
+  defaultSearchCountry: string;
+  fileCacheTtlMs: number;
   id: string;
   purpose: string;
   scopeKey: string;
@@ -76,11 +73,13 @@ function parseAllowedUsers(input: number[] | string | undefined, fallback: numbe
   return fallback;
 }
 
-function loadBotsFile(env: NodeJS.ProcessEnv): TelegramBotsFileConfig | null {
+function loadBotsFile(env: NodeJS.ProcessEnv): TelegramBotsFileConfig {
   const configPath = env.TELEGRAM_BOTS_CONFIG_FILE || BOTS_CONFIG_FILE;
   const absolute = path.resolve(process.cwd(), configPath);
 
-  if (!fs.existsSync(absolute)) return null;
+  if (!fs.existsSync(absolute)) {
+    throw new Error(`Telegram bots config not found: ${configPath}`);
+  }
   const data = JSON.parse(fs.readFileSync(absolute, 'utf-8')) as TelegramBotsFileConfig;
   if (!Array.isArray(data.bots)) throw new Error('Invalid bots config: "bots" must be an array');
   return data;
@@ -101,21 +100,6 @@ function parseCommonDefaults(env: NodeJS.ProcessEnv): TelegramCommonDefaults {
   };
 }
 
-function parseSingleConfig(env: NodeJS.ProcessEnv): TelegramConfig {
-  const defaults = parseCommonDefaults(env);
-  const token = env.TELEGRAM_BOT_TOKEN || '';
-  if (!token) throw new Error('TELEGRAM_BOT_TOKEN not set');
-
-  return {
-    token,
-    allowedUsers: defaults.allowedUsers,
-    contextWindow: defaults.contextWindow,
-    timeout: defaults.timeout,
-    defaultSearchCountry: defaults.defaultSearchCountry,
-    fileCacheTtlMs: defaults.fileCacheTtlMs
-  };
-}
-
 function validateBots(configs: TelegramBotRuntimeConfig[]): void {
   if (!configs.length) throw new Error('No Telegram bots configured');
 
@@ -129,40 +113,10 @@ function validateBots(configs: TelegramBotRuntimeConfig[]): void {
   }
 }
 
-export function loadTelegramConfig(env: NodeJS.ProcessEnv = process.env): TelegramConfig {
-  return parseSingleConfig(env);
-}
-
 export function loadTelegramBotsConfig(env: NodeJS.ProcessEnv = process.env): TelegramBotRuntimeConfig[] {
   const defaults = parseCommonDefaults(env);
   const botsFile = loadBotsFile(env);
-
-  // Backward-compatible mode for existing single-bot setup
-  if (!botsFile || botsFile.bots.length === 0) {
-    const fallbackId = env.TELEGRAM_BOT_ID || 'default';
-    const fallbackPurpose = env.TELEGRAM_BOT_PURPOSE || 'assistant';
-    const scopeKey = buildScopeKey(fallbackId, fallbackPurpose);
-    const scoped = resolveScopedStorePaths(scopeKey);
-    return [{
-      id: fallbackId,
-      purpose: fallbackPurpose,
-      scopeKey,
-      token: parseSingleConfig(env).token,
-      allowedUsers: defaults.allowedUsers,
-      contextWindow: defaults.contextWindow,
-      timeout: defaults.timeout,
-      defaultSearchCountry: defaults.defaultSearchCountry,
-      fileCacheTtlMs: defaults.fileCacheTtlMs,
-      contextFile: env.CONTEXT_FILE || scoped.contextFile,
-      textStoreFile: env.TEXT_STORE_FILE || scoped.textStoreFile,
-      memoryStoreFile: env.MEMORY_STORE_FILE || scoped.memoryStoreFile,
-      llm: {
-        engine: defaults.llmEngine,
-        maxTokens: defaults.maxTokens,
-        timeout: defaults.timeout
-      }
-    }];
-  }
+  if (botsFile.bots.length === 0) throw new Error('No Telegram bots in config file');
 
   const runtime = botsFile.bots.map((entry) => {
     const id = String(entry.id || '').trim();

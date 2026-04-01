@@ -115,8 +115,7 @@ curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" 
 
 Теперь `npm run start:bot` поднимает один или несколько ботов:
 
-- Если есть `bots.config.json`, запускаются все боты из массива `bots`.
-- Если файла нет, используется legacy-режим с `TELEGRAM_BOT_TOKEN`.
+- `bots.config.json` обязателен: запускаются все боты из массива `bots`.
 
 Для каждого бота создается изолированное хранилище в `.runtime/bots/<botId>__<purpose>/`:
 
@@ -148,17 +147,6 @@ curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" 
 ```powershell
 Invoke-WebRequest -Uri http://localhost:3000/chat -Method POST -Headers @{ 'Content-Type' = 'application/json' } -Body '{"purpose":"analysis","message":"сделай краткий анализ"}'
 ```
-
-### Миграция legacy stores
-
-Если нужно перенести существующие root-файлы (`context.json`, `textstore.json`, `memorystore.json`) в scoped runtime без удаления оригиналов:
-
-```powershell
-npm run migrate:legacy:stores
-```
-
-По умолчанию миграция идет в scope `default__assistant`.
-Можно указать другой scope через переменную `MIGRATE_SCOPE_KEY`.
 
 ---
 
