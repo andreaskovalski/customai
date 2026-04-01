@@ -1,0 +1,38 @@
+{
+  "name": "customai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "start:bot": "tsx src/bot.ts",
+    "start:all": "concurrently -n web,bot -c cyan,green \"npm run start\" \"npm run start:bot\"",
+    "dev": "npm start & start http://localhost:3000/chat.html",
+    "build": "tsc -p tsconfig.json && npm run build:web:client",
+    "build:web:client": "tsc -p tsconfig.webclient.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start:web:dist": "npm run build && node dist/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "node-telegram-bot-api": "^0.67.0",
+    "pdf-parse": "^2.4.5",
+    "pdf2pic": "^3.1.1",
+    "tesseract.js": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.1",
+    "@types/node-telegram-bot-api": "^0.64.10",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

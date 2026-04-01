@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log
+coverage/
+.vscode/
+.idea/
+.copilot-workflow/
+dist/
+uploads/
+*.log
+

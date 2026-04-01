@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI — чат</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="/assets/chat.css" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <div class="top">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <div class="title">CustomAI</div>
+          <div class="subtitle">AI-агент — накопление опыта</div>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <div class="actions">
+        <div class="model-picker">
+          <label class="model-label" for="modelSelect">Модель</label>
+          <select id="modelSelect" class="model-select" title="Выбор доступной модели"></select>
+        </div>
+        <button class="btn" id="downloadBtn">Скачать лог</button>
+        <button class="btn" id="clearBtn">Очистить контекст</button>
+      </div>
+    </div>
+
+    <div id="feed" class="feed">
+      <div class="empty" id="empty">Отправьте сообщение, чтобы начать диалог с Мирой</div>
+    </div>
+
+    <div id="uploadStatus" class="upload-status">
+      <span id="uploadBadge" class="badge"></span>
+      <button class="btn ghost" id="viewUploadBtn">Открыть текст</button>
+      <button class="btn ghost" id="downloadUploadBtn">Скачать текст</button>
+      <button class="btn ghost" id="removeUploadBtn">Убрать файл</button>
+    </div>
+
+    <div class="composer">
+      <input id="fileInput" type="file" style="display:none" accept=".txt,.md,.csv,.json,.log,.pdf,image/*">
+      <button class="btn" id="attachBtn" title="Загрузить файл">Файл</button>
+      <input id="messageInput" class="input" type="text" placeholder="Напишите сообщение..." autocomplete="off">
+      <button class="btn" id="sendBtn">Отправить</button>
+      <div id="loader" style="display:none" class="loading" title="Отправка"></div>
+    </div>
+  </div>
+
+  <div id="fileModal" class="modal" hidden>
+    <div class="modal-backdrop" id="fileModalBackdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="fileModalTitle">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <div class="title" id="fileModalTitle">Текст файла</div>
+          <div class="subtitle" id="fileMeta"></div>
+        </div>
+        <div class="modal-actions">
+          <input id="fileSearchInput" class="modal-search" type="text" placeholder="Поиск по тексту">
+          <span id="fileSearchMeta" class="subtitle modal-search-meta"></span>
+          <button class="btn ghost" id="prevMatchBtn">Назад</button>
+          <button class="btn ghost" id="nextMatchBtn">Дальше</button>
+          <button class="btn ghost" id="copyFileTextBtn">Копировать всё</button>
+          <button class="btn ghost" id="closeFileModalBtn">Закрыть</button>
+        </div>
+      </div>
+      <pre class="modal-content" id="fileContent"></pre>
+    </div>
+  </div>
+
+  <script defer src="/assets/chat.js"></script>
+</body>
+</html>
