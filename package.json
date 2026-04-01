@@ -11,8 +11,7 @@
     "build": "tsc -p tsconfig.json && npm run build:web:client",
     "build:web:client": "tsc -p tsconfig.webclient.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "start:web:dist": "npm run build && node dist/server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start:web:dist": "npm run build && node dist/server.js"
   },
   "keywords": [],
   "author": "",
