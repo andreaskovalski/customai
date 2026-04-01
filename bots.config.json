@@ -3,7 +3,7 @@
     {
       "id": "support",
       "purpose": "assistant",
-      "tokenEnv": "TELEGRAM_BOT_TOKEN_SUPPORT",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN",
       "allowedUsers": [123456789],
       "contextWindow": 8,
       "timeout": 20000,
