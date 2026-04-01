@@ -272,6 +272,52 @@ npm run start:bot
 npm run start:web:dist
 ```
 
+## Angular Dev Proxy
+
+Для разработки UI через Angular dev server теперь включен proxy на backend API.
+
+Что это дает:
+
+- запросы из UI на `/chat`, `/models`, `/upload`, `/context`, `/clear`, `/files/*` проксируются на `http://localhost:3000`,
+- не нужен отдельный CORS-workaround при локальной разработке.
+
+Запуск локальной разработки:
+
+```powershell
+# 1) backend
+npm start
+
+# 2) в отдельном терминале Angular UI
+npm run ui:dev
+```
+
+UI будет доступен по `http://localhost:4200`, API пойдет через proxy.
+
+## PM2 Startup (Production)
+
+Для автоперезапуска и восстановления после reboot добавлен `ecosystem.config.js`.
+
+Быстрый старт:
+
+```powershell
+npm run pm2:start
+pm2 status
+```
+
+Сохранить текущее состояние процессов:
+
+```powershell
+pm2 save
+```
+
+Включить автозапуск PM2 после перезагрузки:
+
+```powershell
+pm2 startup
+```
+
+После вывода команды от PM2 выполните ее в PowerShell и снова вызовите `pm2 save`.
+
 - Для пользователей: см. `USER_GUIDE.md`
 - Примеры промптов: см. `PROMPTS_EXAMPLES.md`
 
