@@ -10,8 +10,13 @@ import { askLLM, askLLMFromFile, ContextStore, LLMClient } from '../services/cha
 
 interface ApiRoutesDeps {
   app: Express;
-  contextStore: ContextStore;
-  textStore: TextStore;
+  defaultPurpose: string;
+  getScopeResources: (purpose?: string) => {
+    purpose: string;
+    scopeKey: string;
+    contextStore: ContextStore;
+    textStore: TextStore;
+  };
   defaultEngine: string;
   maxTokens: number;
   timeout: number;
@@ -22,6 +27,14 @@ interface UploadBody {
   fileName?: string;
   mimeType?: string;
   contentBase64?: string;
+  purpose?: string;
+}
+
+interface ChatBody {
+  message?: string;
+  textStoreId?: string;
+  engine?: string;
+  purpose?: string;
 }
 
 function getLowerExt(fileName: string): string {
@@ -76,11 +89,21 @@ function createClientForEngine(engine: string, maxTokens: number, timeout: numbe
   return createLLMClient({ engine, maxTokens, timeout });
 }
 
+function resolvePurpose(req: Request, defaultPurpose: string): string {
+  const bodyPurpose = typeof req.body?.purpose === 'string' ? req.body.purpose : '';
+  const queryPurpose = typeof req.query?.purpose === 'string' ? req.query.purpose : '';
+  const headerPurpose = String(req.header('x-customai-purpose') || '');
+  const resolved = String(bodyPurpose || queryPurpose || headerPurpose || defaultPurpose).trim().toLowerCase();
+  return resolved || defaultPurpose;
+}
+
 export function registerApiRoutes(deps: ApiRoutesDeps): void {
-  const { app, contextStore, textStore, defaultEngine, maxTokens, timeout, contextWindow } = deps;
+  const { app, defaultPurpose, getScopeResources, defaultEngine, maxTokens, timeout, contextWindow } = deps;
 
   app.get('/files/:textStoreId', (req: Request, res: Response) => {
     const textStoreId = String(req.params.textStoreId || '');
+    const purpose = resolvePurpose(req, defaultPurpose);
+    const { textStore, scopeKey } = getScopeResources(purpose);
     const entry = textStore.get(textStoreId);
 
     if (!entry) {
@@ -92,6 +115,8 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
       fileName: entry.fileName,
       source: entry.source,
       createdAt: entry.createdAt,
+      purpose,
+      scopeKey,
       chars: entry.text.length,
       text: entry.text
     });
@@ -99,6 +124,8 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
 
   app.post('/upload', async (req: Request, res: Response) => {
     const body = (req.body || {}) as UploadBody;
+    const purpose = resolvePurpose(req, defaultPurpose);
+    const { textStore, contextStore, scopeKey } = getScopeResources(purpose);
     const fileName = String(body.fileName || 'file.bin');
     const mimeType = String(body.mimeType || 'application/octet-stream').toLowerCase();
     const contentBase64 = String(body.contentBase64 || '');
@@ -148,6 +175,8 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
 
       return res.json({
         ok: true,
+        purpose,
+        scopeKey,
         textStoreId,
         fileName: savedName,
         chars: extractedText.length,
@@ -166,13 +195,16 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
   });
 
   app.post('/chat', async (req: Request, res: Response) => {
-    const userMessage = (req.body && req.body.message) ? String(req.body.message) : '';
+    const body = (req.body || {}) as ChatBody;
+    const purpose = resolvePurpose(req, defaultPurpose);
+    const { contextStore, textStore, scopeKey } = getScopeResources(purpose);
+    const userMessage = body.message ? String(body.message) : '';
     if (!userMessage) return res.status(400).json({ error: WEB_MESSAGES.CHAT_MESSAGE_EMPTY });
-    const textStoreId = req.body?.textStoreId ? String(req.body.textStoreId) : '';
+    const textStoreId = body.textStoreId ? String(body.textStoreId) : '';
 
     const availableModels = getAvailableModelOptions();
     const availableEngines = new Set(availableModels.map((m) => m.engine));
-    const requestedEngine = req.body?.engine ? String(req.body.engine).toLowerCase() : defaultEngine;
+    const requestedEngine = body.engine ? String(body.engine).toLowerCase() : defaultEngine;
     const activeEngine = availableEngines.has(requestedEngine) ? requestedEngine : defaultEngine;
 
     if (!availableEngines.has(activeEngine)) {
@@ -185,7 +217,7 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
       const answer = fileEntry
         ? await askLLMFromFile(userMessage, fileEntry.text, fileEntry.fileName, contextStore, llmClient, contextWindow)
         : await askLLM(userMessage, contextStore, llmClient, contextWindow);
-      return res.json({ response: answer, engine: activeEngine });
+      return res.json({ response: answer, engine: activeEngine, purpose, scopeKey });
     } catch (err) {
       const message = err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR;
       console.error('askLLM error:', message);
@@ -194,6 +226,8 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
   });
 
   app.get('/context', (_req: Request, res: Response) => {
+    const purpose = resolvePurpose(_req, defaultPurpose);
+    const { contextStore } = getScopeResources(purpose);
     try {
       res.setHeader('Content-Type', 'application/json');
       res.send(JSON.stringify(contextStore.getContext(), null, 2));
@@ -202,7 +236,9 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
     }
   });
 
-  app.post('/clear', (_req: Request, res: Response) => {
+  app.post('/clear', (req: Request, res: Response) => {
+    const purpose = resolvePurpose(req, defaultPurpose);
+    const { contextStore } = getScopeResources(purpose);
     try {
       contextStore.clearLogs();
       res.json({ ok: true });

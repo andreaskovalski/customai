@@ -134,6 +134,21 @@ curl.exe -X POST http://localhost:3000/chat -H "Content-Type: application/json" 
 
 Можно добавить свои значения `purpose`; для неизвестных значений используется поведение `assistant`.
 
+## Web scope по purpose
+
+Веб-API теперь тоже использует изолированные контексты по `purpose`.
+
+- Базовый scope: `web__assistant`
+- Для другого назначения передайте `purpose` в `POST /chat` и `POST /upload`
+- Для `GET /context` и `POST /clear` можно передать query-параметр `?purpose=analysis`
+- Альтернатива для всех эндпоинтов: заголовок `x-customai-purpose`
+
+Пример:
+
+```powershell
+Invoke-WebRequest -Uri http://localhost:3000/chat -Method POST -Headers @{ 'Content-Type' = 'application/json' } -Body '{"purpose":"analysis","message":"сделай краткий анализ"}'
+```
+
 ### Миграция legacy stores
 
 Если нужно перенести существующие root-файлы (`context.json`, `textstore.json`, `memorystore.json`) в scoped runtime без удаления оригиналов:
