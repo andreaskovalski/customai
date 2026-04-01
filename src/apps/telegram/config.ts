@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { buildScopeKey, resolveScopedStorePaths } from '../../core/runtimeScope';
+import { UserRole } from './permissions';
 
 export interface TelegramBotLLMConfig {
   engine: string;
@@ -10,7 +11,7 @@ export interface TelegramBotLLMConfig {
 
 export interface TelegramBotRuntimeConfig {
   token: string;
-  allowedUsers: number[];
+  userRoles: Map<number, UserRole>;
   contextWindow: number;
   timeout: number;
   defaultSearchCountry: string;
@@ -29,6 +30,7 @@ interface TelegramBotFileEntry {
   purpose: string;
   token?: string;
   tokenEnv?: string;
+  users?: { id: number; role: string }[];
   allowedUsers?: number[] | string;
   contextWindow?: number;
   timeout?: number;
@@ -100,6 +102,27 @@ function parseCommonDefaults(env: NodeJS.ProcessEnv): TelegramCommonDefaults {
   };
 }
 
+function parseUserRoles(
+  entry: TelegramBotFileEntry,
+  defaults: TelegramCommonDefaults
+): Map<number, UserRole> {
+  const map = new Map<number, UserRole>();
+
+  if (Array.isArray(entry.users) && entry.users.length > 0) {
+    for (const u of entry.users) {
+      const id = Number(u.id);
+      const role: UserRole = u.role === 'superuser' ? 'superuser' : 'user';
+      if (Number.isInteger(id) && id > 0) map.set(id, role);
+    }
+    return map;
+  }
+
+  // backward compat: allowedUsers → all treated as 'user' role
+  const ids = parseAllowedUsers(entry.allowedUsers, defaults.allowedUsers);
+  for (const id of ids) map.set(id, 'user');
+  return map;
+}
+
 function validateBots(configs: TelegramBotRuntimeConfig[]): void {
   if (!configs.length) throw new Error('No Telegram bots configured');
 
@@ -123,7 +146,7 @@ export function loadTelegramBotsConfig(env: NodeJS.ProcessEnv = process.env): Te
     const purpose = String(entry.purpose || '').trim();
     const scopeKey = buildScopeKey(id, purpose);
     const token = String(entry.token || '').trim() || String(env[entry.tokenEnv || ''] || '').trim();
-    const allowedUsers = parseAllowedUsers(entry.allowedUsers, defaults.allowedUsers);
+    const userRoles = parseUserRoles(entry, defaults);
     const timeout = Number.isInteger(entry.timeout) ? Number(entry.timeout) : defaults.timeout;
     const llmTimeout = Number.isInteger(entry.llm?.timeout) ? Number(entry.llm?.timeout) : timeout;
     const namespace = entry.storeNamespace ? String(entry.storeNamespace).trim() : scopeKey;
@@ -134,7 +157,7 @@ export function loadTelegramBotsConfig(env: NodeJS.ProcessEnv = process.env): Te
       purpose,
       scopeKey,
       token,
-      allowedUsers,
+      userRoles,
       contextWindow: Number.isInteger(entry.contextWindow) ? Number(entry.contextWindow) : defaults.contextWindow,
       timeout,
       defaultSearchCountry: (entry.defaultSearchCountry || defaults.defaultSearchCountry || 'PL').toUpperCase(),

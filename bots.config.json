@@ -4,7 +4,25 @@
       "id": "support",
       "purpose": "assistant",
       "tokenEnv": "TELEGRAM_BOT_TOKEN",
-      "allowedUsers": [123456789],
+      "users": [
+        { "id": 193405973, "role": "superuser" }
+      ],
+      "contextWindow": 8,
+      "timeout": 20000,
+      "defaultSearchCountry": "PL",
+      "llm": {
+        "engine": "mistral",
+        "maxTokens": 500,
+        "timeout": 20000
+      }
+    },
+    {
+      "id": "support2",
+      "purpose": "assistant",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN_SECOND",
+      "users": [
+        { "id": 193405973, "role": "superuser" }
+      ],
       "contextWindow": 8,
       "timeout": 20000,
       "defaultSearchCountry": "PL",

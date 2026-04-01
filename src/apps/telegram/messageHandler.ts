@@ -1,5 +1,7 @@
 import fs from 'fs';
 import path from 'path';
+import { exec } from 'child_process';
+import { promisify } from 'util';
 import axios from 'axios';
 import TelegramBot from 'node-telegram-bot-api';
 
@@ -10,11 +12,10 @@ import { COMMON_MESSAGES, TELEGRAM_MESSAGES, TELEGRAM_PROMPTS, TELEGRAM_UI } fro
 import { getMainKeyboard } from './keyboard';
 import { askLLM, buildBotMessages, formatMemoryContext } from './prompting';
 import { sendStructuredText } from './messageSender';
+import { hasAccess, isSuperuser } from './permissions';
 import { MessageHandlerDeps } from './types';
 
-function isAllowed(userId: number, allowedUsers: number[]): boolean {
-  return allowedUsers.includes(userId);
-}
+const execAsync = promisify(exec);
 
 async function processSearch(
   deps: MessageHandlerDeps,
@@ -41,8 +42,8 @@ function cleanupUploads(): { deleted: number; exists: boolean } {
 export function createMessageHandler(deps: MessageHandlerDeps) {
   return async function onMessage(msg: TelegramBot.Message): Promise<void> {
     const {
-      bot, contextStore, llmClient, textStore, memoryStore,
-      userFileCache, lastMessageCache, allowedUsers, scopeKey, purpose,
+      bot, botId, contextStore, llmClient, textStore, memoryStore,
+      userFileCache, lastMessageCache, userRoles, scopeKey, purpose,
       contextWindow, timeout, fileCacheTtlMs
     } = deps;
 
@@ -52,7 +53,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
 
     const cacheKey = `${scopeKey}:${userId}`;
 
-    if (!isAllowed(userId, allowedUsers)) {
+    if (!hasAccess(userId, userRoles)) {
       await bot.sendMessage(chatId, TELEGRAM_MESSAGES.ACCESS_DENIED);
       return;
     }
@@ -60,7 +61,50 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
     // Память строится один раз на входящее сообщение и передаётся во все LLM-вызовы
     const memoryContext = formatMemoryContext(memoryStore.getRecent(10));
 
-    // ── Команды ──────────────────────────────────────────────────────────────
+    // ── Суперпользователь ─────────────────────────────────────────────
+
+    if (msg.text === TELEGRAM_UI.CMD_SHELL || msg.text?.startsWith(TELEGRAM_UI.CMD_SHELL_PREFIX)) {
+      if (!isSuperuser(userId, userRoles)) {
+        await bot.sendMessage(chatId, TELEGRAM_MESSAGES.ROLE_ACCESS_DENIED);
+        return;
+      }
+      const shellCmd = msg.text?.startsWith(TELEGRAM_UI.CMD_SHELL_PREFIX)
+        ? msg.text.slice(TELEGRAM_UI.CMD_SHELL_PREFIX.length).trim()
+        : '';
+      if (!shellCmd) { await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SHELL_EMPTY); return; }
+      await bot.sendChatAction(chatId, 'typing');
+      try {
+        const { stdout, stderr } = await execAsync(shellCmd, { timeout: 30_000, cwd: process.cwd() });
+        const out = (stdout + stderr).trim() || '(нет вывода)';
+        const truncated = out.length > 3000 ? out.slice(0, 3000) + '\n…(обрезано)' : out;
+        await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SHELL_RESULT(shellCmd, truncated));
+      } catch (err: unknown) {
+        const errMsg = err instanceof Error ? err.message.slice(0, 1000) : COMMON_MESSAGES.UNKNOWN_ERROR;
+        await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SHELL_ERROR(errMsg));
+      }
+      return;
+    }
+
+    if (msg.text === TELEGRAM_UI.CMD_RESTART) {
+      if (!isSuperuser(userId, userRoles)) {
+        await bot.sendMessage(chatId, TELEGRAM_MESSAGES.ROLE_ACCESS_DENIED);
+        return;
+      }
+      await bot.sendMessage(chatId, TELEGRAM_MESSAGES.RESTART_TRIGGERED);
+      setTimeout(() => process.exit(1), 1_000);
+      return;
+    }
+
+    if (msg.text === TELEGRAM_UI.CMD_STATUS) {
+      if (!isSuperuser(userId, userRoles)) {
+        await bot.sendMessage(chatId, TELEGRAM_MESSAGES.ROLE_ACCESS_DENIED);
+        return;
+      }
+      await bot.sendMessage(chatId, TELEGRAM_MESSAGES.STATUS_REPORT(botId, purpose, scopeKey, process.uptime(), process.pid));
+      return;
+    }
+
+    // ── Команды ───────────────────────────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.CMD_START) {
       await bot.sendMessage(chatId, TELEGRAM_MESSAGES.START, getMainKeyboard());

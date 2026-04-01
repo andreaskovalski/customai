@@ -59,7 +59,7 @@ export function startTelegramBotInstance(config: TelegramBotRuntimeConfig): Star
     memoryStore,
     userFileCache,
     lastMessageCache,
-    allowedUsers: config.allowedUsers,
+    userRoles: config.userRoles,
     contextWindow: config.contextWindow,
     timeout: config.timeout,
     defaultSearchCountry: config.defaultSearchCountry,

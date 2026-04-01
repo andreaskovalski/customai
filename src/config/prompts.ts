@@ -36,6 +36,10 @@ export const TELEGRAM_UI = {
   CMD_CLEAR_MEMORY: '/clearmemory',
   CMD_MENU: '/menu',
   CMD_SEARCH_PREFIX: '/search ',
+  CMD_SHELL: '/shell',
+  CMD_SHELL_PREFIX: '/shell ',
+  CMD_RESTART: '/restart',
+  CMD_STATUS: '/status',
   LOG_SEARCH: (query: string): string => `Поиск: ${query}`,
   LOG_SEARCH_COMMAND: (query: string): string => `/search ${query}`,
   LOG_TASK: (userMessage: string): string => `Задача: ${userMessage}`
@@ -71,7 +75,20 @@ export const TELEGRAM_MESSAGES = {
   ),
   PDF_READY: (length: number): string => (
     `📄 ~${length} символов\n\nФайл готов. Напишите задачу, например:\n- "подготовь ответы к экзамену"\n- "выдели главное"\n- "создай план"\n\nБот обработает текст файла согласно вашей задаче.`
-  )
+  ),
+  ROLE_ACCESS_DENIED: '⛔️ Команда доступна только суперпользователям.',
+  SHELL_EMPTY: '⚠️ Укажи команду: /shell ls',
+  SHELL_RESULT: (cmd: string, output: string): string => `$ ${cmd}\n\n${output}`,
+  SHELL_ERROR: (err: string): string => `⚠️ Ошибка: ${err}`,
+  RESTART_TRIGGERED: '♻️ Перезапуск...',
+  ADMIN_HELP: '/shell <cmd> — выполнить команду\n/status — статус/uptime бота\n/restart — перезапустить процесс',
+  STATUS_REPORT: (id: string, purpose: string, scope: string, uptimeSec: number, pid: number): string => {
+    const h = Math.floor(uptimeSec / 3600);
+    const m = Math.floor((uptimeSec % 3600) / 60);
+    const s = Math.floor(uptimeSec % 60);
+    const time = h > 0 ? `${h}h ${m}m` : m > 0 ? `${m}m ${s}s` : `${s}s`;
+    return `🤖 Bot: ${id} | ${purpose}\n📦 Scope: ${scope}\n⏱️ Uptime: ${time}\n🟢 PID: ${pid}`;
+  }
 } as const;
 
 // ── Token budget constants ────────────────────────────────────────────────────

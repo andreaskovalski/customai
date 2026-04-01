@@ -3,6 +3,8 @@ import { createContextStore } from '../../core/contextStore';
 import { createLLMClient } from '../../core/llmClient';
 import { createTextStore, TextStore } from '../../core/textStore';
 import { createMemoryStore, MemoryStore, MemoryEntry } from '../../core/memoryStore';
+import { UserRole } from './permissions';
+export type { UserRole };
 
 export interface CachedFile {
   fileName: string;
@@ -35,7 +37,7 @@ export interface MessageHandlerDeps {
   memoryStore: MemoryStore;
   userFileCache: UserFileCache;
   lastMessageCache: LastMessageCache;
-  allowedUsers: number[];
+  userRoles: Map<number, UserRole>;
   contextWindow: number;
   timeout: number;
   defaultSearchCountry: string;

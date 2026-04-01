@@ -1,3 +1,25 @@
 :host {
   display: block;
 }
+
+.app-nav {
+  display: flex;
+  gap: 4px;
+  padding: 8px 16px;
+  background: #12121c;
+  border-bottom: 1px solid #2a2a40;
+
+  &__link {
+    color: rgba(255, 255, 255, 0.55);
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    transition: color 0.15s, background 0.15s;
+
+    &:hover { color: #fff; background: rgba(255,255,255,0.07); }
+
+    &--active { color: #fff; background: rgba(76, 139, 245, 0.2); }
+  }
+}
+

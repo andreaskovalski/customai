@@ -14,14 +14,13 @@ export function registerCommonMiddleware(app: Express): void {
   const angularDistDir = path.join(process.cwd(), 'ui-angular', 'dist', 'ui-angular', 'browser');
   const angularIndexPath = path.join(angularDistDir, 'index.html');
 
-  // Prefer Angular UI when built, fallback to legacy static assets.
+  // Serve Angular build assets only.
   app.use(express.static(angularDistDir));
-  app.use(express.static('.'));
 
   app.get('/', (_req: Request, res: Response) => {
     res.sendFile(angularIndexPath, (err) => {
       if (err) {
-        res.sendFile(path.join(process.cwd(), 'chat.html'));
+        res.status(503).send('Angular UI is not built. Run: npm run ui:build');
       }
     });
   });
