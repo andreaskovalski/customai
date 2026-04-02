@@ -35,6 +35,8 @@ export class ChatApiService {
     engine: string;
     purpose: string;
     textStoreId?: string;
+    activeBotId?: string;
+    activeUserId?: number;
   }): Observable<ChatResponse> {
     return this.http.post<ChatResponse>('/chat', payload);
   }

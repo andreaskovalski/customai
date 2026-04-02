@@ -3,12 +3,20 @@ export type UserRole = 'superuser' | 'user';
 export interface BotUser {
   id: number;
   role: UserRole;
+  alias?: string;
+  prompt?: string;
 }
 
 export interface BotLLMConfig {
   engine: string;
   maxTokens: number;
   timeout: number;
+}
+
+export interface BotModule {
+  key: string;
+  enabled: boolean;
+  config?: Record<string, unknown>;
 }
 
 export interface BotConfig {
@@ -19,6 +27,7 @@ export interface BotConfig {
   timeout: number;
   defaultSearchCountry: string;
   llm: BotLLMConfig;
+  modules?: BotModule[];
   users: BotUser[];
 }
 
@@ -34,10 +43,13 @@ export interface SaveBotPayload {
   timeout: number;
   defaultSearchCountry: string;
   llm: BotLLMConfig;
+  modules?: BotModule[];
   users: BotUser[];
 }
 
 export interface SaveUserPayload {
   id: number;
   role: UserRole;
+  alias?: string;
+  prompt?: string;
 }

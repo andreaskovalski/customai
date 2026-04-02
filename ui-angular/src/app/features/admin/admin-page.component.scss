@@ -248,6 +248,27 @@
 
   &__id { font-family: monospace; font-size: 0.9rem; }
   &__toggle { width: 60px; }
+  &__prompt { min-width: 280px; }
+  &__save-prompt { margin-top: 8px; }
+
+  textarea {
+    width: 100%;
+    background: #12121c;
+    border: 1px solid #3a3a50;
+    border-radius: 6px;
+    padding: 8px 10px;
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.85rem;
+    resize: vertical;
+    min-height: 76px;
+    box-sizing: border-box;
+
+    &:focus {
+      outline: none;
+      border-color: #4c8bf5;
+    }
+  }
 
   tr:last-child td { border-bottom: none; }
 }

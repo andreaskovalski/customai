@@ -7,6 +7,8 @@ import { extractPdfText, recognizeImageText } from '../../../core/media';
 import { TextStore } from '../../../core/textStore';
 import { saveBufferToUploads } from '../../../core/uploads';
 import { askLLM, askLLMFromFile, ContextStore, LLMClient } from '../services/chatService';
+import { UserPromptProfile } from '../../telegram/types';
+import { detectAndParse } from '../../../parsers/detector';
 
 interface ApiRoutesDeps {
   app: Express;
@@ -35,6 +37,19 @@ interface ChatBody {
   textStoreId?: string;
   engine?: string;
   purpose?: string;
+  activeBotId?: string;
+  activeUserId?: number;
+}
+
+interface WebActiveUserProfile {
+  botId: string;
+  userId: number;
+  label: string;
+}
+
+interface WebPromptProfilesState {
+  profiles: WebActiveUserProfile[];
+  byKey: Map<string, UserPromptProfile>;
 }
 
 function getLowerExt(fileName: string): string {
@@ -97,8 +112,64 @@ function resolvePurpose(req: Request, defaultPurpose: string): string {
   return resolved || defaultPurpose;
 }
 
+function loadWebPromptProfiles(env: NodeJS.ProcessEnv = process.env): WebPromptProfilesState {
+  const configPath = env.TELEGRAM_BOTS_CONFIG_FILE || 'bots.config.json';
+  const absolute = path.resolve(process.cwd(), configPath);
+  if (!fs.existsSync(absolute)) return { profiles: [], byKey: new Map<string, UserPromptProfile>() };
+
+  try {
+    const raw = fs.readFileSync(absolute, 'utf-8').replace(/^\uFEFF/, '');
+    const data = JSON.parse(raw) as {
+      bots?: Array<{
+        id?: string;
+        users?: Array<{
+          id?: number;
+          role?: string;
+          alias?: string;
+          context?: UserPromptProfile['context'];
+          systemPrompts?: UserPromptProfile['systemPrompts'];
+        }>;
+      }>;
+    };
+
+    const profiles: WebActiveUserProfile[] = [];
+    const byKey = new Map<string, UserPromptProfile>();
+
+    for (const bot of data.bots || []) {
+      const botId = String(bot?.id || '').trim();
+      if (!botId) continue;
+
+      for (const user of bot.users || []) {
+        const userId = Number(user?.id);
+        if (!Number.isInteger(userId) || userId <= 0) continue;
+
+        const profile: UserPromptProfile = {
+          context: user?.context,
+          systemPrompts: user?.systemPrompts
+        };
+        const hasContext = Boolean(profile.context);
+        const hasPrompt = Boolean(profile.systemPrompts?.default || profile.systemPrompts?.search || profile.systemPrompts?.fileTask);
+        if (!hasContext && !hasPrompt) continue;
+
+        const key = `${botId}:${userId}`;
+        byKey.set(key, profile);
+        profiles.push({
+          botId,
+          userId,
+          label: `${user?.alias ? `${String(user.alias).trim()} - ` : ''}${botId} / ${userId}${user?.role ? ` (${user.role})` : ''}`
+        });
+      }
+    }
+
+    return { profiles, byKey };
+  } catch {
+    return { profiles: [], byKey: new Map<string, UserPromptProfile>() };
+  }
+}
+
 export function registerApiRoutes(deps: ApiRoutesDeps): void {
   const { app, defaultPurpose, getScopeResources, defaultEngine, maxTokens, timeout, contextWindow } = deps;
+  const promptProfiles = loadWebPromptProfiles();
 
   app.get('/files/:textStoreId', (req: Request, res: Response) => {
     const textStoreId = String(req.params.textStoreId || '');
@@ -191,7 +262,10 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
 
   app.get('/models', (_req: Request, res: Response) => {
     const models = getAvailableModelOptions();
-    res.json({ models, defaultEngine });
+    const defaultProfile = promptProfiles.profiles[0]
+      ? { botId: promptProfiles.profiles[0].botId, userId: promptProfiles.profiles[0].userId }
+      : null;
+    res.json({ models, defaultEngine, profiles: promptProfiles.profiles, defaultProfile });
   });
 
   app.post('/chat', async (req: Request, res: Response) => {
@@ -201,6 +275,12 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
     const userMessage = body.message ? String(body.message) : '';
     if (!userMessage) return res.status(400).json({ error: WEB_MESSAGES.CHAT_MESSAGE_EMPTY });
     const textStoreId = body.textStoreId ? String(body.textStoreId) : '';
+    const activeBotId = String(body.activeBotId || '').trim();
+    const activeUserId = Number(body.activeUserId);
+    const profileKey = activeBotId && Number.isInteger(activeUserId) && activeUserId > 0
+      ? `${activeBotId}:${activeUserId}`
+      : '';
+    const activeUserProfile = profileKey ? promptProfiles.byKey.get(profileKey) : undefined;
 
     const availableModels = getAvailableModelOptions();
     const availableEngines = new Set(availableModels.map((m) => m.engine));
@@ -214,9 +294,30 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
     try {
       const llmClient = createClientForEngine(activeEngine, maxTokens, timeout);
       const fileEntry = textStoreId ? textStore.get(textStoreId) : undefined;
+
+      let effectiveMessage = userMessage;
+      if (!fileEntry) {
+        try {
+          const parsed = await detectAndParse(userMessage);
+          if (parsed.source !== 'direct' && parsed.text && !parsed.error) {
+            effectiveMessage = `[Treść: ${parsed.source}]\n\n${parsed.text}\n\n[Pytanie użytkownika]: ${userMessage}`;
+          }
+        } catch {
+          // fallback to original message
+        }
+      }
+
       const answer = fileEntry
-        ? await askLLMFromFile(userMessage, fileEntry.text, fileEntry.fileName, contextStore, llmClient, contextWindow)
-        : await askLLM(userMessage, contextStore, llmClient, contextWindow);
+        ? await askLLMFromFile(
+          userMessage,
+          fileEntry.text,
+          fileEntry.fileName,
+          contextStore,
+          llmClient,
+          contextWindow,
+          activeUserProfile
+        )
+        : await askLLM(effectiveMessage, contextStore, llmClient, contextWindow, activeUserProfile);
       return res.json({ response: answer, engine: activeEngine, purpose, scopeKey });
     } catch (err) {
       const message = err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR;

@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { BehaviorSubject, EMPTY, Observable, combineLatest, of } from 'rxjs';
 import { catchError, finalize, map, switchMap, tap } from 'rxjs/operators';
 import { ChatApiService } from '../../core/services/chat-api.service';
-import { ChatMessage, ContextLogEntry, ModelOption, UploadState } from '../../entities/chat.models';
+import { ActiveUserProfile, ChatMessage, ContextLogEntry, ModelOption, UploadState } from '../../entities/chat.models';
 
 @Injectable({ providedIn: 'root' })
 export class ChatFacade {
@@ -10,6 +10,8 @@ export class ChatFacade {
   private readonly modelsSubject = new BehaviorSubject<ModelOption[]>([]);
   private readonly selectedEngineSubject = new BehaviorSubject<string>('');
   private readonly selectedPurposeSubject = new BehaviorSubject<string>('assistant');
+  private readonly userProfilesSubject = new BehaviorSubject<ActiveUserProfile[]>([]);
+  private readonly selectedProfileKeySubject = new BehaviorSubject<string>('');
   private readonly activeUploadSubject = new BehaviorSubject<UploadState | null>(null);
   private readonly busySubject = new BehaviorSubject<boolean>(false);
 
@@ -17,6 +19,8 @@ export class ChatFacade {
   readonly models$ = this.modelsSubject.asObservable();
   readonly selectedEngine$ = this.selectedEngineSubject.asObservable();
   readonly selectedPurpose$ = this.selectedPurposeSubject.asObservable();
+  readonly userProfiles$ = this.userProfilesSubject.asObservable();
+  readonly selectedProfileKey$ = this.selectedProfileKeySubject.asObservable();
   readonly activeUpload$ = this.activeUploadSubject.asObservable();
   readonly busy$ = this.busySubject.asObservable();
 
@@ -25,6 +29,8 @@ export class ChatFacade {
     models: this.models$,
     selectedEngine: this.selectedEngine$,
     selectedPurpose: this.selectedPurpose$,
+    userProfiles: this.userProfiles$,
+    selectedProfileKey: this.selectedProfileKey$,
     activeUpload: this.activeUpload$,
     isBusy: this.busy$
   });
@@ -36,8 +42,18 @@ export class ChatFacade {
     return this.api.getModels().pipe(
       tap((data) => {
         const models = Array.isArray(data?.models) ? data.models : [];
+        const profiles = Array.isArray(data?.profiles) ? data.profiles : [];
         this.modelsSubject.next(models);
+        this.userProfilesSubject.next(profiles);
         this.selectedEngineSubject.next(data?.defaultEngine || models[0]?.engine || '');
+
+        if (data?.defaultProfile?.botId && Number.isInteger(Number(data.defaultProfile.userId))) {
+          const key = this.makeProfileKey(String(data.defaultProfile.botId), Number(data.defaultProfile.userId));
+          this.selectedProfileKeySubject.next(key);
+        } else {
+          const first = profiles[0];
+          this.selectedProfileKeySubject.next(first ? this.makeProfileKey(first.botId, first.userId) : '');
+        }
       }),
       switchMap(() => this.reloadContext()),
       map(() => void 0),
@@ -57,6 +73,10 @@ export class ChatFacade {
     this.selectedPurposeSubject.next((purpose || 'assistant').trim().toLowerCase());
     this.activeUploadSubject.next(null);
     return this.reloadContext();
+  }
+
+  setActiveProfile(profileKey: string): void {
+    this.selectedProfileKeySubject.next(profileKey || '');
   }
 
   clearContext(): Observable<void> {
@@ -116,7 +136,9 @@ export class ChatFacade {
       message,
       engine: this.selectedEngineSubject.value,
       purpose: this.selectedPurposeSubject.value,
-      textStoreId: this.activeUploadSubject.value?.textStoreId
+      textStoreId: this.activeUploadSubject.value?.textStoreId,
+      activeBotId: this.getSelectedProfile()?.botId,
+      activeUserId: this.getSelectedProfile()?.userId
     };
 
     return this.api.sendMessage(payload).pipe(
@@ -172,5 +194,15 @@ export class ChatFacade {
   private appendMessage(role: 'user' | 'assistant', text: string): void {
     const next = [...this.messagesSubject.value, { role, text, time: Date.now() }];
     this.messagesSubject.next(next);
+  }
+
+  private makeProfileKey(botId: string, userId: number): string {
+    return `${botId}:${userId}`;
+  }
+
+  private getSelectedProfile(): ActiveUserProfile | null {
+    const key = this.selectedProfileKeySubject.value;
+    if (!key) return null;
+    return this.userProfilesSubject.value.find((p) => this.makeProfileKey(p.botId, p.userId) === key) || null;
   }
 }

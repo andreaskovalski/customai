@@ -2,6 +2,12 @@ import TelegramBot from 'node-telegram-bot-api';
 
 // Telegram ограничивает текст одного сообщения 4096 символами.
 const TELEGRAM_MAX_MESSAGE = 4096;
+const TELEGRAM_CHUNK_DELAY_MS = 300;
+const LONG_TEXT_LIMIT = 15000;
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 function splitByQuestionBlocks(text: string): string[] {
   const normalized = text.trim();
@@ -60,11 +66,27 @@ function chunkText(text: string, maxLen: number = TELEGRAM_MAX_MESSAGE): string[
 }
 
 export async function sendStructuredText(bot: TelegramBot, chatId: number, text: string): Promise<void> {
-  const blocks = splitByQuestionBlocks(text);
-  for (const block of blocks) {
-    const parts = chunkText(block);
-    for (const part of parts) {
-      await bot.sendMessage(chatId, part);
+  const normalized = (text || '').trim();
+  if (!normalized) return;
+
+  if (normalized.length > LONG_TEXT_LIMIT) {
+    const summary = `${normalized.slice(0, 500)}${normalized.length > 500 ? '\n\n...(ответ слишком длинный, отправлен полным текстом в файле)' : ''}`;
+    await bot.sendMessage(chatId, summary);
+    await bot.sendDocument(chatId, Buffer.from(normalized, 'utf-8'), {
+      caption: 'Полный ответ в файле.'
+    }, {
+      filename: `response_${Date.now()}.txt`,
+      contentType: 'text/plain'
+    });
+    return;
+  }
+
+  const blocks = splitByQuestionBlocks(normalized);
+  const partsToSend = blocks.flatMap((block) => chunkText(block));
+  for (let i = 0; i < partsToSend.length; i++) {
+    await bot.sendMessage(chatId, partsToSend[i]);
+    if (partsToSend.length > 1 && i < partsToSend.length - 1) {
+      await sleep(TELEGRAM_CHUNK_DELAY_MS);
     }
   }
 }

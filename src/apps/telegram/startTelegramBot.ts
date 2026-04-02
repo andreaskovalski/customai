@@ -6,7 +6,7 @@ import { createContextStore } from '../../core/contextStore';
 import { createLLMClient } from '../../core/llmClient';
 import { loadTelegramBotsConfig, TelegramBotRuntimeConfig } from './config';
 import { createMessageHandler } from './messageHandler';
-import { createTextStore, createMemoryStore, CachedFile, UserFileCache, LastMessageCache } from './types';
+import { createTextStore, createMemoryStore, CachedFile, UserFileCache, LastMessageCache, UserLocationCache } from './types';
 
 export interface StartedTelegramBot {
   id: string;
@@ -45,6 +45,7 @@ export function startTelegramBotInstance(config: TelegramBotRuntimeConfig): Star
 
   const userFileCache: UserFileCache = {} as Record<string, CachedFile>;
   const lastMessageCache: LastMessageCache = {};
+  const userLocationCache: UserLocationCache = {};
 
   const bot = new TelegramBot(config.token, { polling: true });
 
@@ -59,7 +60,9 @@ export function startTelegramBotInstance(config: TelegramBotRuntimeConfig): Star
     memoryStore,
     userFileCache,
     lastMessageCache,
+    userLocationCache,
     userRoles: config.userRoles,
+    userPromptProfiles: config.userPromptProfiles,
     contextWindow: config.contextWindow,
     timeout: config.timeout,
     defaultSearchCountry: config.defaultSearchCountry,

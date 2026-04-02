@@ -18,6 +18,7 @@ export const WEB_MESSAGES = {
 export const TELEGRAM_UI = {
   BUTTON_SEARCH: '🔍 Поиск',
   BUTTON_SEARCH_ALT: 'Поиск',
+  BUTTON_SHARE_LOCATION: '📍 Отправить геолокацию',
   BUTTON_HELP: 'ℹ️ Помощь',
   BUTTON_HELP_ALT: 'Помощь',
   BUTTON_CLEAR: '🗑️ Очистить контекст',
@@ -47,21 +48,26 @@ export const TELEGRAM_UI = {
 
 export const TELEGRAM_MESSAGES = {
   ACCESS_DENIED: 'Нет доступа.',
-  START: 'Готов.\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы',
+  START: 'Готов.\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы\n\nДля ближайших мест отправьте геолокацию через кнопку "📍 Отправить геолокацию".',
   SEARCH_FORCE_REPLY: 'Введите запрос для поиска:',
   CONTEXT_CLEARED: 'Контекст очищен.',
   UPLOADS_EMPTY: 'Папка uploads пуста.',
   DELETED_FILES: (count: number): string => `Удалено ${count} файлов.`,
-  HELP: 'Команды:\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы\n/clearstore - очистить хранилище распознанных текстов\n/remember - сохранить последний ответ\n/clearmemory - очистить долговременную память\n/menu - показать меню\n\nОтправьте:\n- PDF для анализа\n- Фото для распознавания текста (OCR)\n\nПосле загрузки файла напишите, что нужно сделать с текстом.',
+  HELP: 'Команды:\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы\n/clearstore - очистить хранилище распознанных текстов\n/remember - сохранить последний ответ\n/clearmemory - очистить долговременную память\n/menu - показать меню\n\nОтправьте:\n- PDF для анализа\n- Фото для распознавания текста (OCR)\n- Геолокацию (кнопка "📍 Отправить геолокацию") для запросов "рядом"\n\nПосле загрузки файла напишите, что нужно сделать с текстом.',
   MENU_TITLE: 'Главное меню:',
   SEARCH_EMPTY: 'Запрос пустой.',
   SEARCH_USAGE: 'Укажи запрос: /search что искать',
   SEARCH_ERROR: 'Ошибка поиска.',
+  LOCATION_SAVED: (latitude: number, longitude: number): string => (
+    `📍 Геолокация сохранена: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}.`
+  ),
+  LOCATION_REQUESTED: 'Для более точных результатов отправьте геолокацию кнопкой "📍 Отправить геолокацию". Пока ищу с приоритетом по Польше.',
   PHOTO_NOT_FOUND: '📸 Текст не найден на фото.',
   PHOTO_READY_SUFFIX: '\n\nФайл готов. Напишите задачу для обработки текста.',
   PHOTO_OCR_ERROR: 'Ошибка при распознавании текста из фото.',
   PDF_PROCESS_ERROR: 'Ошибка при обработке PDF.',
-  SUPPORTED_TYPES: 'Поддерживается текст, PDF и фото.',
+  DOC_PROCESS_ERROR: 'Ошибка при обработке документа (DOC/DOCX).',
+  SUPPORTED_TYPES: 'Поддерживается текст, PDF, DOC/DOCX и фото.',
   LLM_ERROR: 'Ошибка LLM.',
   STORE_CLEARED: (count: number): string => `🗄️ Хранилище очищено. Удалено записей: ${count}.`,
   STORE_EMPTY: '🗄️ Хранилище пусто.',
@@ -75,6 +81,9 @@ export const TELEGRAM_MESSAGES = {
   ),
   PDF_READY: (length: number): string => (
     `📄 ~${length} символов\n\nФайл готов. Напишите задачу, например:\n- "подготовь ответы к экзамену"\n- "выдели главное"\n- "создай план"\n\nБот обработает текст файла согласно вашей задаче.`
+  ),
+  FILE_READY: (fileName: string, length: number): string => (
+    `📄 ${fileName} — ~${length} символов\n\nФайл готов. Напишите задачу, например:\n- "подготовь ответы к экзамену"\n- "выдели главное"\n- "создай план"\n\nБот обработает текст файла согласно вашей задаче.`
   ),
   ROLE_ACCESS_DENIED: '⛔️ Команда доступна только суперпользователям.',
   SHELL_EMPTY: '⚠️ Укажи команду: /shell ls',
@@ -115,8 +124,8 @@ export const TELEGRAM_PROMPTS = {
     `- Не упоминай, что ты AI или языковая модель.\n` +
     `- Если в тексте нумерованный список вопросов — сохраняй структуру "вопрос → ответ".`
   ),
-  SEARCH: (query: string, searchResults: string): string => (
-    `Запрос: "${query}"\n\n` +
+  SEARCH: (query: string, searchResults: string, locationNote = ''): string => (
+    `Запрос: "${query}"${locationNote}\n\n` +
     `Результаты (приоритет: геолокация пользователя → Польша → глобально):\n${searchResults}\n\n` +
     `Дай краткий фактический ответ. Укажи источники в формате [Название](URL).`
   ),

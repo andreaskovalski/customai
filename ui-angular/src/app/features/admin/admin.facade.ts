@@ -97,7 +97,7 @@ export class AdminFacade {
 
   toggleUserRole(botId: string, user: BotUser): void {
     const newRole: UserRole = user.role === 'superuser' ? 'user' : 'superuser';
-    this.saveUser(botId, { id: user.id, role: newRole });
+    this.saveUser(botId, { id: user.id, role: newRole, prompt: user.prompt || '' });
   }
 
   clearError(): void {

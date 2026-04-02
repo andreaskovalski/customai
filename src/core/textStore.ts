@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-export type TextStoreSource = 'photo' | 'pdf' | 'text';
+export type TextStoreSource = 'photo' | 'pdf' | 'doc' | 'text';
 
 export interface TextStoreEntry {
   id: string;

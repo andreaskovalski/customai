@@ -26,6 +26,14 @@
           </select>
         </label>
 
+        <label class="field field--wide">
+          <span>Активный юзер</span>
+          <select [ngModel]="vm.selectedProfileKey" (ngModelChange)="onActiveProfileChange($event)" [disabled]="!vm.userProfiles.length">
+            <option *ngIf="!vm.userProfiles.length" value="">Без персонального профиля</option>
+            <option *ngFor="let profile of vm.userProfiles" [value]="profile.botId + ':' + profile.userId">{{ profile.label }}</option>
+          </select>
+        </label>
+
         <button class="btn" type="button" (click)="downloadContext(vm.selectedPurpose)">Скачать лог</button>
         <button class="btn" type="button" (click)="clearContext()" [disabled]="vm.isBusy">Очистить контекст</button>
       </div>
@@ -48,19 +56,19 @@
       <button class="btn ghost" type="button" (click)="removeUpload()">Убрать файл</button>
     </section>
 
-    <footer class="composer">
+    <footer class="composer" [class.composer--drop-active]="isDropActive" (dragover)="onDragOver($event)" (dragleave)="onDragLeave()" (drop)="onDrop($event)">
       <input #fileInput type="file" hidden accept=".txt,.md,.csv,.json,.log,.pdf,image/*" (change)="onFileSelected($event)">
       <button class="btn" type="button" (click)="fileInput.click()" [disabled]="vm.isBusy">Файл</button>
 
-      <input
+      <textarea
         class="input"
-        type="text"
         [(ngModel)]="inputText"
         (keydown)="onEnter($event)"
+        (paste)="onPaste($event)"
         [disabled]="vm.isBusy"
-        placeholder="Напишите сообщение..."
-        autocomplete="off"
-      >
+        placeholder="Напишите сообщение... (Ctrl+Enter — отправить, Ctrl+V/drag-and-drop — вставить скриншот)"
+        rows="3"
+      ></textarea>
 
       <button class="btn" type="button" (click)="sendMessage()" [disabled]="vm.isBusy || !inputText.trim()">Отправить</button>
       <div class="loader" *ngIf="vm.isBusy" aria-label="loading"></div>

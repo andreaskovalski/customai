@@ -5,6 +5,8 @@ import { ContextLogEntry, CustomAIContext } from './types';
 interface ContextStoreOptions {
   contextFile?: string;
   fallbackContext?: CustomAIContext;
+  /** Maximum number of log entries to keep on disk. Oldest entries are pruned. Default: 200. */
+  maxLogs?: number;
 }
 
 const defaultFallbackContext: CustomAIContext = {
@@ -17,6 +19,7 @@ export function createContextStore(options: ContextStoreOptions = {}) {
   const contextFile = options.contextFile || 'context.json';
   const contextFilePath = path.resolve(process.cwd(), contextFile);
   const fallbackContext = options.fallbackContext || defaultFallbackContext;
+  const maxLogs = options.maxLogs ?? 200;
 
   function ensureParentDir(): void {
     fs.mkdirSync(path.dirname(contextFilePath), { recursive: true });
@@ -51,6 +54,9 @@ export function createContextStore(options: ContextStoreOptions = {}) {
   function appendLog(entry: ContextLogEntry): void {
     ensureLogs();
     context.logs.push({ ...entry, time: entry.time || Date.now() });
+    if (context.logs.length > maxLogs) {
+      context.logs = context.logs.slice(context.logs.length - maxLogs);
+    }
     save();
   }
 

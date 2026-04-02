@@ -16,6 +16,7 @@ export class ChatPageComponent {
   readonly facade = inject(ChatFacade);
 
   inputText = '';
+  isDropActive = false;
 
   constructor() {
     this.facade
@@ -35,8 +36,13 @@ export class ChatPageComponent {
     this.facade.setEngine(engine);
   }
 
+  onActiveProfileChange(profileKey: string): void {
+    this.facade.setActiveProfile(profileKey);
+  }
+
   onEnter(event: KeyboardEvent): void {
-    if (event.key === 'Enter' && !event.shiftKey) {
+    // Keep Enter for new lines; Ctrl/Cmd+Enter sends the message.
+    if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) {
       event.preventDefault();
       this.sendMessage();
     }
@@ -47,13 +53,41 @@ export class ChatPageComponent {
     const file = input.files && input.files[0];
     if (!file) return;
 
-    this.readAsBase64(file)
-      .then((base64) => this.facade.uploadFile(file, base64)
-        .pipe(takeUntilDestroyed(this.destroyRef))
-        .subscribe())
+    this.uploadFile(file)
       .finally(() => {
         input.value = '';
       });
+  }
+
+  onPaste(event: ClipboardEvent): void {
+    const items = event.clipboardData?.items;
+    if (!items?.length) return;
+
+    for (const item of Array.from(items)) {
+      if (item.kind !== 'file') continue;
+      const file = item.getAsFile();
+      if (!file) continue;
+      event.preventDefault();
+      void this.uploadFile(file);
+      return;
+    }
+  }
+
+  onDragOver(event: DragEvent): void {
+    event.preventDefault();
+    this.isDropActive = true;
+  }
+
+  onDragLeave(): void {
+    this.isDropActive = false;
+  }
+
+  onDrop(event: DragEvent): void {
+    event.preventDefault();
+    this.isDropActive = false;
+    const file = event.dataTransfer?.files?.[0];
+    if (!file) return;
+    void this.uploadFile(file);
   }
 
   sendMessage(): void {
@@ -108,5 +142,12 @@ export class ChatPageComponent {
       };
       reader.readAsDataURL(file);
     });
+  }
+
+  private async uploadFile(file: File): Promise<void> {
+    const base64 = await this.readAsBase64(file);
+    this.facade.uploadFile(file, base64)
+      .pipe(takeUntilDestroyed(this.destroyRef))
+      .subscribe();
   }
 }

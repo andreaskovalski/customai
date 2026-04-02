@@ -22,6 +22,14 @@ export interface LastBotMessage {
 export type UserFileCache = Record<string, CachedFile>;
 export type LastMessageCache = Record<string, LastBotMessage>;
 
+export interface UserLocation {
+  latitude: number;
+  longitude: number;
+  updatedAt: number;
+}
+
+export type UserLocationCache = Record<string, UserLocation>;
+
 export type ContextStore = ReturnType<typeof createContextStore>;
 export type LLMClient = ReturnType<typeof createLLMClient>;
 export type { TextStore, MemoryStore, MemoryEntry };
@@ -37,11 +45,32 @@ export interface MessageHandlerDeps {
   memoryStore: MemoryStore;
   userFileCache: UserFileCache;
   lastMessageCache: LastMessageCache;
+  userLocationCache: UserLocationCache;
   userRoles: Map<number, UserRole>;
+  userPromptProfiles: Map<number, UserPromptProfile>;
   contextWindow: number;
   timeout: number;
   defaultSearchCountry: string;
   fileCacheTtlMs: number;
+}
+
+export type PromptVariant = 'default' | 'search' | 'fileTask';
+
+export interface UserPromptProfile {
+  context?: {
+    mission?: string;
+    traits?: {
+      name?: string;
+      character?: string;
+      style?: string;
+    };
+    notes?: string;
+  };
+  systemPrompts?: {
+    default?: string;
+    search?: string;
+    fileTask?: string;
+  };
 }
 
 export { createTextStore, createMemoryStore };

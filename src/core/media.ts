@@ -1,4 +1,5 @@
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import { spawnSync } from 'child_process';
 
@@ -162,5 +163,30 @@ export async function extractPdfText(buffer: Buffer, options: ExtractPdfOptions 
   }
 
   return extractedText;
+}
+
+export async function extractDocText(buffer: Buffer, fileName: string): Promise<string> {
+  const ext = path.extname(fileName).toLowerCase();
+
+  if (ext === '.docx') {
+    const mammoth: any = require('mammoth');
+    const result = await mammoth.extractRawText({ buffer });
+    return (result.value || '').trim();
+  }
+
+  if (ext === '.doc') {
+    const WordExtractor: any = require('word-extractor');
+    const tmpPath = path.join(os.tmpdir(), `doc_${Date.now()}_${path.basename(fileName)}`);
+    fs.writeFileSync(tmpPath, buffer);
+    try {
+      const extractor = new WordExtractor();
+      const doc = await extractor.extract(tmpPath);
+      return (doc.getBody() || '').trim();
+    } finally {
+      try { fs.unlinkSync(tmpPath); } catch {}
+    }
+  }
+
+  throw new Error(`Unsupported document format: ${ext}`);
 }
 

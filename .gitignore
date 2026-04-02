@@ -10,4 +10,5 @@ dist/
 uploads/
 *.log
 .runtime/
+src/tokens_secret
 

@@ -50,7 +50,7 @@ export function createWebApp() {
   }
 
   const defaultEngine = (process.env.LLM_ENGINE || 'mistral').toLowerCase();
-  const maxTokens = Number(process.env.MAX_TOKENS || '200');
+  const maxTokens = Number(process.env.MAX_TOKENS || '3000');
   const timeout = Number(process.env.LLM_TIMEOUT_MS || '20000');
   const contextWindow = Number(process.env.CONTEXT_WINDOW || '8');
 

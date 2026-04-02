@@ -44,6 +44,7 @@ export class AdminPageComponent implements OnInit {
   botForm: BotForm = this.emptyBotForm();
 
   userForms: Record<string, UserForm> = {};
+  userPromptDrafts: Record<string, string> = {};
 
   constructor() {}
 
@@ -141,6 +142,27 @@ export class AdminPageComponent implements OnInit {
     this.facade.toggleUserRole(botId, user);
   }
 
+  getUserPromptDraft(botId: string, user: BotUser): string {
+    const key = this.userPromptKey(botId, user.id);
+    if (!(key in this.userPromptDrafts)) {
+      this.userPromptDrafts[key] = user.prompt || '';
+    }
+    return this.userPromptDrafts[key];
+  }
+
+  setUserPromptDraft(botId: string, userId: number, value: string): void {
+    this.userPromptDrafts[this.userPromptKey(botId, userId)] = value;
+  }
+
+  saveUserPrompt(botId: string, user: BotUser): void {
+    const prompt = this.getUserPromptDraft(botId, user).trim();
+    this.facade.saveUser(botId, {
+      id: user.id,
+      role: user.role,
+      prompt
+    });
+  }
+
   confirmDeleteUser(botId: string, user: BotUser): void {
     if (!confirm(`Удалить юзера ${user.id} из бота «${botId}»?`)) return;
     this.facade.deleteUser(botId, user.id);
@@ -164,6 +186,10 @@ export class AdminPageComponent implements OnInit {
       llmMaxTokens: 500,
       llmTimeout: 20000
     };
+  }
+
+  private userPromptKey(botId: string, userId: number): string {
+    return `${botId}:${userId}`;
   }
 
   trackByBotId(_: number, bot: BotConfig): string { return bot.id; }

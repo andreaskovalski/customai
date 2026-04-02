@@ -116,6 +116,7 @@
                     <th>Telegram ID</th>
                     <th>Роль</th>
                     <th>Суперюзер</th>
+                    <th>Промпт</th>
                     <th></th>
                   </tr>
                 </thead>
@@ -136,6 +137,17 @@
                                  (change)="toggleRole(bot.id, user)" />
                           <span class="toggle__slider"></span>
                         </label>
+                      </td>
+                      <td class="users-table__prompt">
+                        <textarea
+                          rows="3"
+                          [ngModel]="getUserPromptDraft(bot.id, user)"
+                          (ngModelChange)="setUserPromptDraft(bot.id, user.id, $event)"
+                          name="prompt_{{ bot.id }}_{{ user.id }}"
+                          placeholder="Персональный system prompt для этого пользователя"></textarea>
+                        <button class="btn btn--primary btn--sm users-table__save-prompt"
+                                type="button"
+                                (click)="saveUserPrompt(bot.id, user)">Сохранить промпт</button>
                       </td>
                       <td>
                         <button class="btn btn--danger btn--sm"

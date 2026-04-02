@@ -12,6 +12,12 @@ export interface ModelOption {
   label: string;
 }
 
+export interface ActiveUserProfile {
+  botId: string;
+  userId: number;
+  label: string;
+}
+
 export interface UploadState {
   textStoreId: string;
   fileName: string;
@@ -32,6 +38,8 @@ export interface ContextResponse {
 export interface ModelsResponse {
   models: ModelOption[];
   defaultEngine: string;
+  profiles?: ActiveUserProfile[];
+  defaultProfile?: { botId: string; userId: number } | null;
 }
 
 export interface UploadResponse {

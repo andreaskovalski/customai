@@ -1,0 +1,2506 @@
+{
+  "generatedAt": "2026-04-02T10:00:46.150Z",
+  "sourceUrl": "https://www.umb.edu.pl/s,29998/Sylabusy_na_cykl_ksztalcenia_rozpoczynajacy_sie_w_roku_akademickim_2024-2025",
+  "items": [
+    {
+      "discipline": "Anatomia i histologia",
+      "semester": "I rok, semestr 2",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Mianownictwo anatomiczne w języku polskim, angielskim i łacińskim",
+        "Budowa ciała ludzkiego w podejściu topograficznym i czynnościowym",
+        "Budowa czaszki, głowy i szyi",
+        "Budowa tkanek i ich funkcje, rozwój tkanek",
+        "Budowa histologiczna narządów jamy ustnej",
+        "Budowa histologiczna i rozwój zębów oraz tkanek przyzębia",
+        "Anatomia układu kostno-stawowego, mięśniowego, krążenia, oddechowego, pokarmowego, moczowego, płciowych, nerwowego i narządów zmysłów",
+        "Powłoka wspólna"
+      ],
+      "exam_questions": [
+        "Opisz stosunki topograficzne między narządami twarzoczaszki i szyi.",
+        "Zdefiniuj podstawowe mianownictwo anatomiczne w języku polskim, angielskim i łacińskim dotyczące jamy ustnej.",
+        "Omów budowę histologiczną zębów i tkanek przyzębia."
+      ],
+      "key_procedures": [
+        "Posługiwanie się mikroskopem świetlnym",
+        "Ocena preparatów mikroskopowych z krwi, ślinianek oraz tkanek zęba i przyzębia"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Suder E., Brużewicz S.",
+        "Aleksandrowicz R., Ciszek B.",
+        "Zabel M."
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z budową narządów i układów ciała ludzkiego, ze szczególnym uwzględnieniem twarzoczaszki, jamy ustnej i stawu skroniowo-żuchwowego. Obejmuje także zagadnienia histologiczne dotyczące budowy zębów i tkanek przyzębia, przygotowując do praktycznego wykorzystania wiedzy w zawodzie higienistki stomatologicznej."
+    },
+    {
+      "discipline": "Anatomia i fizjologia narządu żucia",
+      "semester": "III rok, semestr 5 lub 6 (rok studiów nie określony w syllabusie)",
+      "topics": [
+        "Gnatofizjologia układu stomatognatycznego",
+        "Anatomia zębów stałych i mlecznych",
+        "Anatomia łuków zębowych",
+        "Anatomia i fizjologia mięśni żucia",
+        "Unaczynienie i unerwienie układu stomatognatycznego",
+        "Fizjologia przyzębia i błony śluzowej jamy ustnej",
+        "Procesy biochemiczne w jamie ustnej",
+        "Wzajemny układ funkcjonalny układu stomatognatycznego",
+        "Zgryz prawidłowy i wady zgryzu",
+        "Mechanizm ruchów żuchwy",
+        "Biomechanika stawów skroniowo-żuchwowych",
+        "Zależność pomiędzy okluzją centralną a relacją centralną",
+        "Teoria budowy i funkcji artykulatorów",
+        "Rozwój układu stomatognatycznego",
+        "Aspekt estetyki uzębienia",
+        "Analiza modeli zębowych",
+        "Rozróżnianie zębów z poszczególnych grup zębowych",
+        "Metody oznaczania zębów",
+        "Rozróżnianie zębów mlecznych od stałych",
+        "Analiza zmian w budowie zębów następujących z wiekiem",
+        "Zmiany wynikające z dysfunkcji miejscowych i ogólnych",
+        "Wpływ chorób ogólnych na stan i budowę zębów",
+        "Etiopatogeneza i profilaktyka nieprawidłowości zębowo-zgryzowych",
+        "Zmiany patologiczne w różnych schorzeniach narządu żucia"
+      ],
+      "exam_questions": [
+        "Omów budowę i funkcję układu stomatognatycznego.",
+        "Scharyakteryzuj anatomię zębów stałych i mlecznych oraz ich rolę w jamie ustnej.",
+        "Wyjaśnij mechanizm ruchów żuchwy i biomechanikę stawów skroniowo-żuchwowych.",
+        "Opisz etiopatogenezę i profilaktykę nieprawidłowości zębowo-zgryzowych.",
+        "Przedstaw wpływ chorób ogólnych na stan i budowę zębów."
+      ],
+      "key_procedures": [
+        "Analiza modeli zębowych",
+        "Ocena zdolności wydzielniczych śliny",
+        "Ocena zmian patologicznych w narządzie żucia"
+      ],
+      "key_materials": [
+        "Modele zębowe",
+        "Materiały do analizy okluzji",
+        "Odczynniki do badania śliny"
+      ],
+      "key_authors": [
+        "Dąbrowska Ewa",
+        "Sierpińska Teresa"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy z zakresu anatomii i fizjologii narządu żucia, obejmującej budowę, funkcje oraz patologie układu stomatognatycznego. Studenci zdobędą umiejętności interpretacji zmian patologicznych i mechanizmów zaburzeń funkcji, a także nauczą się oceniać stan zdrowia jamy ustnej z uwzględnieniem aspektów klinicznych i diagnostycznych."
+    },
+    {
+      "discipline": "Mikrobiologia jamy ustnej",
+      "semester": "3 rok studiów (semestr 5 lub 6, w zależności od planu zajęć)",
+      "topics": [
+        "Jama ustna jako środowisko ekologiczne drobnoustrojów w zdrowiu i chorobie",
+        "Skład flory bakteryjnej (mikrobiota) zdrowej jamy ustnej",
+        "Zasiedlanie jamy ustnej przez drobnoustroje i różnicowanie się mikrobioty",
+        "Skład bakteryjny płytki nazębnej, biofilmy, homeostaza i właściwości biochemiczne warunkujące patogenność płytki",
+        "Patogenność drobnoustrojów w chorobie próchnicowej, chorobach przyzębia, zmianach ropnych w jamie ustnej i zakażonych kanałach korzeniowych",
+        "Związek mikrobioty jamy ustnej z chorobami ogólnoustrojowymi",
+        "Grzybice w jamie ustnej",
+        "Zapobieganie zakażeniom krzyżowym",
+        "Procedury dezynfekcji, sterylizacji oraz metody ich kontroli",
+        "Podstawy epidemiologii zakażeń wirusowych, bakteryjnych, grzybiczych i pasożytniczych",
+        "Zasady postępowania w sytuacji zagrożenia epidemiologicznego",
+        "Podstawy nadzoru sanitarno-epidemiologicznego"
+      ],
+      "exam_questions": [
+        "Opisz skład flory bakteryjnej zdrowej jamy ustnej i jej rolę w homeostazie.",
+        "Wyjaśnij mechanizmy patogenności drobnoustrojów w chorobie próchnicowej.",
+        "Omów procedury dezynfekcji i sterylizacji stosowane w stomatologii oraz metody ich kontroli.",
+        "Jakie są główne drogi szerzenia się zakażeń w jamie ustnej i jakie czynniki wpływają na ich patogenność?",
+        "Wymień drobnoustroje uczestniczące w zakażeniach krzyżowych i opisz zasady profilaktyki ich szerzenia."
+      ],
+      "key_procedures": [
+        "Procedury dezynfekcji powierzchni i narzędzi stomatologicznych",
+        "Metody sterylizacji narzędzi i materiałów",
+        "Pobieranie, transport i badanie mikrobiologiczne próbek z jamy ustnej",
+        "Postępowanie aseptyczne i antyseptyczne w gabinecie stomatologicznym",
+        "Procedury kontroli zakażeń krzyżowych"
+      ],
+      "key_materials": [
+        "Odczynniki do barwienia bakterii (np. metodą Grama)",
+        "Podłoża mikrobiologiczne do hodowli drobnoustrojów jamy ustnej (np. podłoże TSB, agar krwawy)",
+        "Środki dezynfekcyjne i antyseptyczne stosowane w stomatologii (np. chlorheksydyna, nadtlenek wodoru)",
+        "Materiały do pobierania próbek (np. wymazówki, probówki transportowe)"
+      ],
+      "key_authors": [
+        "Bucki Robert",
+        "Jankowska Anna",
+        "Krawczyk Beata",
+        "Łysakowska Maria",
+        "Mielnik-Błaszczak Maria",
+        "Pietruski Jacek",
+        "Wojciechowska-Koszko Kinga"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie wiedzy na temat mikrobiologicznych aspektów zdrowia i chorób jamy ustnej, w tym składu mikrobioty, patogenności drobnoustrojów oraz procedur zapobiegania zakażeniom. Studenci zdobędą umiejętności praktyczne z zakresu aseptyki, antyseptyki oraz interpretacji wyników badań mikrobiologicznych, co jest kluczowe dla bezpieczeństwa pacjentów i personelu medycznego."
+    },
+    {
+      "discipline": "Organizacja, BHP oraz wyposażenie w gabinecie stomatologicznym",
+      "semester": "1",
+      "topics": [
+        "Planowanie i organizacja gabinetu stomatologicznego",
+        "Wymogi techniczno-budowlane i standardy wyposażenia",
+        "Bezpieczeństwo i higiena pracy (BHP) w gabinecie stomatologicznym",
+        "Zagrożenia zawodowe i ryzyko w środowisku stomatologicznym",
+        "Materiały sanitarne i środki ochrony indywidualnej (ŚOI)",
+        "Antyseptyka, aseptyka, dezynfekcja i sterylizacja w stomatologii",
+        "Postępowanie z odpadami medycznymi",
+        "Rodzaje poradni stomatologicznych i ich organizacja",
+        "Wyposażenie gabinetu stomatologicznego (podstawowe, pomocnicze, komunalne)",
+        "Konserwacja i obsługa sprzętu stomatologicznego",
+        "Narzędzia i instrumentarium w poszczególnych specjalnościach stomatologicznych",
+        "Organizacja pracy zespołu stomatologicznego",
+        "Przygotowanie gabinetu i pacjenta do zabiegów",
+        "Czynna asysta w zabiegach stomatologicznych",
+        "Procedury postępowania po zakończonym zabiegu",
+        "Zasady zapobiegania chorobom zakaźnym i postępowanie w przypadku ekspozycji"
+      ],
+      "exam_questions": [
+        "Omów zasady organizacji i zarządzania gabinetem stomatologicznym.",
+        "Wymień i scharakteryzuj zagrożenia zawodowe w gabinecie stomatologicznym.",
+        "Opisz procedurę sterylizacji narzędzi stomatologicznych.",
+        "Jakie są standardy wyposażenia komunalnego w gabinecie stomatologicznym?",
+        "Jakie środki ochrony indywidualnej powinien stosować personel stomatologiczny?",
+        "Wyjaśnij zasady postępowania z odpadami medycznymi w gabinecie stomatologicznym.",
+        "Omów procedury aseptyki i antyseptyki w gabinecie stomatologicznym.",
+        "Jakie narzędzia są stosowane w gabinecie stomatologii zachowawczej?",
+        "Jakie są obowiązki higienistki stomatologicznej w zakresie BHP?",
+        "Opisz postępowanie w przypadku ekspozycji na choroby zakaźne w gabinecie stomatologicznym."
+      ],
+      "key_procedures": [
+        "Sterylizacja narzędzi stomatologicznych",
+        "Dezynfekcja końcówek unitu i systemów ssących",
+        "Kontrola procesu sterylizacji",
+        "Przechowywanie narzędzi po sterylizacji",
+        "Postępowanie z odpadami medycznymi",
+        "Przygotowanie gabinetu do pracy",
+        "Czynna asysta w zabiegach stomatologicznych",
+        "Procedury konserwacji sprzętu stomatologicznego",
+        "Postępowanie po zakończonym zabiegu",
+        "Zasady higieny rąk w gabinecie stomatologicznym"
+      ],
+      "key_materials": [
+        "Środki dezynfekcyjne",
+        "Środki antyseptyczne",
+        "Materiały opatrunkowe i sanitarne",
+        "Środki ochrony indywidualnej (rękawiczki, maski, okulary, fartuchy)",
+        "Materiały do pakowania narzędzi (papiery, torebki foliowe)",
+        "Środki do konserwacji sprzętu stomatologicznego"
+      ],
+      "key_authors": [
+        "Dąbrowska Ewa",
+        "Pracownicy naukowo-dydaktyczni Samodzielnej Pracowni Gerostomatologii"
+      ],
+      "summary": "Celem przedmiotu jest wyposażenie studentów w wiedzę i umiejętności niezbędne do organizacji, zarządzania oraz zapewnienia bezpieczeństwa w gabinecie stomatologicznym. Zakres obejmuje planowanie wyposażenia, przestrzeganie procedur BHP, aseptyki, antyseptyki, sterylizacji oraz postępowania z odpadami medycznymi, a także współpracę w zespole stomatologicznym."
+    },
+    {
+      "discipline": "Podstawy stomatologii zachowawczej i endodoncji",
+      "semester": "I rok, semestr 1 i 2",
+      "topics": [
+        "Budowa i funkcja tkanek jamy ustnej",
+        "Zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w stomatologii",
+        "Choroba próchnicowa – etiologia, patogeneza, klasyfikacja",
+        "Zmiany niepróchnicowego pochodzenia w jamie ustnej",
+        "Choroby miazgi i tkanek okołowierzchołkowych zębów",
+        "Metody profilaktyki schorzeń jamy ustnej",
+        "Podstawowe badanie stomatologiczne i kwalifikacja pacjenta do zabiegów",
+        "Zasady organizacji i zarządzania gabinetem stomatologicznym",
+        "Wyposażenie i zasady działania sprzętu stomatologicznego",
+        "Narzędzia i instrumentarium w stomatologii zachowawczej i endodoncji",
+        "Procedury kliniczne w leczeniu próchnicy i rekonstrukcji tkanek twardych zębów",
+        "Podstawowe procedury leczenia endodontycznego",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Rola śliny i płytki nazębnej w zdrowiu jamy ustnej",
+        "Profesjonalne zabiegi higienizacyjne – wskazania, przeciwwskazania, techniki",
+        "Zapobieganie chorobom jamy ustnej – edukacja pacjenta i promocja zdrowia",
+        "Przepisy prawa i prowadzenie dokumentacji medycznej w stomatologii",
+        "Zasady ergonomii i bezpieczeństwa pracy w gabinecie stomatologicznym"
+      ],
+      "exam_questions": [
+        "Omów budowę i funkcję tkanek jamy ustnej.",
+        "Schwyt zasady aseptyki i antyseptyki w stomatologii.",
+        "Wymień etapy rozwoju choroby próchnicowej i metody jej zapobiegania.",
+        "Opisz procedury leczenia endodontycznego w zależności od wieku pacjenta.",
+        "Jakie są wskazania i przeciwwskazania do profesjonalnych zabiegów higienizacyjnych?"
+      ],
+      "key_procedures": [
+        "Badanie wstępne jamy ustnej",
+        "Procedury leczenia próchnicy zębów",
+        "Podstawowe leczenie endodontyczne",
+        "Profesjonalne zabiegi higienizacyjne (skaling, piaskowanie)",
+        "Sterylizacja narzędzi stomatologicznych",
+        "Przygotowanie gabinetu i pacjenta do zabiegów stomatologicznych"
+      ],
+      "key_materials": [
+        "Materiały do wypełnień stomatologicznych (np. kompozyt, amalgamat)",
+        "Środki dezynfekcyjne i antyseptyczne",
+        "Materiały endodontyczne (np. gutaperka, cementy kanałowe)",
+        "Środki do profesjonalnego czyszczenia zębów (np. pasty profilaktyczne, lakiery fluorowe)",
+        "Materiały do izolacji pola zabiegowego (np. koferdam)"
+      ],
+      "key_authors": [
+        "Pawińska Małgorzata",
+        "Grodzka-Łukaszewska Maria",
+        "Kaczmarek Urszula",
+        "Sierpińska Teresa",
+        "Łuczaj-Cepowicz Ewa",
+        "Dąbrowski Jacek",
+        "Kamińska Beata",
+        "Wierzbicka Maria"
+      ],
+      "summary": "Przedmiot ma na celu przygotowanie higienistek stomatologicznych do asystowania w zabiegach stomatologii zachowawczej i endodoncji oraz propagowania wiedzy na temat profilaktyki chorób jamy ustnej. Obejmuje zagadnienia związane z budową jamy ustnej, zasadami aseptyki, metodami leczenia próchnicy, endodoncji oraz profesjonalnymi zabiegami higienizacyjnymi, z uwzględnieniem ergonomii i przepisów prawa."
+    },
+    {
+      "discipline": "Materiałoznawstwo stomatologiczne",
+      "semester": "II rok studiów I stopnia",
+      "topics": [
+        "Definicja i klasyfikacja materiałów stomatologicznych (podstawowe i pomocnicze)",
+        "Wymagania stawiane materiałom w stomatologii",
+        "Skład, budowa, wiązanie i właściwości materiałów stomatologicznych",
+        "Zjawisko adhezji i mechanizmy wytwarzania połączeń adhezyjnych",
+        "Materiały pomocnicze w protetyce stomatologicznej",
+        "Ogólna wiedza z zakresu protetyki stomatologicznej",
+        "Rodzaje wycisków i zasady ich pobierania",
+        "Rodzaje protez i procedury ich wykonawstwa",
+        "Identyfikacja instrumentów stomatologicznych i rozróżnianie zabiegów w specjalnościach stomatologicznych",
+        "Sporządzanie wycisków i modeli orientacyjnych uzębienia",
+        "Dobór, zastosowanie i przygotowanie materiałów stomatologicznych w gabinecie",
+        "Warunki przechowywania materiałów stomatologicznych"
+      ],
+      "exam_questions": [
+        "Zdefiniuj i scharakteryzuj podstawowe grupy materiałów stomatologicznych stosowanych w zachowawczej stomatologii i protetyce.",
+        "Opisz proces adhezji w stomatologii oraz procedury przygotowania powierzchni szkliwa i zębiny do połączeń adhezyjnych.",
+        "Wymień i scharakteryzuj materiały pomocnicze stosowane w protetyce stomatologicznej.",
+        "Jakie są zasady prawidłowego przechowywania i przygotowania materiałów stomatologicznych przed ich użyciem?",
+        "Porównaj metody pobierania wycisków w stomatologii oraz ich zastosowanie kliniczne."
+      ],
+      "key_procedures": [
+        "Procedury adhezyjnego przygotowania powierzchni szkliwa i zębiny",
+        "Pobieranie wycisków i sporządzanie modeli orientacyjnych",
+        "Przygotowanie materiałów stomatologicznych do zastosowania klinicznego",
+        "Wykonywanie procedur związanych z materiałami protetycznymi"
+      ],
+      "key_materials": [
+        "Materiały kompozytowe",
+        "Cementy stomatologiczne",
+        "Materiały do wycisków (np. alginiany, silikony)",
+        "Materiały protetyczne (np. akryle, ceramika dentystyczna)",
+        "Materiały pomocnicze (np. środki dezynfekcyjne, środki do czyszczenia narzędzi)"
+      ],
+      "key_authors": [
+        "Anusavice Kenneth J.",
+        "Craig Ronald G.",
+        "O'Brien William J.",
+        "Rosenstiel Stephen F.",
+        "Bates John F.",
+        "McCabe John F.",
+        "Dietschi Denis",
+        "Sierpińska Teresa",
+        "Kierklo Anna"
+      ],
+      "summary": "Przedmiot wprowadza studentów w zagadnienia związane z materiałami stosowanymi w stomatologii zachowawczej, endodoncji oraz protetyce. Celem jest opanowanie wiedzy na temat klasyfikacji, właściwości, zastosowania oraz procedur postępowania z materiałami stomatologicznymi, a także umiejętności praktycznego ich przygotowania i stosowania w warunkach klinicznych."
+    },
+    {
+      "discipline": "Podstawy stomatologii dziecięcej",
+      "semester": "2",
+      "topics": [
+        "Anatomia i fizjologia uzębienia pacjentów w wieku rozwojowym",
+        "Psychostomatologia dziecięca",
+        "Diagnostyka i leczenie choroby próchnicowej u pacjentów w wieku rozwojowym",
+        "Diagnostyka urazów i wad rozwojowych uzębienia u dzieci i młodzieży",
+        "Budowa histologiczna oraz rozwój zębów i tkanek przyzębia",
+        "Budowa tkanek i narządów jamy ustnej",
+        "Anatomia zębów mlecznych i stałych oraz diagnostyka różnicowa uzębienia mieszanego",
+        "Wzajemne oddziaływania pomiędzy zębami, przyzębiem a czynnikami zewnętrznymi w zdrowiu i chorobie",
+        "Etiopatogeneza i profilaktyka nieprawidłowości zębowo-zgryzowych",
+        "Zasady przeprowadzania podstawowego wywiadu medycznego",
+        "Zasady i procedury wykonywania badania wstępnego oraz kwalifikacja pacjentów do zabiegów stomatologicznych",
+        "Wskaźniki stosowane w ocenie zdrowia jamy ustnej",
+        "Definicja oraz klasyfikacja podstawowych i pomocniczych materiałów stomatologicznych",
+        "Podstawowe wymagania stawiane materiałom w stomatologii",
+        "Skład, budowa, sposób wiązania, właściwości oraz przeznaczenie materiałów stomatologicznych",
+        "Rola rtęci i fluoru w stomatologii oraz negatywne skutki ich wykorzystywania",
+        "Objawy, przebieg i sposoby postępowania w określonych jednostkach chorobowych jamy ustnej, głowy i szyi z uwzględnieniem grup wiekowych",
+        "Zasady leczenia próchnicy zębów oraz procedury rekonstrukcji tkanek twardych zębów i leczenia endodontycznego w zależności od wieku pacjenta",
+        "Związki pomiędzy chorobami ogólnoustrojowymi a zdrowiem jamy ustnej",
+        "Zasady planowania i ewaluacji działań profilaktycznych",
+        "Pojęcia stresu, bólu, lęku i dentofobii",
+        "Komunikacja z pacjentem w kontekście stomatologii dziecięcej"
+      ],
+      "exam_questions": [
+        "Proszę opisać budowę histologiczną zębów mlecznych i stałych oraz różnice między nimi.",
+        "Jakie są główne czynniki etiologiczne próchnicy zębów u dzieci?",
+        "Omów procedurę przeprowadzania badania wstępnego u pacjenta dziecięcego.",
+        "Jakie materiały stomatologiczne są stosowane w leczeniu zębów mlecznych i jakie są ich właściwości?",
+        "Jakie są objawy i postępowanie w przypadku urazów zębów u dzieci?"
+      ],
+      "key_procedures": [
+        "Badanie wstępne i kwalifikacja pacjentów do zabiegów stomatologicznych",
+        "Procedury leczenia próchnicy zębów u pacjentów w wieku rozwojowym",
+        "Rekonstrukcja tkanek twardych zębów",
+        "Leczenie endodontyczne w zależności od wieku pacjenta",
+        "Ocena stanu zdrowia jamy ustnej z użyciem wskaźników"
+      ],
+      "key_materials": [
+        "Materiały do wypełnień czasowych i stałych (np. glass-jonomer, kompozyt)",
+        "Materiały do leczenia endodontycznego (np. materiały do wypełnienia kanałów korzeniowych)",
+        "Materiały do profilaktyki próchnicy (np. lakiery fluorowe, żele)",
+        "Materiały do rekonstrukcji zębów mlecznych (np. materiały biokompatybilne)",
+        "Środki dezynfekcyjne i odkażające stosowane w gabinecie stomatologicznym"
+      ],
+      "key_authors": [
+        "Marczuk-Kolada Grażyna",
+        "Wojtyńska-Kościelniak Joanna",
+        "Kaczmarek Urszula",
+        "Szeląg Iwona",
+        "Kamińska Beata",
+        "Wierzbicka Maria",
+        "Derkacz Katarzyna",
+        "Kaczmarek Anna"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy i umiejętności z zakresu anatomii, fizjologii oraz diagnostyki i leczenia schorzeń jamy ustnej u pacjentów w wieku rozwojowym. Obejmuje również zagadnienia psychostomatologii, profilaktyki oraz stosowania odpowiednich materiałów stomatologicznych. Kurs przygotowuje do pracy z dziećmi i młodzieżą w gabinecie stomatologicznym."
+    },
+    {
+      "discipline": "Pierwsza pomoc medyczna",
+      "semester": "2",
+      "topics": [
+        "Historia rozwoju medycyny ratunkowej w Polsce i na świecie",
+        "Ewolucja poglądów na resuscytację krążeniowo-oddechową",
+        "Systemy Ratownictwa Medycznego w Polsce i innych krajach",
+        "Podstawowe zabiegi resuscytacyjne",
+        "Pierwsza pomoc w szczególnych przypadkach zagrożeń życiowych",
+        "Mianownictwo anatomiczne w języku polskim, angielskim i łacińskim",
+        "Budowa ciała ludzkiego w podejściu topograficznym i czynnościowym",
+        "Zasady organizacji ochrony zdrowia w Polsce i wybranych krajach",
+        "Zasady postępowania w sytuacji zagrożenia epidemiologicznego",
+        "Metody oceny podstawowych funkcji życiowych w stanie zagrożenia życia",
+        "Zasady udzielania pierwszej pomocy przedlekarskiej",
+        "Podstawowe zasady postępowania w urazach, złamaniach, krwawieniach, oparzeniach i odmrożeniach"
+      ],
+      "exam_questions": [
+        "Opisz zasady postępowania w przypadku podejrzenia zatrzymania krążenia u osoby dorosłej.",
+        "Wymień i omów podstawowe funkcje życiowe człowieka, które należy ocenić w stanie zagrożenia życia.",
+        "Jakie są etapy resuscytacji krążeniowo-oddechowej według aktualnych wytycznych?",
+        "Opisz postępowanie w przypadku złamania kończyny dolnej.",
+        "Jakie są objawy i postępowanie w przypadku oparzenia termicznego?",
+        "Wymień i omów systemy ratownictwa medycznego funkcjonujące w Polsce."
+      ],
+      "key_procedures": [
+        "Resuscytacja krążeniowo-oddechowa (RKO)",
+        "Udzielanie pierwszej pomocy w urazach",
+        "Stabilizacja złamań i unieruchamianie kończyn",
+        "Postępowanie w przypadku krwawień zewnętrznych",
+        "Ocena podstawowych funkcji życiowych (świadomość, oddech, krążenie)"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Olański Witold",
+        "Pawlak-Zalewska Wioletta",
+        "Kołakowska Urszula"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności niezbędne do rozpoznawania stanów zagrożenia życia oraz udzielania pierwszej pomocy przedlekarskiej. Zakres obejmuje naukę oceny funkcji życiowych, resuscytacji, postępowania w urazach oraz współpracy z systemem ochrony zdrowia."
+    },
+    {
+      "discipline": "Bezpieczeństwo i higiena pracy",
+      "semester": "I rok, semestr 1",
+      "topics": [
+        "Rozporządzenia uczelni dotyczące bezpieczeństwa i higieny pracy",
+        "Podstawowe zasady bezpieczeństwa. Stanowisko pracy i nauki. Urządzenia i instalacje elektryczne",
+        "Obowiązki w zakresie BHP i p.poż. Pierwsza pomoc w nagłych przypadkach: omdlenie, oparzenie, porażenie prądem, zatrucie, pożar, krwotoki",
+        "Ewakuacja"
+      ],
+      "exam_questions": [
+        "Zaliczenie pisemne z zakresu zasad BHP, procedur postępowania w nagłych przypadkach oraz obowiązków w zakresie bezpieczeństwa i higieny pracy"
+      ],
+      "key_procedures": [
+        "Postępowanie w przypadku pożaru",
+        "Postępowanie w przypadku porażenia prądem",
+        "Postępowanie w przypadku oparzeń",
+        "Postępowanie w przypadku zatruć",
+        "Postępowanie w przypadku omdleń",
+        "Postępowanie w przypadku krwotoków",
+        "Ewakuacja"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Goniewicz Marek",
+        "Kupryszewski Grzegorz",
+        "Państwowa Inspekcja Pracy"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami bezpieczeństwa i higieny pracy, obowiązującymi rozporządzeniami uczelni oraz procedurami postępowania w sytuacjach zagrożenia zdrowia i życia. Zakres obejmuje również zasady organizacji stanowiska pracy zgodnie z przepisami prawa oraz umiejętności udzielania pierwszej pomocy w nagłych przypadkach."
+    },
+    {
+      "discipline": "Biochemia i biofizyka",
+      "semester": "2",
+      "topics": [
+        "Aminokwasy, peptydy, białka",
+        "Węglowodany i tłuszcze",
+        "Nukleotydy i kwasy nukleinowe",
+        "Enzymologia",
+        "Bioenergetyka i regulacja metabolizmu",
+        "Zjawiska elektryczne w komórkach i tkankach",
+        "Podstawy elektrokardiografii",
+        "Biofizyczne podstawy zmysłu słuchu",
+        "Cechy fizyczne dźwięków",
+        "Ultradźwięki i ich zastosowania medyczne",
+        "Sposoby wymiany ciepła pomiędzy organizmem a otoczeniem; termoregulacja",
+        "Oddziaływanie światła widzialnego, ultrafioletu i promieniowania podczerwonego na organizm",
+        "Wpływ promieniowania jonizującego na organizm",
+        "Ochrona przed promieniowaniem"
+      ],
+      "exam_questions": [
+        "Różnicuj budowę aminokwasów, nukleotydów, monosacharydów, kwasów karboksylowych i ich pochodnych, wchodzących w skład makrocząsteczek obecnych w komórkach macierzy pozakomórkowej i płynach ustrojowych.",
+        "Wylicz enzymy biorące udział w trawieniu.",
+        "Określ podstawowe reakcje związków organicznych i nieorganicznych w roztworach wodnych.",
+        "Wyjaśnij mechanizmy oddziaływania promieniowania jonizującego na organizm i możliwości jego wykorzystania do celów terapeutycznych i diagnostycznych.",
+        "Określ fizyczne podstawy nieinwazyjnych i inwazyjnych metod obrazowania.",
+        "Opisz zmiany w funkcjonowaniu organizmu jako całości w sytuacji zaburzenia jego homeostazy.",
+        "Wykorzystaj znajomość praw fizyki do opisu zagadnień z zakresu biologii komórek, tkanek oraz procesów fizjologicznych."
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Bańkowski Edward",
+        "Jaroszyk Feliks"
+      ],
+      "summary": "Celem przedmiotu jest zapoznanie studentów z budową molekularną organizmu ludzkiego oraz przemianami biochemicznymi i fizycznymi zachodzącymi w organizmie. Zakres obejmuje strukturę makrocząsteczek, metabolizm, biofizyczne podstawy procesów życiowych oraz ochronę radiologiczną."
+    },
+    {
+      "discipline": "Podstawy zdrowia publicznego",
+      "semester": "I rok, semestr 1",
+      "topics": [
+        "Geneza, cele i zadania zdrowia publicznego. Pojęcie zdrowia i choroby, stylu życia. Społeczne, ekonomiczne i środowiskowe uwarunkowania stanu zdrowia",
+        "Promocja zdrowia - koncepcja, cele i zadania. Podstawowe zagadnienia z zakresu promocji zdrowia i profilaktyki chorób",
+        "Metody oceny i monitorowania sytuacji zdrowotnej populacji. Sytuacja zdrowotna populacji polskiej i na świecie oraz prognozowanie jej wpływu na funkcjonowanie opieki zdrowotnej i ochrony zdrowia",
+        "Ocena skali problemów zdrowotnych oraz priorytety zdrowotne w polityce zdrowotnej. Czynniki wpływające na politykę zdrowotną",
+        "Organizacja systemu ochrony zdrowia w Polsce",
+        "Założenia Narodowego Programu Zdrowia"
+      ],
+      "exam_questions": [
+        "Omów genezę, cele i zadania zdrowia publicznego oraz pojęcie zdrowia i choroby.",
+        "Scharakteryzuj koncepcję promocji zdrowia i jej główne cele.",
+        "Jakie metody służą ocenie i monitorowaniu sytuacji zdrowotnej populacji?",
+        "Jakie czynniki wpływają na politykę zdrowotną w Polsce?",
+        "Opisz organizację systemu ochrony zdrowia w Polsce.",
+        "Jakie są założenia Narodowego Programu Zdrowia?"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Kulik Tadeusz B.",
+        "Pacian Andrzej",
+        "Czupryna Anna",
+        "Poździoch Sławomir",
+        "Ryś Anna",
+        "Włodarczyk Cezary W."
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy z zakresu zdrowia publicznego, w tym pojęć dotyczących zdrowia, polityki zdrowotnej, promocji zdrowia oraz organizacji ochrony zdrowia. Studenci nabędą umiejętność oceny wpływu czynników na stan zdrowia jednostki i populacji."
+    },
+    {
+      "discipline": "Podstawy żywienia",
+      "semester": "1 lub 2 (rok I)",
+      "topics": [
+        "Racjonalne żywienie. Potrzeby energetyczne organizmu. Rodzaje norm żywienia. Zasady układania jadłospisów.",
+        "Białka, węglowodany, tłuszcze – podział, rola w żywieniu. Składniki mineralne, witaminy – rola, źródła pokarmowe.",
+        "Charakterystyka grup produktów spożywczych. Produkty o działaniu kariogennym, kariostatycznym, przeciwzapalnym, przeciwbakteryjnym. Praca z tabelami wartości odżywczych wybranych produktów spożywczych i potraw.",
+        "Jakościowe i ilościowe metody oceny sposobu żywienia. Ocena stanu odżywienia. Przyczyny i skutki zaburzeń odżywiania. Czynniki predestynujące, wyzwalające i podtrzymujące zaburzenia łaknienia.",
+        "Zasady postępowania dietetycznego w próchnicy zębów, erozji zębów, paradontozie. Diety o zmienionej konsystencji"
+      ],
+      "exam_questions": [
+        "Omów zasady racjonalnego żywienia i rodzaje norm żywienia.",
+        "Scharakteryzuj rolę białek, węglowodanów i tłuszczów w organizmie człowieka.",
+        "Wymień i opisz produkty o działaniu kariogennym i kariostatycznym.",
+        "Opisz metody oceny stanu odżywienia i przyczyny zaburzeń odżywiania.",
+        "Jakie są zasady postępowania dietetycznego w przypadku próchnicy zębów?"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Ciborowska Halina",
+        "Rudnicka Anna"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami racjonalnego żywienia, rolą składników odżywczych, normami żywienia oraz wpływem żywienia na zdrowie jamy ustnej. Obejmuje także zagadnienia związane z zaburzeniami odżywiania i postępowaniem dietetycznym w chorobach narządu żucia."
+    },
+    {
+      "discipline": "Wychowanie fizyczne",
+      "semester": "1",
+      "topics": [
+        "Motoryczność człowieka oraz warunki i sposoby jej rozwijania",
+        "Organizm ludzki i obiektywne potrzeby rozwojowe",
+        "Wpływ środowiska na organizm ludzki i sposoby przeciwdziałania negatywnym skutkom",
+        "Korzyści zdrowotne wynikające z regularnego podejmowania aktywności fizycznej",
+        "Praca w zespole profesjonalistów w środowisku wielokulturowym i wielonarodowościowym",
+        "Postawa promująca zdrowie i aktywność fizyczną",
+        "Umiejętności pracy zespołowej i odpowiedzialność za działania własne i członków zespołu",
+        "Umiejętności techniczne i taktyczne wybranych dyscyplin sportowo-rekreacyjnych",
+        "Społeczno-wychowawcza funkcja aktywności fizycznej w przygotowaniu do rekreacji",
+        "Organizacja odpowiedniej formy działalności sportowej i rekreacyjnej",
+        "Rozwój sprawności własnego organizmu poprzez dobór ćwiczeń"
+      ],
+      "exam_questions": [],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Trześniowski R.",
+        "Bondarowicz M.",
+        "Mazurek L.",
+        "Sozański H."
+      ],
+      "summary": "Przedmiot ma na celu doskonalenie ciała i funkcji psychomotorycznych studenta, kształtowanie nawyków związanych z kulturą fizyczną oraz promowanie zdrowego stylu życia. Student zdobywa umiejętności praktyczne w zakresie różnych dyscyplin sportowych i rekreacyjnych, rozwijając sprawność fizyczną i kompetencje społeczne."
+    },
+    {
+      "discipline": "Język angielski specjalistyczny",
+      "semester": "Rok I, semestr 1 i 2",
+      "topics": [
+        "Droga do zawodu higienisty stomatologicznego. Studia w Polsce i za granicą. Analiza porównawcza - podobieństwa i różnice",
+        "Miejsce pracy higienisty stomatologicznego. Personel dentystyczny. Rola higienisty stomatologicznego jako członka zespołu dentystycznego. Cechy osobowości",
+        "Podstawowa terminologia anatomiczna i słownictwo zawodowe w języku angielskim (poziom B2)",
+        "Przeprowadzanie wywiadu lekarskiego z pacjentem lub jego rodziną w języku angielskim",
+        "Uzyskiwanie od pacjenta najważniejszych informacji dotyczących zgłaszanych dolegliwości w języku angielskim",
+        "Przekazywanie informacji dotyczących realizacji obowiązków zespołowi stomatologicznemu w formie pisemnej lub ustnej w języku angielskim",
+        "Instruktaż higieniczno-żywieniowy w języku angielskim",
+        "Posługiwanie się językiem angielskim w mowie i piśmie ze szczególnym uwzględnieniem terminologii stomatologicznej (poziom B2)",
+        "Wyjaśnianie pacjentowi istoty wpływu sposobu żywienia na stan uzębienia w języku angielskim",
+        "Korzystanie z piśmiennictwa zawodowego w języku angielskim i podstawowa komunikacja zawodowa (poziom B2)"
+      ],
+      "exam_questions": [
+        "Przeprowadź wywiad lekarski z pacjentem zgłaszającym ból zęba w języku angielskim.",
+        "Wymień i opisz role członków zespołu dentystycznego w języku angielskim.",
+        "Przetłumacz na język angielski terminologię dotyczącą higieny stomatologicznej: 'skaling', 'piaskowanie', 'fluoryzacja'.",
+        "Przedstaw w formie prezentacji multimedialnej wpływ diety na zdrowie jamy ustnej."
+      ],
+      "key_procedures": [
+        "Przeprowadzanie wywiadu lekarskiego z pacjentem",
+        "Uzyskiwanie informacji od pacjenta dotyczących dolegliwości",
+        "Przekazywanie informacji zespołowi stomatologicznemu",
+        "Instruktaż higieniczno-żywieniowy dla pacjenta"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Szczepaniak Ewa",
+        "Sierakowska Justyna"
+      ],
+      "summary": "Celem przedmiotu jest kształcenie sprawności językowych w zakresie języka angielskiego specjalistycznego dla higieny stomatologicznej. Zakres obejmuje rozumienie tekstów zawodowych, tłumaczenia, komunikację z pacjentem i zespołem, oraz prezentacje tematów stomatologicznych na poziomie B2."
+    },
+    {
+      "discipline": "Stomatologia społeczna",
+      "semester": "III rok, semestr 5 lub 6 (w zależności od planu studiów)",
+      "topics": [
+        "Podstawy i regulacje prawne prowadzenia dokumentacji medycznej (papierowej i elektronicznej)",
+        "Funkcja dokumentacji medycznej w stomatologii i jej rodzaje",
+        "Zasady ogólnego sporządzania i prowadzenia dokumentacji medycznej",
+        "Ewidencja pacjentów, dokumentacja zbiorcza, wewnętrzna i zewnętrzna",
+        "Rodzaje skierowań i udostępnianie dokumentacji medycznej",
+        "Analiza zestawów dokumentacji w zależności od specjalności (modele diagnostyczne, fotografie, TK) oraz niestandardowej (POZ, szkoła, ośrodki zdrowia)",
+        "Rejestracja pacjentów",
+        "Wskaźniki stanu zdrowia jamy ustnej i ich rola w badaniach epidemiologicznych",
+        "Tworzenie wytycznych i celów zdrowotnych na podstawie wskaźników stanu zdrowia jamy ustnej",
+        "Podstawowy wywiad medyczny w stomatologii",
+        "Potrzeby zdrowotne rekomendowane przez ekspertów w zakresie stomatologii",
+        "Podstawowe pojęcia z zakresu zdrowia publicznego w kontekście stomatologii",
+        "Wpływ czynników behawioralnych, społeczno-ekonomicznych i środowiskowych na stan zdrowia populacji",
+        "Praktyczne umiejętności prowadzenia dokumentacji w gabinecie stomatologicznym różnych specjalności",
+        "Archiwizacja dokumentacji medycznej w formie papierowej i elektronicznej",
+        "Dokumentacja dotycząca działalności stomatologicznej",
+        "Wyznaczanie podstawowych wskaźników do oceny stanu zdrowia jamy ustnej",
+        "Określanie potrzeb zdrowotnych i planowanie działań profilaktycznych w stomatologii",
+        "Wykorzystanie mierników stanu zdrowia w analizie stanu zdrowia populacji"
+      ],
+      "exam_questions": [
+        "Omów zasady prowadzenia dokumentacji medycznej w stomatologii, uwzględniając zarówno formę papierową, jak i elektroniczną.",
+        "Jakie są główne wskaźniki stanu zdrowia jamy ustnej i jakie mają zastosowanie w badaniach epidemiologicznych?",
+        "W jaki sposób dokumentacja medyczna wpływa na jakość opieki stomatologicznej?",
+        "Opisz procedurę rejestracji pacjenta w gabinecie stomatologicznym oraz znaczenie prawidłowej ewidencji.",
+        "Jakie czynniki behawioralne, społeczno-ekonomiczne i środowiskowe wpływają na stan zdrowia jamy ustnej populacji?"
+      ],
+      "key_procedures": [
+        "Prowadzenie dokumentacji medycznej (papierowej i elektronicznej)",
+        "Rejestracja pacjentów i ewidencja danych",
+        "Archiwizacja dokumentacji medycznej",
+        "Przeprowadzanie podstawowego wywiadu medycznego",
+        "Analiza wskaźników stanu zdrowia jamy ustnej"
+      ],
+      "key_materials": [
+        "Dokumentacja medyczna (papierowa i elektroniczna)",
+        "Modele diagnostyczne",
+        "Zdjęcia rentgenowskie (RTG) i tomografia komputerowa (TK)",
+        "Skierowania medyczne",
+        "Formularze wywiadu medycznego"
+      ],
+      "key_authors": [
+        "Dąbrowska Ewa",
+        "Autorzy podręczników z zakresu stomatologii społecznej i zdrowia publicznego",
+        "Autorzy publikacji dotyczących dokumentacji medycznej i epidemiologii stomatologicznej"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami prowadzenia dokumentacji medycznej w stomatologii, wskaźnikami stanu zdrowia jamy ustnej oraz metodami analizy danych epidemiologicznych. Studenci zdobędą umiejętności praktyczne w zakresie rejestracji pacjentów, archiwizacji dokumentacji i planowania działań profilaktycznych."
+    },
+    {
+      "discipline": "Adhezja w stomatologii",
+      "semester": "2",
+      "topics": [
+        "Definicja adhezji, rys historyczny, podział materiałów adhezyjnych. Wskazania i przeciwskazania do stosowania materiałów adhezyjnych. Sposoby uzyskania adhezji. Adhezja do szkliwa, zębiny i materiałów stomatologicznych",
+        "Czynniki adhezyjne. Podział i praktyczne zastosowanie czynników łączących",
+        "Materiały adhezyjne. Podział, właściwości, zastosowanie kliniczne",
+        "Włókna szklane w stomatologii",
+        "Adhezja w protetyce i ortodoncji"
+      ],
+      "exam_questions": [
+        "Prezentacja na temat wybranego materiału adhezyjnego i jego zastosowania klinicznego"
+      ],
+      "key_procedures": [
+        "Procedury adhezyjnego przygotowania powierzchni szkliwa i zębiny",
+        "Asystowanie w trakcie zabiegów z wykorzystaniem materiałów adhezyjnych"
+      ],
+      "key_materials": [
+        "Materiały kompozytowe",
+        "Szklano-jonomerowe materiały wypełnieniowe",
+        "Włókna szklane",
+        "Czynniki łączące (primer, adhezja, bonding)"
+      ],
+      "key_authors": [
+        "Jańczuk Zdzisław",
+        "Kaczmarek Urszula",
+        "Lipski Mariusz",
+        "Jodkowska Ewa",
+        "Wagner Lidia",
+        "Tomakiewicz Małgorzata"
+      ],
+      "summary": "Przedmiot ma na celu doskonalenie znajomości technik adhezyjnych w stomatologii, umiejętności posługiwania się materiałami adhezyjnymi oraz przygotowanie do asystowania w zabiegach z ich wykorzystaniem. Obejmuje klasyfikację, właściwości, zastosowanie kliniczne materiałów adhezyjnych oraz procedury przygotowania powierzchni zębów i biomateriałów."
+    },
+    {
+      "discipline": "Ergonomia i asystowanie w gabinecie stomatologicznym",
+      "semester": "III",
+      "topics": [
+        "Zagrożenia dla zdrowia i życia w środowisku pracy gabinetu stomatologicznego",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Narzędzia i instrumentarium stosowane w stomatologii ogólnej i specjalistycznej",
+        "Rodzaje zabiegów w poszczególnych specjalnościach stomatologicznych",
+        "Zasady asystowania w trakcie zabiegów stomatologicznych (praca na 4 i 6 rąk)",
+        "Zasady wykonywania zabiegów stomatologicznych zgodnie z ergonomią pracy",
+        "Czynniki ryzyka w zawodzie higienistki stomatologicznej i zapobieganie wypaleniu zawodowemu",
+        "Organizacja stanowiska pracy zgodnie z wymaganiami ergonomii i przepisami BHP",
+        "Identyfikacja instrumentów stomatologicznych w gabinetach ogólnych i specjalistycznych",
+        "Rozpoznawanie czynników szkodliwych i uciążliwych w miejscu pracy",
+        "Zasady zapobiegania chorobom zawodowym (aktywność fizyczna, relaksacja, radzenie sobie ze stresem)",
+        "Praca w zespole zapewniającym ciągłość opieki nad pacjentem",
+        "Przygotowanie pola operacyjnego i aktywne asystowanie lekarzowi w trakcie postępowania leczniczego",
+        "Zakładanie koferdamu",
+        "Współdziałanie i praca w grupie przyjmując rolę lidera lub członka zespołu",
+        "Rozwiązywanie problemów związanych z wykonywaniem zawodu higienistki stomatologicznej",
+        "Realizacja zadań z zachowaniem bezpieczeństwa własnego i otoczenia"
+      ],
+      "exam_questions": [
+        "Omów zagrożenia dla zdrowia wynikające z wykonywania zawodu higienistki stomatologicznej i sposoby ich zapobiegania.",
+        "Zasady organizacji stanowiska pracy zgodnie z wymaganiami ergonomii i przepisami BHP w gabinecie stomatologicznym.",
+        "Rola higienistki stomatologicznej w zespole stomatologicznym – praca na 4 i 6 rąk.",
+        "Przygotowanie gabinetu i pacjenta do zabiegu stomatologicznego – procedury i wyposażenie.",
+        "Identyfikacja instrumentów stomatologicznych stosowanych w gabinetach ogólnych i specjalistycznych.",
+        "Zasady zapobiegania chorobom zawodowym w zawodzie higienistki stomatologicznej."
+      ],
+      "key_procedures": [
+        "Praca na 4 i 6 rąkach w zespole stomatologicznym",
+        "Przygotowanie pola operacyjnego do zabiegu",
+        "Zakładanie koferdamu",
+        "Organizacja stanowiska pracy zgodnie z zasadami ergonomii",
+        "Postępowanie w przypadku zagrożeń dla zdrowia w gabinecie stomatologicznym"
+      ],
+      "key_materials": [
+        "Instrumentarium stomatologiczne ogólne i specjalistyczne",
+        "Materiały do dezynfekcji i sterylizacji",
+        "Koferdam i akcesoria",
+        "Środki ochrony indywidualnej (rękawiczki, maski, okulary, fartuchy)",
+        "Symulatory fantomowe do ćwiczeń praktycznych"
+      ],
+      "key_authors": [
+        "Bagińska Joanna",
+        "Autorzy podręczników z zakresu ergonomii stomatologicznej i asystowania w gabinecie stomatologicznym (np. autorzy publikacji z zakresu higieny stomatologicznej i organizacji pracy w stomatologii)"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami ergonomii stomatologicznej, organizacją pracy w gabinecie oraz nabycie umiejętności asystowania w trakcie zabiegów stomatologicznych. Obejmuje również identyfikację zagrożeń zawodowych i sposoby ich minimalizacji, a także kształtowanie kompetencji pracy zespołowej i przestrzegania zasad bezpieczeństwa."
+    },
+    {
+      "discipline": "Higiena stomatologiczna i profilaktyka próchnicy",
+      "semester": "III rok, semestr 3",
+      "topics": [
+        "Anatomia i fizjologia narządu żucia",
+        "Podstawy stomatologii dziecięcej",
+        "Podstawy stomatologii zachowawczej i endodoncji",
+        "Podstawy żywienia",
+        "Materiałoznawstwo stomatologiczne",
+        "Metody profilaktyki indywidualnej i grupowej w zależności od wieku pacjenta",
+        "Zasady prowadzenia ciężarnej w zakresie podstawowej opieki stomatologicznej",
+        "Zasady planowania i ewaluacji działań profilaktycznych",
+        "Zasady promocji zdrowia i zdrowego trybu życia",
+        "Zasady zdrowego trybu życia",
+        "Tworzenie, realizacja i ocena wpływu programów społecznych i profilaktycznych na zdrowie",
+        "Zasady układania jadłospisów oraz normy żywienia i wyżywienia",
+        "Zasady postępowania dietetycznego w chorobach narządu żucia",
+        "Edukacja zdrowotna dostosowana do wieku pacjenta",
+        "Zapobieganie występowaniu próchnicy zębów, chorób dziąseł, przyzębia i błony śluzowej jamy ustnej",
+        "Instruktaż higieniczno-żywieniowy",
+        "Działania na rzecz zdrowia jamy ustnej w różnych środowiskach społecznych",
+        "Planowanie form i metod edukacji indywidualnej i grupowej w zakresie promocji zdrowia jamy ustnej",
+        "Metody współdziałania z opiekunami dziecka w realizacji programu promocji zdrowia",
+        "Ocena i analiza zachowań prozdrowotnych pacjenta",
+        "Potrzeby zdrowotne i planowanie działań z zakresu profilaktyki chorób jamy ustnej",
+        "Mierniki stanu zdrowia w analizie stanu zdrowia populacji",
+        "Zabiegi higienizacyjne u pacjentów",
+        "Profilaktyka indywidualna i grupowa dostosowana do wieku pacjentów",
+        "Zabiegi pielęgnacyjne oraz stomatologiczne profilaktyczne i lecznicze u osób ze szczególnymi potrzebami",
+        "Identyfikowanie kulturowych i społeczno-ekonomicznych uwarunkowań stylu życia i zachowań zdrowotnych",
+        "Porady na temat racjonalnego odżywiania w celu zachowania zdrowia jamy ustnej",
+        "Zapobieganie wystąpieniu chorób jamy ustnej poprzez odpowiedni sposób żywienia"
+      ],
+      "exam_questions": [
+        "Test pisemny (20 pytań zamkniętych z 4 odpowiedziami) obejmujący wiedzę z zakresu higieny stomatologicznej, profilaktyki próchnicy, metod higienizacyjnych, zasad żywienia i promocji zdrowia jamy ustnej."
+      ],
+      "key_procedures": [
+        "Zabiegi higienizacyjne (skaling, piaskowanie, fluoryzacja)",
+        "Instruktaż higieny jamy ustnej",
+        "Edukacja zdrowotna pacjentów",
+        "Planowanie i ewaluacja programów profilaktycznych",
+        "Zabiegi pielęgnacyjne u osób ze szczególnymi potrzebami"
+      ],
+      "key_materials": [
+        "Środki do fluoryzacji (żele, lakiery, pianki)",
+        "Materiały do piaskowania (proszki do piaskowania)",
+        "Środki do higieny jamy ustnej (pasty, szczoteczki, nici dentystyczne, irygatory)",
+        "Materiały edukacyjne (ulotki, plansze, modele fantomowe)",
+        "Materiały do planowania jadłospisów (tabele żywieniowe, normy)"
+      ],
+      "key_authors": [
+        "Kochańska Anna",
+        "Autorzy podręczników z zakresu stomatologii dziecięcej i higieny stomatologicznej (np. W. Chałas, M. Szpringer-Nodzak, A. Wiercińska-Drapało, H. Turska-Szybka)",
+        "Autorzy publikacji z zakresu promocji zdrowia i żywienia (np. M. Jarosz, J. Gawęcki)",
+        "Autorzy materiałów z zakresu profilaktyki stomatologicznej (np. F. García-Godoy, S. K. Haraszthy)"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności z zakresu profilaktyki chorób jamy ustnej, planowania i realizacji programów profilaktycznych oraz edukacji zdrowotnej pacjentów w różnych grupach wiekowych. Obejmuje zagadnienia higieny stomatologicznej, metod higienizacyjnych, zasad żywienia, promocji zdrowia oraz współpracy z pacjentami i ich opiekunami."
+    },
+    {
+      "discipline": "Podstawy chorób przyzębia",
+      "semester": "III rok, semestr 5",
+      "topics": [
+        "Anatomia i fizjologia przyzębia oraz błony śluzowej jamy ustnej",
+        "Metody oceny klinicznej przyzębia i instrumentarium diagnostyczne",
+        "Techniki higieny domowej i profesjonalnej w periodontologii",
+        "Diagnostyka radiologiczna w chorobach przyzębia (zdjęcia wewnątrzustne, pantomogram, CBCT)",
+        "Skład i rola śliny oraz płytki nazębnej w etiologii chorób przyzębia",
+        "Zabiegi usuwania złogów nazębnych (skaling naddziąsłowy i poddziąsłowy)",
+        "Edukacja pacjenta w zakresie profilaktyki chorób przyzębia i jamy ustnej"
+      ],
+      "exam_questions": [
+        "Opisz budowę i funkcję przyzębia oraz jego rolę w utrzymaniu zdrowia jamy ustnej.",
+        "Wymień i scharakteryzuj metody oceny klinicznej stanu przyzębia.",
+        "Jakie są wskazania i przeciwskazania do przeprowadzenia profesjonalnego zabiegu higienizacyjnego?",
+        "Opisz techniki skalingu naddziąsłowego i poddziąsłowego, uwzględniając stosowane narzędzia.",
+        "Jakie znaczenie ma diagnostyka radiologiczna w ocenie chorób przyzębia?"
+      ],
+      "key_procedures": [
+        "Ocena kliniczna przyzębia (np. pomiar głębokości kieszonek dziąsłowych, wskaźnik płytki nazębnej)",
+        "Skaling naddziąsłowy i poddziąsłowy (ręczny i ultradźwiękowy)",
+        "Usuwanie przebarwień i osadów przy użyciu piaskarki",
+        "Interpretacja zdjęć radiologicznych (pantomogram, CBCT) w diagnostyce periodontologicznej"
+      ],
+      "key_materials": [
+        "Skalery ręczne i ultradźwiękowe",
+        "Kirety periodontologiczne",
+        "Piaskarki do usuwania przebarwień",
+        "Środki pomocnicze do higieny domowej (np. nici dentystyczne, szczoteczki międzyzębowe)"
+      ],
+      "key_authors": [
+        "Lindhe J., Lang N.P., Karring T. - 'Clinical Periodontology and Implant Dentistry'",
+        "Newman M.G., Takei H.H., Klokkevold P.R., Carranza F.A. - 'Carranza's Clinical Periodontology'",
+        "Lang N.P., Bartold P.M. - 'Periodontology in the tradition of clinical excellence'",
+        "Ainamo J., Barmes D.E., Beagrie G.S., Cutress T.W., Martin J.A., Sardo-Infirri J. - 'Development of the World Health Organization (WHO) Community Periodontal Index of Treatment Needs (CPITN)'"
+      ],
+      "summary": "Przedmiot ma na celu zdobycie przez studentów wiedzy teoretycznej i umiejętności praktycznych z zakresu periodontologii, w tym anatomii przyzębia, metod diagnostycznych, technik higienizacyjnych oraz interpretacji badań radiologicznych. Obejmuje również edukację pacjentów w zakresie profilaktyki chorób przyzębia i jamy ustnej."
+    },
+    {
+      "discipline": "Podstawy protetyki stomatologicznej",
+      "semester": "III rok, semestr 5",
+      "topics": [
+        "Zasady planowania leczenia protetycznego",
+        "Podziały i systematyka uzupełnień protetycznych",
+        "Zagrożenia związane ze stosowaniem uzupełnień protetycznych",
+        "Zasady postępowania klinicznego i laboratoryjnego w wykonawstwie uzupełnień protetycznych stałych i ruchomych",
+        "Wykonywanie wycisków protetycznych",
+        "Rodzaje protez i kliniczne oraz podstawowe techniczno-laboratoryjne procedury wykonawstwa protez",
+        "Zasady przygotowania pacjenta do leczenia protetycznego",
+        "Metody stosowane w zabiegach domowej higienizacji protez",
+        "Zasady opieki stomatologicznej nad pacjentami w wieku starszym",
+        "Zmiany narządu żucia w okresie starzenia się",
+        "Materiały stomatologiczne: definicje, klasyfikacje, wymagania, skład, budowa, wiązanie, właściwości, przeznaczenie i sposób użycia",
+        "Materiały pomocnicze w protetyce stomatologicznej",
+        "Zjawisko adhezji i mechanizmy wytwarzania adhezyjnego połączenia w stomatologii"
+      ],
+      "exam_questions": [
+        "Omów zasady planowania leczenia protetycznego.",
+        "Wymień i scharakteryzuj rodzaje uzupełnień protetycznych.",
+        "Jakie zagrożenia wiążą się ze stosowaniem uzupełnień protetycznych?",
+        "Opisz procedurę wykonywania wycisku protetycznego.",
+        "Jakie są podstawowe techniczno-laboratoryjne procedury wykonawstwa protez ruchomych?",
+        "Jakie materiały stomatologiczne są stosowane w protetyce i jakie są ich właściwości?",
+        "Wyjaśnij zjawisko adhezji w stomatologii i jego znaczenie w protetyce."
+      ],
+      "key_procedures": [
+        "Pobieranie wycisków protetycznych",
+        "Przygotowanie pacjenta do leczenia protetycznego",
+        "Procedury adhezyjnego przygotowania powierzchni szkliwa i zębiny",
+        "Techniki laboratoryjne wykonawstwa protez stałych i ruchomych",
+        "Metody higienizacji protez stomatologicznych"
+      ],
+      "key_materials": [
+        "Materiały wyciskowe (np. alginiany, silikony)",
+        "Materiały do modelowania (np. woski protetyczne)",
+        "Materiały do wykonania protez (np. akryle, kompozytowe tworzywa protetyczne)",
+        "Materiały adhezyjne (np. systemy wiążące do szkliwa i zębiny)",
+        "Materiały pomocnicze (np. środki dezynfekcyjne, środki do czyszczenia protez)"
+      ],
+      "key_authors": [
+        "Sierpińska Teresa",
+        "Proffit William R.",
+        "Rosenstiel Stephen F.",
+        "Fenton Arthur H.",
+        "Zarb Gordon A."
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy oraz umiejętności z zakresu protetyki stomatologicznej, w tym zasad planowania leczenia protetycznego, stosowania materiałów stomatologicznych, wykonywania wycisków oraz postępowania klinicznego i laboratoryjnego. Zakres obejmuje również zagadnienia związane z higieną jamy ustnej i protez, a także opieką nad pacjentami w wieku starszym."
+    },
+    {
+      "discipline": "Podstawy ortodoncji",
+      "semester": "III rok studiów, semestr 5 lub 6 (dokładny numer nie określony w syllabusie)",
+      "topics": [
+        "Etiologia i profilaktyka wad zgryzu",
+        "Diagnostyka ortodontyczna (badanie kliniczne, analiza modeli, dokumentacja ortodontyczna)",
+        "Podstawy leczenia ortodontycznego (aparatami zdejmowanymi, stałymi, cienkołukowymi i grubołukowymi)",
+        "Instrumentarium ortodontyczne i jego obsługa",
+        "Zasady prowadzenia dokumentacji ortodontycznej (w tym dokumentacja fotograficzna i modele diagnostyczne)",
+        "Zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w gabinecie ortodontycznym",
+        "Organizacja i zarządzanie gabinetem stomatologicznym w kontekście ortodoncji",
+        "Procedury asystowania w ortodoncji (zakładanie/usuwanie separacji, asystowanie przy klejeniu zamków, zakładanie łuków leczniczych, zdejmowanie kleju po zdjęciu zamków)",
+        "Instruktaż higieny i profilaktyki przeciwpróchnicowej u pacjentów z aparatami ortodontycznymi",
+        "Rodzaje wycisków i ich pobieranie w ortodoncji",
+        "Anatomia radiologiczna zębów i struktur twarzoczaszki (zdjęcia wewnątrzustne, pantomogram, cefalometria, CBCT)",
+        "Rola higienistki stomatologicznej w profilaktyce i leczeniu ortodontycznym"
+      ],
+      "exam_questions": [
+        "Omów etiopatogenezę i profilaktykę wad zgryzu.",
+        "Scharakteryzuj podstawowe typy aparatów ortodontycznych (zdejmowane, stałe, cienkołukowe, grubołukowe).",
+        "Opisz zasady przygotowania dokumentacji ortodontycznej, w tym dokumentacji fotograficznej i modeli diagnostycznych.",
+        "Wyjaśnij rolę higienistki stomatologicznej w procesie leczenia ortodontycznego.",
+        "Zdefiniuj i scharakteryzuj podstawowe instrumentarium ortodontyczne oraz jego zastosowanie.",
+        "Opisz procedury asystowania przy zakładaniu i zdejmowaniu aparatów ortodontycznych (np. separacji, zamków, łuków).",
+        "Przedstaw zasady aseptyki i antyseptyki w gabinecie ortodontycznym.",
+        "Omów metody diagnostyczne stosowane w ortodoncji (badanie kliniczne, analiza modeli, badania radiologiczne)."
+      ],
+      "key_procedures": [
+        "Zakładanie i zdejmowanie separacji",
+        "Asystowanie przy klejeniu zamków ortodontycznych (metoda bezpośrednia i pośrednia)",
+        "Zakładanie i zdejmowanie łuków leczniczych",
+        "Zakładanie i zdejmowanie ligatur oraz wiązań metalowych",
+        "Zakładanie wyciągów międzyszczękowych",
+        "Zdejmowanie kleju po zdjęciu zamków ortodontycznych",
+        "Polerowanie zębów po zdjęciu aparatu ortodontycznego",
+        "Pobieranie wycisków w ortodoncji",
+        "Przygotowanie stanowiska do zabiegów ortodontycznych",
+        "Instruktaż higieny jamy ustnej u pacjentów z aparatami ortodontycznymi"
+      ],
+      "key_materials": [
+        "Separatory ortodontyczne",
+        "Zamki ortodontyczne (metalowe, ceramiczne)",
+        "Łuki ortodontyczne (różne typy)",
+        "Ligatury elastyczne i metalowe",
+        "Wiązania metalowe",
+        "Wyciągi międzyszczękowe",
+        "Materiały do klejenia zamków (kompozyty, cementy szkło-jonomerowe)",
+        "Materiały do zdejmowania kleju (np. wiertła diamentowe, polerki)",
+        "Materiały do pobierania wycisków (algina, silikony)",
+        "Środki do dezynfekcji i sterylizacji narzędzi ortodontycznych"
+      ],
+      "key_authors": [
+        "Grodzka Irena",
+        "Proffit William R.",
+        "Tweed Charles H.",
+        "Angle Edward H.",
+        "Begg Peter",
+        "Moyers Robert E.",
+        "Graber Thomas M.",
+        "Van der Linden Frans P.G.M.",
+        "Bishara Sami A.",
+        "Proffit William R. (red.)"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z podstawami diagnostyki, profilaktyki i leczenia wad zgryzu. Obejmuje zarówno teorię, jak i praktyczne umiejętności niezbędne do asystowania w gabinecie ortodontycznym, w tym obsługę aparatów ortodontycznych, prowadzenie dokumentacji oraz edukację pacjentów w zakresie higieny i profilaktyki. Kurs przygotowuje do współpracy z lekarzem ortodontą w procesie kompleksowej opieki nad pacjentem."
+    },
+    {
+      "discipline": "Podstawy chirurgii stomatologicznej i szczękowo-twarzowej",
+      "semester": "III rok, semestr 5 (lub 6 w zależności od organizacji roku akademickiego)",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Zmiany patologiczne w schorzeniach narządu żucia",
+        "Zasady organizacji i zarządzania gabinetem stomatologicznym",
+        "Prawa i obowiązki pracownika oraz instytucji w zakresie bezpieczeństwa i higieny pracy",
+        "Przepisy prawa i procedury zapobiegania zakażeniom w placówkach medycznych",
+        "Wyposażenie i zasady działania sprzętu stomatologicznego",
+        "Przygotowanie gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Narzędzia i instrumentarium stosowane w stomatologii",
+        "Przepisy prawa dotyczące prowadzenia dokumentacji medycznej",
+        "Zasady przeprowadzania wywiadu medycznego",
+        "Procedury kwalifikacji pacjentów do zabiegów stomatologicznych",
+        "Rodzaje zabiegów w poszczególnych specjalnościach stomatologicznych",
+        "Zasady asystowania w zabiegach stomatologicznych (praca na 4 i 6 rąk)",
+        "Objawy, przebieg i postępowanie w jednostkach chorobowych jamy ustnej, głowy i szyi",
+        "Wady wrodzone i nabyte w obrębie twarzoczaszki",
+        "Związki między chorobami ogólnoustrojowymi a zdrowiem jamy ustnej",
+        "Zasady przygotowania pacjenta do zabiegów chirurgicznych i periodontologicznych",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Zapobieganie chorobom jamy ustnej",
+        "Etiopatogeneza bakteryjnych chorób jamy ustnej",
+        "Metody oceny podstawowych funkcji życiowych (temperatura, tętno, ciśnienie, oddech, glikemia)",
+        "Zasady udzielania pierwszej pomocy przedlekarskiej w stanach zagrożenia życia",
+        "Postępowanie w urazach, złamaniach, krwawieniach, oparzeniach i odmrożeniach",
+        "Przygotowanie materiału opatrunkowego, narzędzi i bielizny do sterylizacji",
+        "Techniki mycia rąk",
+        "Opieka stomatologiczna nad dziećmi i osobami z niepełnosprawnością, obłożnie chorymi i z chorobą nowotworową",
+        "Pielęgnacja chorego w trakcie i po radioterapii"
+      ],
+      "exam_questions": [
+        "Opisz stosunki topograficzne między narządami twarzoczaszki i szyi.",
+        "Wymień i scharakteryzuj zmiany patologiczne w schorzeniach narządu żucia.",
+        "Jakie są zasady organizacji i zarządzania gabinetem stomatologicznym?",
+        "Jakie przepisy prawa regulują bezpieczeństwo i higienę pracy w gabinecie stomatologicznym?",
+        "Jakie procedury obowiązują w placówkach medycznych w zakresie zapobiegania zakażeniom?",
+        "Wymień i opisz podstawowe narzędzia i instrumentarium stosowane w chirurgii stomatologicznej.",
+        "Jakie są zalecenia przedzabiegowe i pozabiegowe w stomatologii chirurgicznej?",
+        "Jakie są zasady udzielania pierwszej pomocy w stanach nagłych w gabinecie stomatologicznym?"
+      ],
+      "key_procedures": [
+        "Asystowanie w zabiegach stomatologicznych (praca na 4 i 6 rąk)",
+        "Przygotowanie gabinetu i stanowiska pracy lekarza dentysty",
+        "Bieżąca konserwacja sprzętu stomatologicznego",
+        "Sterylizacja narzędzi i materiałów opatrunkowych",
+        "Mycie rąk zgodnie z technikami aseptycznymi",
+        "Przeprowadzanie podstawowego wywiadu medycznego",
+        "Kwalifikacja pacjentów do zabiegów stomatologicznych",
+        "Postępowanie w przypadku urazów, krwawień i stanów zagrożenia życia",
+        "Opieka nad pacjentami z niepełnosprawnością i chorobami ogólnoustrojowymi"
+      ],
+      "key_materials": [
+        "Materiał opatrunkowy",
+        "Narzędzia stomatologiczne (kleszcze, dźwignie, wiertła, itp.)",
+        "Środki dezynfekcyjne i antyseptyczne",
+        "Materiały do sterylizacji (tace, pakiety, wskaźniki sterylizacji)",
+        "Środki ochrony indywidualnej (rękawiczki, maski, okulary, fartuchy)",
+        "Materiały do dokumentacji medycznej (karty pacjenta, formularze zgody)",
+        "Środki do pierwszej pomocy (opatrzenia, środki hemostatyczne)"
+      ],
+      "key_authors": [
+        "Antonowicz Bożena",
+        "Pracownicy naukowo-dydaktyczni Zakładu Chirurgii Stomatologicznej UMB"
+      ],
+      "summary": "Przedmiot ma na celu przygotowanie studentów do pracy w gabinecie stomatologicznym, ze szczególnym uwzględnieniem aspektów chirurgii stomatologicznej i szczękowo-twarzowej. Obejmuje zagadnienia związane z organizacją stanowiska pracy, procedurami aseptycznymi, asystowaniem w zabiegach, dokumentacją medyczną oraz postępowaniem w stanach nagłych. Kształtuje umiejętności praktyczne i wiedzę teoretyczną niezbędną do współpracy z lekarzem dentystą."
+    },
+    {
+      "discipline": "Patologia jamy ustnej",
+      "semester": "3",
+      "topics": [
+        "Topografia tkanek zęba",
+        "Morfologia choroby próchnicowej tkanek zmineralizowanych zęba",
+        "Diagnostyka patomorfologiczna wybranych stanów zapalnych tkanek okołowierzchołkowych",
+        "Morfologiczne wykładniki chorób miazgi zęba (pulpopatie)",
+        "Morfogeneza i diagnostyka histopatologiczna torbieli szczęki (torbiele prawdziwe - zebopochodne i niezębopochodne; torbiele rzekome) i tkanek miękkich jamy ustnej, twarzy i szyi",
+        "Choroby przyzębia; definicja; patomechanizm",
+        "Podział morfologiczno-kliniczny chorób przyzębia",
+        "Zmiany histopatologiczne w chorobach przyzębia, zwłaszcza w przebiegu paradontopatii o charakterze infekcyjnym",
+        "Zapalenia dziąsła (gingivitis) i zapalenia przyzębia (periodontitis)",
+        "Diagnostyka morfologiczna zaburzeń w rogowaceniu lub złuszczaniu nabłonka jamy ustnej",
+        "Choroby jamy ustnej o przewadze zmian pęcherzykowych",
+        "Zmiany martwiczo-wrzodziejące w jamy ustnej",
+        "Choroby jamy ustnej przebiegające z zanikiem błony śluzowej, ze szczególnym uwzględnieniem histokliniki liszaja płaskiego (Lichen planus)",
+        "Schorzenia przerostowe tkanki łącznej jamy ustnej i zmiany guzopodobne",
+        "Histoklinika nadziąślaków i ziarniniaka naczyniastego",
+        "Obraz morfologiczny najczęstszych chorób nienowotworowych i nowotworów języka",
+        "Patologia ślinianek",
+        "Choroby nienowotworowe ślinianek, ze szczególnym uwzględnieniem kamicy, zapalenia i torbieli",
+        "Nowotwory łagodne i złośliwe ślinianek",
+        "Stany przedrakowe jamy ustnej",
+        "Nowotwory łagodne i złośliwe jamy ustnej pochodzenia nabłonkowego",
+        "Histoklinika raka jamy ustnej, ze szczególnym uwzględnieniem ca in situ",
+        "Obraz morfologiczno-kliniczny najczęstszych guzów pochodzenia zębowego",
+        "Epidemiologia nowotworów jamy ustnej, głowy i szyi",
+        "Badania biopsyjne i cytologiczne oraz ich znaczenie w diagnostyce patomorfologicznej zmian w jamie ustnej",
+        "Podstawowe metody badawcze stosowane w diagnostyce patomorfologicznej zmian w jamie ustnej"
+      ],
+      "exam_questions": [
+        "Omów etiologię, objawy i diagnostykę chorób próchnicowych tkanek zmineralizowanych zęba.",
+        "Schradyzuj patomechanizm chorób przyzębia, ze szczególnym uwzględnieniem zapaleń dziąsła i przyzębia.",
+        "Opisz histoklinikę liszaja płaskiego (Lichen planus) i jego znaczenie w diagnostyce różnicowej chorób jamy ustnej.",
+        "Porównaj cechy morfologiczne nowotworów łagodnych i złośliwych ślinianek.",
+        "Wyjaśnij znaczenie badań biopsyjnych i cytologicznych w diagnostyce patomorfologicznej zmian w jamie ustnej."
+      ],
+      "key_procedures": [
+        "Pobieranie materiału biopsyjnego",
+        "Zabezpieczenie materiału biopsyjnego",
+        "Ocena histopatologiczna materiału biopsyjnego",
+        "Diagnostyka różnicowa zmian chorobowych jamy ustnej",
+        "Ocena zmian patologicznych w tkankach zęba i przyzębia"
+      ],
+      "key_materials": [
+        "Materiał biopsyjny z jamy ustnej",
+        "Odczynniki histochemiczne stosowane w diagnostyce patomorfologicznej",
+        "Preparaty histopatologiczne tkanki jamy ustnej"
+      ],
+      "key_authors": [
+        "Koda Mariusz",
+        "Autorzy podręczników z zakresu patologii jamy ustnej (np. Robbins i Cotran, Patologia ogólna i kliniczna)",
+        "Autorzy publikacji z zakresu histopatologii jamy ustnej"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z diagnostyką chorób tkanek miękkich i twardych jamy ustnej, głównie w oparciu o ocenę morfologiczną zmian. Obejmuje mechanizmy powstawania patologii, prawidłowe pobieranie i zabezpieczanie materiału biopsyjnego oraz diagnostykę chorób onkologicznych. Szczególny nacisk położony jest na powiązanie objawów klinicznych z nieprawidłowościami morfologicznymi."
+    },
+    {
+      "discipline": "Periodontologia kliniczna",
+      "semester": "4",
+      "topics": [
+        "Promocja zdrowia i profilaktyka chorób przyzębia",
+        "Etiopatogeneza chorób przyzębia",
+        "Diagnostyka chorób przyzębia",
+        "Leczenie niechirurgiczne chorób przyzębia",
+        "Leczenie chirurgiczne chorób przyzębia",
+        "Chirurgia śluzówkowo-dziąsłowa",
+        "Zagrożenia dla zdrowia w środowisku pracy stomatologicznej",
+        "Zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w stomatologii",
+        "Przepisy prawa dotyczące ochrony pracy i środowiska w gabinecie stomatologicznym",
+        "Wyposażenie i zasady działania sprzętu w gabinecie stomatologicznym",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Narzędzia i instrumentarium w periodontologii",
+        "Podstawowy wywiad medyczny i kwalifikacja pacjentów do zabiegów",
+        "Wskaźniki oceny zdrowia jamy ustnej",
+        "Zasady asystowania w zabiegach stomatologicznych (praca na 4 i 6 rąk)",
+        "Zasady ergonomii pracy w stomatologii",
+        "Objawy i postępowanie w jednostkach chorobowych jamy ustnej, głowy i szyi",
+        "Związki pomiędzy chorobami ogólnoustrojowymi a zdrowiem jamy ustnej",
+        "Zasady planowania i ewaluacji działań profilaktycznych",
+        "Zabiegi domowej higienizacji i środki pomocnicze",
+        "Profesjonalne zabiegi higienizacyjne – wskazania, przeciwskazania, instrumentarium",
+        "Zasady przygotowania pacjenta do zabiegów chirurgicznych i periodontologicznych",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii"
+      ],
+      "exam_questions": [
+        "Omów etiologię i patogenezę chorób przyzębia.",
+        "Schradyfikuj metody diagnostyczne stosowane w periodontologii.",
+        "Porównaj leczenie niechirurgiczne i chirurgiczne chorób przyzębia.",
+        "Wymień zasady aseptyki i antyseptyki w gabinecie stomatologicznym.",
+        "Opisz procedurę przygotowania pacjenta do zabiegu periodontologicznego."
+      ],
+      "key_procedures": [
+        "Badanie periodontologiczne",
+        "Skaling i root planing",
+        "Kiretaż otwarty i zamknięty",
+        "Chirurgia śluzówkowo-dziąsłowa",
+        "Profesjonalne czyszczenie zębów (higienizacja)",
+        "Asystowanie przy zabiegach stomatologicznych"
+      ],
+      "key_materials": [
+        "Środki dezynfekcyjne",
+        "Materiały opatrunkowe",
+        "Instrumentarium periodontologiczne (kirety, skaler, piaskownica)",
+        "Środki do sterylizacji",
+        "Materiały do znieczulenia miejscowego"
+      ],
+      "key_authors": [
+        "Lindhe J.",
+        "Lang N.P.",
+        "Karring T.",
+        "Newman M.G.",
+        "Carranza F.A.",
+        "Socransky S.S.",
+        "Haffajee A.D."
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy i umiejętności z zakresu diagnostyki, profilaktyki oraz leczenia chorób przyzębia i zapaleń okołowszczepowych. Obejmuje zagadnienia związane z etiologią, patogenezą, metodami leczenia zachowawczego i chirurgicznego, a także zasadami higieny jamy ustnej i organizacji pracy w gabinecie stomatologicznym."
+    },
+    {
+      "discipline": "Radiologia stomatologiczna",
+      "semester": "III rok, semestr 3",
+      "topics": [
+        "Fizyczne podstawy radiologii i promieniowania RTG",
+        "Ochrona radiologiczna pacjenta i personelu",
+        "Anatomia radiologiczna zębów i struktur twarzoczaszki",
+        "Metody wykonywania zdjęć wewnątrzustnych i zewnątrzustnych",
+        "Pantomogramia, zdjęcia cefalometryczne i ich zastosowanie",
+        "Zastosowanie CBCT w diagnostyce stomatologicznej",
+        "Ultrasonografia, tomografia komputerowa i rezonans magnetyczny w stomatologii",
+        "Ocena szkodliwości dawki promieniowania jonizującego"
+      ],
+      "exam_questions": [
+        "Omów mechanizmy oddziaływania promieniowania jonizującego na organizm ludzki oraz jego zastosowanie w diagnostyce i terapii stomatologicznej.",
+        "Scharakteryzuj podstawowe zasady ochrony radiologicznej pacjenta i personelu medycznego.",
+        "Wymień i opisz metody wykonywania zdjęć wewnątrzustnych oraz zewnątrzustnych stosowanych w stomatologii."
+      ],
+      "key_procedures": [
+        "Wykonywanie zdjęć wewnątrzustnych (przylegających)",
+        "Wykonywanie pantomogramów",
+        "Wykonywanie zdjęć cefalometrycznych",
+        "Ocena jakości zdjęć radiologicznych w stomatologii",
+        "Zastosowanie CBCT w diagnostyce stomatologicznej"
+      ],
+      "key_materials": [
+        "Filmy rentgenowskie do zdjęć wewnątrzustnych",
+        "Płyty pantomograficzne",
+        "Materiały kontrastowe (w zależności od procedury)",
+        "Oprogramowanie do analizy zdjęć CBCT"
+      ],
+      "key_authors": [
+        "Mielczarek Anna",
+        "Jańczuk Zdzisław",
+        "Różyło-Kalinowska Iwona",
+        "Różyło Tomasz K.",
+        "White S.C.",
+        "Pharoah M.J."
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z fizycznymi podstawami radiologii, zasadami ochrony radiologicznej oraz technikami obrazowania stosowanymi w stomatologii. Studenci zdobywają umiejętności rozpoznawania struktur anatomicznych na zdjęciach rentgenowskich oraz oceny jakości badań obrazowych, w tym CBCT. Kurs obejmuje również aspekty bezpieczeństwa pracy z promieniowaniem jonizującym."
+    },
+    {
+      "discipline": "Aspekty prawa w stomatologii",
+      "semester": "IV",
+      "topics": [
+        "Zasady sprawowania opieki zdrowotnej w świetle Konstytucji RP",
+        "Pojęcie systemu prawa, pojęcie uprawnienia i obowiązku",
+        "Pojęcie zasad wykonywania zawodu",
+        "Pojęcie praw pacjenta",
+        "Zasady organizacji podmiotów leczniczych - warunki wykonywania zawodu",
+        "Podstawy odpowiedzialności cywilnej zakładu leczniczego",
+        "Zgoda pacjenta na zabieg medyczny. Obowiązek informacji",
+        "Tajemnica medyczna",
+        "Odpowiedzialność prawna za zakażenia",
+        "Odpowiedzialność prawna za użycie wadliwego sprzętu medycznego",
+        "Zasady prowadzenia dokumentacji medycznej",
+        "Aspekty prawne postępowania z odpadami medycznymi"
+      ],
+      "exam_questions": [
+        "Omów zasady sprawowania opieki zdrowotnej w świetle Konstytucji RP.",
+        "Wyjaśnij pojęcie systemu prawa oraz rozróżnij uprawnienia i obowiązki w kontekście zawodu higienistki stomatologicznej.",
+        "Scharakteryzuj zasady organizacji podmiotów leczniczych oraz warunki wykonywania zawodu w stomatologii.",
+        "Jakie są podstawy odpowiedzialności cywilnej zakładu leczniczego?",
+        "Opisz procedurę uzyskiwania zgody pacjenta na zabieg medyczny oraz obowiązek informacji.",
+        "Wyjaśnij znaczenie tajemnicy medycznej i jej zakres w praktyce stomatologicznej.",
+        "Omów odpowiedzialność prawną za zakażenia oraz za użycie wadliwego sprzętu medycznego.",
+        "Jakie są zasady prowadzenia dokumentacji medycznej w stomatologii?",
+        "Jakie aspekty prawne dotyczą postępowania z odpadami medycznymi?"
+      ],
+      "key_procedures": [
+        "Procedura uzyskiwania zgody pacjenta na zabieg medyczny",
+        "Procedura postępowania z dokumentacją medyczną",
+        "Procedura postępowania z odpadami medycznymi"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Kubiak R.",
+        "Górski A.",
+        "Sarnacka E.",
+        "Mazur-Pawłowska E."
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z kluczowymi aspektami prawnymi związanymi z wykonywaniem zawodu higienistki stomatologicznej, w tym z zasadami organizacji opieki zdrowotnej, prawami pacjenta, odpowiedzialnością prawną oraz prowadzeniem dokumentacji medycznej. Kurs kształtuje świadomość prawną oraz umiejętność stosowania przepisów prawa w praktyce stomatologicznej."
+    },
+    {
+      "discipline": "Podstawy psychologii",
+      "semester": "I rok studiów",
+      "topics": [
+        "Mechanizmy regulacyjne zachowania się człowieka: procesy poznawcze, emocje i motywacja, osobowość",
+        "Psychologiczne determinanty zdrowia i choroby",
+        "Pojęcia stresu i sytuacji stresowej, psychiczne uwarunkowania percepcji bólu, znaczenie lęku i dentofobia",
+        "Techniki radzenia sobie ze stresem",
+        "Podstawy działań interwencyjnych (przemoc w rodzinie) i zasady pomocy psychologicznej",
+        "Zespół wypalenia zawodowego: czynniki ryzyka, objawy, sposoby przeciwdziałania",
+        "Komunikacja interpersonalna: rodzaje, poziomy i style komunikacji",
+        "Komunikacja niewerbalna i werbalna",
+        "Narzędzia efektywnej komunikacji",
+        "Aktywne słuchanie",
+        "Asertywność i praktyczne zastosowanie zachowań asertywnych",
+        "Bariery i błędy w komunikacji interpersonalnej"
+      ],
+      "exam_questions": [
+        "Omów mechanizmy regulacyjne zachowania człowieka (procesy poznawcze, emocje, motywacja, osobowość).",
+        "Scharakteryzuj psychologiczne determinanty zdrowia i choroby.",
+        "Wyjaśnij pojęcia stresu i sytuacji stresowej oraz omów techniki radzenia sobie ze stresem.",
+        "Jakie są psychiczne uwarunkowania percepcji bólu i znaczenie lęku w kontekście dentofobii?",
+        "Na czym polegają podstawy działań interwencyjnych wobec przemocy w rodzinie?",
+        "Opisz zespół wypalenia zawodowego: czynniki ryzyka, objawy i sposoby przeciwdziałania.",
+        "Przedstaw rodzaje, poziomy i style komunikacji interpersonalnej.",
+        "Omów znaczenie komunikacji niewerbalnej i werbalnej w relacji z pacjentem.",
+        "Jakie narzędzia efektywnej komunikacji można zastosować w pracy higienistki stomatologicznej?",
+        "Na czym polega aktywne słuchanie i jakie ma znaczenie w praktyce zawodowej?",
+        "Wyjaśnij pojęcie asertywności i przedstaw praktyczne zastosowanie zachowań asertywnych.",
+        "Wymień i omów bariery oraz błędy w komunikacji interpersonalnej."
+      ],
+      "key_procedures": [
+        "Techniki radzenia sobie ze stresem",
+        "Aktywne słuchanie",
+        "Zachowania asertywne"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Heszen Irena",
+        "Sęk Helena",
+        "Oboda Maria",
+        "Talarowska Monika",
+        "Florkowski Andrzej",
+        "Gałecki Piotr"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom podstawowej wiedzy z zakresu psychologii medycznej, ze szczególnym uwzględnieniem mechanizmów regulujących zachowanie człowieka, psychologicznych determinant zdrowia i choroby oraz umiejętności radzenia sobie ze stresem i wypaleniem zawodowym. Kurs obejmuje także zagadnienia związane z efektywną komunikacją interpersonalną, niezbędną w pracy higienistki stomatologicznej."
+    },
+    {
+      "discipline": "Promocja zdrowia w higienie stomatologicznej",
+      "semester": "I rok studiów (semestr 1 lub 2)",
+      "topics": [
+        "Geneza, definicje, cele i zadania promocji zdrowia",
+        "Uwarunkowania stanu zdrowia jamy ustnej dzieci i dorosłych",
+        "Podejścia i strategie stosowane w promocji zdrowia",
+        "Kształtowanie postaw prozdrowotnych",
+        "Profilaktyka chorób jamy ustnej – poziomy działania",
+        "Programy promocji zdrowia jamy ustnej realizowane w Polsce",
+        "Programy promocji zdrowia jamy ustnej realizowane na świecie",
+        "Projektowanie działań promocji zdrowia",
+        "Planowanie programów promocji zdrowia (diagnoza sytuacji wyjściowej, ustalanie celów i zadań)",
+        "Planowanie programów promocji zdrowia (działania, wdrożenie, ewaluacja)",
+        "Planowanie działań profilaktycznych na poszczególnych fazach profilaktyki chorób jamy ustnej"
+      ],
+      "exam_questions": [
+        "Omów genezę, definicje i cele promocji zdrowia w kontekście higieny stomatologicznej.",
+        "Jakie są uwarunkowania stanu zdrowia jamy ustnej u dzieci i dorosłych?",
+        "Przedstaw strategie stosowane w promocji zdrowia jamy ustnej.",
+        "Opracuj plan programu promocji zdrowia jamy ustnej dla wybranej grupy społecznej, uwzględniając diagnozę sytuacji wyjściowej, cele i ewaluację.",
+        "Jakie są poziomy działania w profilaktyce chorób jamy ustnej?"
+      ],
+      "key_procedures": [
+        "Planowanie działań promocji zdrowia jamy ustnej",
+        "Ewaluacja programów promocji zdrowia",
+        "Diagnoza potrzeb zdrowotnych społeczeństwa",
+        "Współdziałanie z opiekunami dziecka w realizacji programów promocji zdrowia"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Karski Jan B.",
+        "Cianciara Dariusz"
+      ],
+      "summary": "Celem przedmiotu jest przekazanie studentom wiedzy i umiejętności z zakresu promocji zdrowia i profilaktyki chorób, ze szczególnym uwzględnieniem zdrowia jamy ustnej. Studenci zdobędą kompetencje do planowania, realizacji i ewaluacji programów promocji zdrowia w różnych środowiskach społecznych."
+    },
+    {
+      "discipline": "Edukacja zdrowotna",
+      "semester": "1 rok studiów (semestr 1 lub 2)",
+      "topics": [
+        "Definicje, cele i modele edukacji zdrowotnej",
+        "Metodyka i organizacja stomatologicznej edukacji zdrowotnej (indywidualnej i grupowej)",
+        "Komunikowanie w edukacji zdrowotnej",
+        "Zasady prowadzenia edukacji zdrowotnej dla dzieci, osób dorosłych i starszych",
+        "Diagnoza potrzeb w edukacji zdrowotnej",
+        "Konstruowanie kwestionariuszy oceniających stomatologiczne zachowania zdrowotne różnych grup społecznych",
+        "Tworzenie scenariusza zajęć stomatologicznej edukacji zdrowotnej skierowanej do kobiet w ciąży, dzieci w wieku przedszkolnym i szkolnych, osób starszych",
+        "Prowadzenie zajęć w warunkach tzw. „grupy symulowanej\"",
+        "Prowadzenie pogadanki skierowanej do dzieci przedszkolnych i szkolnych"
+      ],
+      "exam_questions": [
+        "Test jednokrotnego wyboru sprawdzający wiedzę z zakresu metod profilaktyki indywidualnej i grupowej w zależności od wieku pacjenta",
+        "Test jednokrotnego wyboru sprawdzający wiedzę na temat sytuacji zdrowotnej w Polsce i na świecie",
+        "Test jednokrotnego wyboru sprawdzający znajomość zasad zdrowego trybu życia"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Woynarowska Barbara",
+        "Jańczuk Zbigniew"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy oraz umiejętności z zakresu edukacji zdrowotnej, w tym projektowania i prowadzenia programów promocji zdrowia jamy ustnej. Obejmuje zagadnienia teoretyczne i praktyczne dotyczące metod profilaktyki, komunikacji oraz diagnozy potrzeb edukacyjnych różnych grup wiekowych."
+    },
+    {
+      "discipline": "Podstawy zdrowia środowiskowego",
+      "semester": "II rok studiów, semestr 3",
+      "topics": [
+        "Zdrowie człowieka w ujęciu holistycznym",
+        "Człowiek jako część środowiska naturalnego",
+        "Czynniki środowiskowe wpływające na zdrowie człowieka",
+        "Żywienie i odżywianie a zdrowie",
+        "Warunki środowiska pracy i związane z nimi zagrożenia dla zdrowia",
+        "Czynniki psychospołeczne a zdrowie",
+        "Podstawowe składniki odżywcze i ich wpływ na zdrowie jednostki i populacji",
+        "Metody określania potrzeb zdrowotnych społeczeństwa",
+        "Zagrożenia dla zdrowia i życia w środowisku pracy",
+        "Zasady zdrowego żywienia i stylu życia",
+        "Przyczyny i skutki zaburzeń odżywiania",
+        "Oddziaływanie środowiska na zdrowie i podstawowe problemy ekologiczne",
+        "Zdrowie jamy ustnej w kontekście zdrowia publicznego",
+        "Zasady bezpieczeństwa i higieny pracy w gabinecie stomatologicznym",
+        "Promocja zdrowia i polityka społeczna"
+      ],
+      "exam_questions": [
+        "Omów wpływ czynników środowiskowych na zdrowie człowieka.",
+        "Scharakteryzuj rolę podstawowych składników odżywczych w utrzymaniu zdrowia.",
+        "Jakie zagrożenia dla zdrowia występują w środowisku pracy higienistki stomatologicznej?",
+        "W jaki sposób można zapobiegać chorobom zawodowym w zawodzie higienistki stomatologicznej?",
+        "Opisz metody określania potrzeb zdrowotnych społeczeństwa."
+      ],
+      "key_procedures": [
+        "Organizowanie stanowiska pracy zgodnie z wymaganiami ergonomii i przepisami prawa",
+        "Rozpoznawanie czynników szkodliwych w miejscu pracy, zamieszkania i nauki",
+        "Stosowanie zasad zapobiegania chorobom zawodowym (aktywność fizyczna, formy relaksacji, radzenie sobie ze stresem)"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Prof. dr hab. Agnieszka Błachnio-Zabielska"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami profilaktyki w zakresie ochrony zdrowia, ze szczególnym uwzględnieniem wpływu czynników środowiskowych, żywienia, warunków pracy oraz czynników psychospołecznych na zdrowie człowieka. Studenci zdobędą wiedzę i umiejętności niezbędne do identyfikacji zagrożeń zdrowotnych i wdrażania zasad zdrowego stylu życia."
+    },
+    {
+      "discipline": "Styl życia a zdrowie",
+      "semester": "I rok studiów (semestr 1 lub 2)",
+      "topics": [
+        "Styl życia jako główny czynnik warunkujący zdrowie",
+        "Społeczne nierówności w zdrowiu i ich wpływ na styl życia",
+        "Wpływ żywienia i aktywności fizycznej na zdrowie człowieka",
+        "Używki, uzależnienia i ich wpływ na zdrowie",
+        "Kształtowanie zdrowego stylu życia w wybranych grupach populacji (dzieci, młodzież)",
+        "Kształtowanie zdrowego stylu życia w wybranych grupach populacji (pracujący, osoby starsze)"
+      ],
+      "exam_questions": [
+        "Omów wpływ stylu życia na zdrowie jednostki i społeczeństwa.",
+        "Scharakteryzuj społeczne nierówności w zdrowiu i ich związek ze stylem życia.",
+        "Jakie są zalecenia dotyczące zdrowego żywienia i aktywności fizycznej?",
+        "Wymień główne zagrożenia zdrowotne związane z używkami i uzależnieniami.",
+        "Jakie strategie można zastosować do kształtowania zdrowego stylu życia w różnych grupach wiekowych?"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Sygit Marek",
+        "Świderska Magdalena"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności dotyczące czynników warunkujących zdrowie, zasad zdrowego stylu życia oraz sposobów kształtowania zachowań prozdrowotnych. Obejmuje analizę wpływu stylu życia na zdrowie w różnych grupach społecznych i wiekowych."
+    },
+    {
+      "discipline": "Podstawy medycyny prewencyjnej",
+      "semester": "1 rok studiów I stopnia, semestr 1 lub 2",
+      "topics": [
+        "Diagnoza potrzeb prewencji chorób",
+        "Metody prewencji chorób cywilizacyjnych",
+        "Znaczenie stylu życia w prewencji chorób cywilizacyjnych",
+        "Sytuacja zdrowotna osób starszych a zdrowie jamy ustnej",
+        "Nowoczesne technologie w prewencji chorób cywilizacyjnych",
+        "Aktywność fizyczna i dieta",
+        "Palenie, alkohol, narkotyki",
+        "Ryzykowne zachowania seksualne i zagrożenia środowiskowe",
+        "Choroby układu krążenia i metaboliczne a stan zdrowia jamy ustnej",
+        "Higiena jamy ustnej w profilaktyce nowotworów"
+      ],
+      "exam_questions": [
+        "Test jednokrotnego wyboru z zakresu prewencji chorób cywilizacyjnych i zdrowego stylu życia"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Wojtyniak Bogdan",
+        "Goryński Paweł",
+        "Moskalewicz Bogdan",
+        "Jańczuk Zbigniew",
+        "Woynarowska Barbara"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studenta w wiedzę i umiejętności z zakresu prewencji chorób, kształtowania postaw prozdrowotnych oraz planowania działań interwencyjnych w celu redukcji występowania chorób cywilizacyjnych. Obejmuje zagadnienia związane z diagnozą potrzeb prewencyjnych, metodami profilaktycznymi, znaczeniem stylu życia oraz nowoczesnymi technologiami w ochronie zdrowia."
+    },
+    {
+      "discipline": "Jakość życia a zdrowie",
+      "semester": "III rok, semestr 4",
+      "topics": [
+        "Zdrowie człowieka w ujęciu holistycznym",
+        "Promocja zdrowia i profilaktyka",
+        "Zasady edukacji zdrowotnej",
+        "Strategie promocji zdrowia",
+        "Wpływ obciążeń i niedociążeń psychicznych na jakość życia",
+        "Higiena wypoczynku i rekreacji"
+      ],
+      "exam_questions": [
+        "Omów wpływ jakości życia na zdrowie w kontekście promocji zdrowia i profilaktyki.",
+        "Scharakteryzuj metody diagnozowania stylu życia pacjenta.",
+        "Wyjaśnij rolę promocji zdrowia w kształtowaniu zachowań prozdrowotnych.",
+        "Jakie czynniki społeczne wpływają na zachowania zdrowotne człowieka?",
+        "Opisz techniki relaksacyjne stosowane w przeciwdziałaniu stresowi zawodowemu."
+      ],
+      "key_procedures": [
+        "Ocena zachowań prozdrowotnych pacjenta",
+        "Planowanie i ewaluacja działań profilaktycznych",
+        "Stosowanie technik relaksacyjnych w pracy zawodowej"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Stawiarska Patrycja",
+        "Andruszkiewicz Anna",
+        "Banaszkiewicz Mariola",
+        "Karczewski Jan K."
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności niezbędne do praktycznego wykorzystania koncepcji jakości życia w promocji zdrowia, profilaktyce oraz przywracaniu zdrowia. Zakres obejmuje czynniki kształtujące jakość życia, strategie promocji zdrowia oraz metody diagnozowania i kształtowania zachowań prozdrowotnych."
+    },
+    {
+      "discipline": "Wychowanie fizyczne",
+      "semester": "1",
+      "topics": [
+        "Motoryczność człowieka oraz warunki i sposoby jej rozwijania",
+        "Organizm ludzki i obiektywne potrzeby rozwojowe",
+        "Wpływ środowiska na organizm ludzki i sposoby przeciwdziałania negatywnym skutkom",
+        "Korzyści zdrowotne wynikające z regularnego podejmowania aktywności fizycznej",
+        "Praca w zespole profesjonalistów w środowisku wielokulturowym i wielonarodowościowym",
+        "Postawa promująca zdrowie i aktywność fizyczną",
+        "Umiejętności pracy zespołowej i odpowiedzialność za działania swoje i członków zespołu",
+        "Umiejętności techniczne i taktyczne wybranych dyscyplin sportowo-rekreacyjnych",
+        "Społeczno-wychowawcza funkcja aktywności fizycznej w przygotowaniu człowieka do rekreacji",
+        "Organizacja odpowiedniej formy działalności sportowej i rekreacyjnej",
+        "Rozwój sprawności własnego organizmu poprzez dobór ćwiczeń"
+      ],
+      "exam_questions": [],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Trześniowski R.",
+        "Bondarowicz M.",
+        "Mazurek L.",
+        "Sozański H."
+      ],
+      "summary": "Przedmiot ma na celu doskonalenie ciała i funkcji psychomotorycznych studenta oraz kształtowanie umiejętności i nawyków związanych z kulturą fizyczną. Student zdobywa wiedzę i umiejętności niezbędne do realizacji własnych programów rekreacyjno-sportowych, mających na celu podtrzymanie zdrowia i sprawności fizycznej."
+    },
+    {
+      "discipline": "Język angielski specjalistyczny w higienie stomatologicznej",
+      "semester": "1-6 (rok I-III)",
+      "topics": [
+        "Droga do zawodu higienisty stomatologicznego. Studia w Polsce i za granicą (analiza porównawcza)",
+        "Miejsce pracy higienisty stomatologicznego. Personel dentystyczny. Rola higienisty w zespole dentystycznym",
+        "Podstawowa terminologia anatomiczna i słownictwo zawodowe w języku angielskim (poziom B2)",
+        "Przeprowadzanie wywiadu lekarskiego z pacjentem lub rodziną w języku angielskim",
+        "Uzyskiwanie od pacjenta informacji dotyczących zgłaszanych dolegliwości w języku angielskim",
+        "Instruktaż higieniczno-żywieniowy w języku angielskim",
+        "Posługiwanie się terminologią stomatologiczną w mowie i piśmie (poziom B2)",
+        "Wyjaśnianie pacjentowi wpływu sposobu żywienia na stan uzębienia w języku angielskim",
+        "Komunikacja w środowisku zawodowym i z pacjentem w języku angielskim",
+        "Przedstawianie tematów zawodowych w formie prezentacji multimedialnej",
+        "Rozumienie tekstów o tematyce zawodowej i tłumaczenie krótkich tekstów specjalistycznych (jęz. angielski ↔ polski)",
+        "Rozumienie ze słuchu nagrań audio, video, wykładów i prezentacji"
+      ],
+      "exam_questions": [
+        "Przetłumacz na język angielski terminologię stomatologiczną dotyczącą opisu stanu uzębienia pacjenta.",
+        "Przeprowadź symulowany wywiad lekarski z pacjentem w języku angielskim, uwzględniając zgłaszane dolegliwości.",
+        "Przedstaw w formie prezentacji multimedialnej rolę higienisty stomatologicznego w zespole dentystycznym.",
+        "Wyjaśnij pacjentowi w języku angielskim, jak dieta wpływa na zdrowie jamy ustnej."
+      ],
+      "key_procedures": [
+        "Przeprowadzanie wywiadu lekarskiego z pacjentem",
+        "Uzyskiwanie informacji dotyczących dolegliwości pacjenta",
+        "Instruktaż higieniczno-żywieniowy",
+        "Komunikacja z zespołem dentystycznym",
+        "Tłumaczenie tekstów specjalistycznych"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Szczepaniak Ewa",
+        "Sierakowska Justyna"
+      ],
+      "summary": "Przedmiot ma na celu kształcenie sprawności językowych w zakresie języka angielskiego specjalistycznego dla higieny stomatologicznej. Obejmuje naukę terminologii zawodowej, komunikację z pacjentem i zespołem dentystycznym, tłumaczenie tekstów specjalistycznych oraz przygotowanie do pracy w międzynarodowym środowisku zawodowym. Efekty kształcenia ukierunkowane są na poziom B2."
+    },
+    {
+      "discipline": "Podstawy pielęgniarstwa",
+      "semester": "III rok, 5-6 semestr",
+      "topics": [
+        "Pomiar podstawowych parametrów życiowych: tętna, ciśnienia, oddechu, temperatury ciała oraz obsługa sprzętu medycznego (aparat do pomiaru ciśnienia tętniczego krwi, glukometr, pulsoksymetr)",
+        "Pomiary antropometryczne u dzieci i dorosłych: masa ciała, wzrost, obwody, ocena BMI",
+        "Bandażowanie wybranych części ciała: kończyny dolnej, kończyny górnej oraz głowy",
+        "Stosowanie alternatywnych metod opieki pielęgnacyjnej",
+        "Zasady opieki nad dzieckiem i osobą dorosłą z niepełnosprawnością, obłożnie chorą i z chorobą nowotworową",
+        "Zasady aseptyki i antyseptyki w praktyce pielęgniarskiej",
+        "Metody dekontaminacji środowiska oraz procedury sterylizacji",
+        "Ocena i interpretacja zjawisk społecznych w kontekście zdrowia i choroby",
+        "Rozpoznawanie podstawowych objawów w stanach zagrożenia życia",
+        "Współpraca w zespole i przyjmowanie różnych ról zawodowych"
+      ],
+      "exam_questions": [
+        "Omów procedurę pomiaru podstawowych parametrów życiowych (tętno, ciśnienie, oddech, temperatura) oraz interpretację wyników.",
+        "Scharakteryzuj zasady opieki pielęgniarskiej nad pacjentem z niepełnosprawnością ruchową.",
+        "Wyjaśnij znaczenie aseptyki i antyseptyki w praktyce pielęgniarskiej oraz opisz podstawowe metody dekontaminacji.",
+        "Opisz procedurę bandażowania kończyny dolnej i wymień środki ochrony indywidualnej stosowane podczas wykonywania zabiegów pielęgnacyjnych.",
+        "Zinterpretuj zjawiska społeczne w kontekście zdrowia i choroby na przykładzie konkretnego przypadku."
+      ],
+      "key_procedures": [
+        "Pomiar tętna, ciśnienia tętniczego krwi, oddechu, temperatury ciała",
+        "Obsługa sprzętu medycznego (aparat do pomiaru ciśnienia, glukometr, pulsoksymetr)",
+        "Bandażowanie kończyny dolnej, górnej oraz głowy",
+        "Procedura sterylizacji i dekontaminacji środowiska",
+        "Ocena i interpretacja podstawowych parametrów życiowych",
+        "Zabiegi pielęgnacyjne i stomatologiczne profilaktyczne u osób ze szczególnymi potrzebami"
+      ],
+      "key_materials": [
+        "Środki dezynfekcyjne i antyseptyczne",
+        "Materiały opatrunkowe (bandaże, gazy, plastry)",
+        "Sprzęt medyczny (aparat do pomiaru ciśnienia, glukometr, pulsoksymetr)",
+        "Środki ochrony indywidualnej (rękawiczki, fartuchy, maseczki)"
+      ],
+      "key_authors": [
+        "Kozier Bernadette",
+        "Erb Gail",
+        "Berman Sharon",
+        "Snyder Sharon",
+        "Frandsen George",
+        "Pennington Susan",
+        "Jolanta Kraśnicka"
+      ],
+      "summary": "Przedmiot ma na celu opanowanie podstawowej wiedzy i umiejętności z zakresu opieki pielęgniarskiej nad człowiekiem zdrowym i chorym, kształtowanie prawidłowych postaw zawodowych oraz przygotowanie do wykonywania zabiegów pielęgnacyjnych i stomatologicznych profilaktycznych. Obejmuje zagadnienia związane z pomiarem parametrów życiowych, aseptyką, dekontaminacją oraz opieką nad pacjentami z różnymi potrzebami zdrowotnymi."
+    },
+    {
+      "discipline": "Fizykoterapia i fizykodiagnostyka w stomatologii",
+      "semester": "V rok, semestr 9 (studia I stopnia)",
+      "topics": [
+        "Podstawy fizykoterapii i fizykodiagnostyki w stomatologii",
+        "Mechanizmy działania czynników fizykalnych w terapii i diagnostyce schorzeń narządu żucia",
+        "Zasady bezpieczeństwa i higieny pracy (BHP) w gabinecie stomatologicznym",
+        "Metodologia wykonywania zabiegów fizykalnych w stomatologii",
+        "Wskazania i przeciwwskazania do zabiegów fizykalnych",
+        "Obsługa aparatury fizykalnej stosowanej w stomatologii (ultradźwięki, lasery, piaskarki itp.)",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Podstawowe procedury diagnostyczne i terapeutyczne w fizykoterapii stomatologicznej",
+        "Rehabilitacja narządu żucia – metody i techniki",
+        "Zabiegi profilaktyczne w stomatologii z wykorzystaniem czynników fizykalnych",
+        "Obrazowanie w stomatologii – fizyczne podstawy metod nieinwazyjnych i inwazyjnych",
+        "Zasady postępowania w jednostkach chorobowych jamy ustnej, głowy i szyi z uwzględnieniem grup wiekowych",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Praca zespołowa w gabinecie stomatologicznym – organizacja i współpraca"
+      ],
+      "exam_questions": [
+        "Omów mechanizmy działania ultradźwięków w terapii schorzeń narządu żucia.",
+        "Wymień i scharakteryzuj przeciwwskazania do stosowania laseroterapii w stomatologii.",
+        "Opisz procedurę przygotowania gabinetu stomatologicznego do zabiegu fizykalnego z użyciem aparatury ultradźwiękowej.",
+        "Jakie są fizyczne podstawy działania metod obrazowania w stomatologii (np. tomografia komputerowa, rezonans magnetyczny)?",
+        "Wyjaśnij rolę fizykoterapii w rehabilitacji pacjentów po urazach narządu żucia."
+      ],
+      "key_procedures": [
+        "Przygotowanie gabinetu do zabiegu fizykalnego",
+        "Obsługa aparatury ultradźwiękowej i laserowej",
+        "Wykonywanie zabiegów fizykalnych (np. jonoforeza, laseroterapia, ultradźwięki)",
+        "Przeprowadzanie badania wstępnego i kwalifikacja pacjenta do zabiegów fizykalnych",
+        "Asystowanie przy zabiegach stomatologicznych z wykorzystaniem czynników fizykalnych",
+        "Usuwanie przebarwień i osadów z użyciem piaskarki",
+        "Konserwacja i dezynfekcja aparatury stomatologicznej"
+      ],
+      "key_materials": [
+        "Aparatura ultradźwiękowa",
+        "Lasery medyczne (np. diodowe, CO2)",
+        "Piaskarki stomatologiczne",
+        "Elektrody do jonoforezy",
+        "Żele przewodzące do terapii ultradźwiękowej",
+        "Materiały do dezynfekcji aparatury",
+        "Środki do przygotowania pola operacyjnego"
+      ],
+      "key_authors": [
+        "Pawińska Małgorzata",
+        "Dembowska Ewa",
+        "Kaczmarek Urszula",
+        "Kielan Waldemar",
+        "Kubala Anna",
+        "Lisiecka Urszula",
+        "Mierzwińska-Nastalska Ewa",
+        "Niedzielska Iwona",
+        "Piątkowski Janusz",
+        "Wojciechowska-Szwarc Anna"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami fizykoterapii i fizykodiagnostyki w stomatologii, w tym mechanizmami działania czynników fizykalnych, obsługą aparatury, procedurami bezpieczeństwa oraz metodami rehabilitacji narządu żucia. Studenci zdobędą umiejętności praktyczne w zakresie przygotowania gabinetu, kwalifikacji pacjentów i wykonywania zabiegów fizykalnych, co pozwoli im na współpracę w zespole stomatologicznym."
+    },
+    {
+      "discipline": "Podstawy biostatystyki",
+      "semester": "1",
+      "topics": [
+        "Zapoznanie się z podstawowymi pojęciami statystycznymi i metodami planowania badania statystycznego",
+        "Grupowanie i prezentacja materiału badawczego",
+        "Wyliczanie statystyk opisowych na podstawie danych empirycznych",
+        "Wykorzystanie pakietu statystycznego do wykonywanych obliczeń"
+      ],
+      "exam_questions": [
+        "Zaliczenie pisemne z zakresu metod statystycznych i ich zastosowania w badaniach biomedycznych"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Milewska Anna Justyna",
+        "Citko Dariusz",
+        "Milewski Rafał",
+        "Ruczaj Jarosław",
+        "Stanisz Andrzej",
+        "Watała Cezary"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z podstawowymi pojęciami statystycznymi oraz metodami analizy materiału empirycznego, umożliwiając im samodzielne planowanie, prowadzenie i opracowywanie wyników badań w zakresie higieny stomatologicznej. Zakres obejmuje zarówno teorię statystyczną, jak i praktyczne zastosowanie pakietów statystycznych."
+    },
+    {
+      "discipline": "Etyka",
+      "semester": "I rok studiów (semestr nieokreślony)",
+      "topics": [
+        "Moralność w sensie wartościującym i moralność w sensie socjologicznym, moralność a inne systemy normatywne (religia, prawo, obyczaje, etyki zawodowe)",
+        "Etyka opisowa a etyka normatywna. Problem statusu ontologicznego wartości i różne rozstrzygnięcia: subiektywizm, obiektywizm, relacjonizm",
+        "Etyczny kognitywizm i nonkognitywizm. Etyki autonomiczne i etyki heteronomiczne",
+        "Główne doktryny starożytnego eudajmonizmu: poglądy sofistów, Sokratesa, Platona i Arystotelesa, stoików i epikurejczyków",
+        "Główne wskazania etyki chrześcijańskiej oraz zagadnienia etyczne w poglądach św. Augustyna i św. Tomasza",
+        "Renesansowy machiawelizm i oświeceniowy utylitaryzm",
+        "Główne etyki nowoczesne: kantyzm, nietzscheanizm, egzystencjalizm, personalizm",
+        "Pojęcie dobra, sumienia, wolności, odpowiedzialności oraz prawa naturalnego w kontekście oceniania działań w oparciu o normy i zasady etyczne"
+      ],
+      "exam_questions": [
+        "Omów różnice między etyką opisową a normatywną oraz podaj przykłady każdej z nich.",
+        "Schrystyzuj główne założenia etyki chrześcijańskiej w ujęciu św. Augustyna i św. Tomasza.",
+        "Porównaj etykę autonomiczną i heteronomiczną, podając przykłady myślicieli reprezentujących każde z podejść.",
+        "Zdefiniuj pojęcie sumienia i omów jego rolę w podejmowaniu decyzji moralnych.",
+        "Przedstaw główne założenia utylitaryzmu i kantyzmu, wskazując na ich różnice."
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Vardy Peter, Grosch Paul",
+        "MacIntyre Alasdair",
+        "Hołówka Jacek",
+        "Sokrates",
+        "Platon",
+        "Arystoteles",
+        "św. Augustyn",
+        "św. Tomasz z Akwinu",
+        "Niccolò Machiavelli",
+        "Immanuel Kant",
+        "Friedrich Nietzsche",
+        "Jean-Paul Sartre",
+        "Emmanuel Mounier"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z głównymi pojęciami, problemami oraz doktrynami etycznymi, zarówno historycznymi, jak i współczesnymi. Celem jest wyposażenie studentów w umiejętność analizowania dylematów moralnych i podejmowania decyzji w oparciu o normy etyczne, z uwzględnieniem kontekstu zawodowego higieny stomatologicznej."
+    },
+    {
+      "discipline": "Zarządzanie w ochronie zdrowia",
+      "semester": "III rok studiów I stopnia (semestr 5 lub 6, w zależności od planu studiów)",
+      "topics": [
+        "Wprowadzenie do zarządzania w ochronie zdrowia",
+        "Specyfika zarządzania podmiotem leczniczym: ludzie, cele, struktura",
+        "Planowanie i zarządzanie strategiczne w ochronie zdrowia",
+        "Zarządzanie zasobami ludzkimi w ochronie zdrowia",
+        "Zarządzanie zmianą w ochronie zdrowia",
+        "Przegląd technik decyzyjnych w organizacji",
+        "Wizja, misja, strategia organizacji; wybrane metody analizy strategicznej mające zastosowanie w ochronie zdrowia",
+        "Rola menedżera w organizacji ochrony zdrowia, przywództwo w ochronie zdrowia, motywowanie",
+        "Doskonalenie zawodowe pracowników ochrony zdrowia",
+        "Innowacje organizacyjne"
+      ],
+      "exam_questions": [
+        "Omów podstawowe uwarunkowania zarządzania podmiotem leczniczym w kontekście ochrony zdrowia.",
+        "Scharakteryzuj rolę menedżera w organizacji ochrony zdrowia oraz wymień kluczowe umiejętności przywódcze.",
+        "Przedstaw zasady dystrybucji środków w systemie ochrony zdrowia w Polsce i na świecie.",
+        "Zanalizuj wybrane metody analizy strategicznej stosowane w ochronie zdrowia.",
+        "Opisz proces zarządzania zmianą w podmiocie leczniczym i jego konsekwencje dla organizacji."
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Kautsch Marek",
+        "Smith J",
+        "Duncan WJ",
+        "Ginter PM",
+        "Klich J",
+        "Swayne LE"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy z zakresu zarządzania w ochronie zdrowia, obejmującej ekonomikę, finansowanie, organizację oraz uwarunkowania prawne i ekonomiczne funkcjonowania systemu. Studenci zdobędą umiejętności analizy strategicznej, podejmowania decyzji menedżerskich oraz zarządzania zasobami ludzkimi i zmianami w podmiotach leczniczych."
+    },
+    {
+      "discipline": "Podstawy ubezpieczeń zdrowotnych i społecznych",
+      "semester": "V semestr",
+      "topics": [
+        "Podstawowe pojęcia ubezpieczeniowe. Zabezpieczenie społeczne - pojęcie, formy i funkcje zabezpieczenia społecznego",
+        "Zakres ubezpieczenia społecznego w Polsce",
+        "Podstawy prawne ubezpieczeń zdrowotnych. Narodowy Fundusz Zdrowia",
+        "Metody kalkulacji składki ubezpieczeniowej",
+        "Dodatkowe, dobrowolne ubezpieczenia zdrowotne"
+      ],
+      "exam_questions": [
+        "Test wiedzy jednokrotnego wyboru obejmujący zagadnienia z zakresu systemu ubezpieczeń zdrowotnych i społecznych w Polsce"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Paszkowska Maria",
+        "Baka Krzysztof",
+        "Machulak Grzegorz",
+        "Pietraszewska-Macheta Anna",
+        "Jędrasik-Jankowska Iwona"
+      ],
+      "summary": "Przedmiot ma na celu opanowanie przez studentów podstawowej wiedzy z zakresu organizacji systemu ubezpieczeń społecznych i zdrowotnych w Polsce oraz zakresu podmiotowego i przedmiotowego ubezpieczeń. Obejmuje zagadnienia dotyczące zabezpieczenia społecznego, Narodowego Funduszu Zdrowia, metod kalkulacji składek oraz dobrowolnych ubezpieczeń zdrowotnych."
+    },
+    {
+      "discipline": "Podstawy epidemiologii",
+      "semester": "III rok studiów, semestr 5",
+      "topics": [
+        "Definicje, cele i zadania epidemiologii",
+        "Podejście epidemiologiczne w ocenie zdrowia i choroby",
+        "Źródła informacji o stanie zdrowia zbiorowości",
+        "Pomiar stanu zdrowia zbiorowości",
+        "Pozytywne i negatywne mierniki stanu zdrowia. Trendy sekularne współczynników chorobowości i zapadalności",
+        "Strategia badań epidemiologicznych - epidemiologia opisowa",
+        "Zasady formułowania hipotez roboczych w epidemiologii",
+        "Strategia badań epidemiologicznych (c.d.) - epidemiologia analityczna",
+        "Epidemiologia doświadczalna",
+        "Badanie"
+      ],
+      "exam_questions": [
+        "Omów cele i zadania epidemiologii w kontekście zdrowia publicznego.",
+        "Zdefiniuj podstawowe mierniki stanu zdrowia zbiorowości i omów ich znaczenie w analizie epidemiologicznej.",
+        "Przedstaw strategię badań epidemiologicznych w epidemiologii opisowej i analitycznej.",
+        "Jakie są główne źródła informacji o stanie zdrowia populacji i jakie czynniki wpływają na ich wiarygodność?",
+        "Omów zasady postępowania w sytuacji zagrożenia epidemiologicznego w gabinecie stomatologicznym."
+      ],
+      "key_procedures": [
+        "Interpretacja danych epidemiologicznych",
+        "Konstruowanie modelu badania epidemiologicznego",
+        "Postępowanie w przypadku ekspozycji na choroby zakaźne"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Błachnio-Zabielska Agnieszka",
+        "Eksperci z zakresu zdrowia publicznego i epidemiologii (bibliografia niepełna w syllabusie)"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studenta w umiejętność interpretacji wyników badań epidemiologicznych, krytycznej oceny literatury oraz konstruowania modeli badań epidemiologicznych dotyczących chorób zakaźnych i niezakaźnych. Zakres obejmuje podstawowe pojęcia, metody pomiaru stanu zdrowia populacji oraz praktyczne zastosowanie wiedzy epidemiologicznej w zawodzie higienistki stomatologicznej."
+    },
+    {
+      "discipline": "Komunikacja interpersonalna i społeczna w higienie stomatologicznej",
+      "semester": "1 rok studiów (semestr 1 lub 2)",
+      "topics": [
+        "Pojęcie interakcji i komunikacji. Poziomy komunikacji",
+        "Rodzaje i formy komunikatów. Komunikacja werbalna i niewerbalna",
+        "Komunikacja z pacjentem. Bariery w komunikacji interpersonalnej i ich pokonywanie",
+        "Umiejętna komunikacja jako cecha profesjonalna; okoliczności, środowisko i narzędzia komunikacji z pacjentem",
+        "Komunikacja w zespole medycznym a trafność przekazu informacji. Komunikacja synergiczna",
+        "Słuchanie i reagowanie na komunikaty, słuchanie dialogiczne (ćwiczenia praktyczne, symulacje sytuacyjne)",
+        "Doradztwo, negocjacja, rozwiązywanie konfliktów w praktyce stomatologicznej",
+        "Gry szkoleniowe z zakresu technik komunikacji interpersonalnej i społecznej (empatia, parafraza, systemy reprezentacji, informacja zwrotna)",
+        "Bariery w komunikacji w ochronie zdrowia",
+        "Techniki negocjacji z uwzględnieniem trudnej komunikacji",
+        "Sprawność organizacyjna w komunikacji stomatologicznej",
+        "Komunikacja w organizacji na przykładzie podmiotu leczniczego",
+        "Rola mediów w komunikacji z pacjentem stomatologicznym"
+      ],
+      "exam_questions": [
+        "Omów podstawowe poziomy komunikacji interpersonalnej i ich znaczenie w praktyce stomatologicznej.",
+        "Jakie są główne bariery w komunikacji z pacjentem i jak je skutecznie pokonać?",
+        "Scharakteryzuj techniki negocjacji stosowane w sytuacjach trudnych w gabinecie stomatologicznym.",
+        "Jakie role może pełnić higienistka stomatologiczna w zespole medycznym i jakie są wymagania dotyczące komunikacji w takim zespole?"
+      ],
+      "key_procedures": [
+        "Symulacje sytuacyjne komunikacji z pacjentem",
+        "Ćwiczenia praktyczne z wykorzystaniem technik empatii i parafrazy",
+        "Gry szkoleniowe z zakresu rozwiązywania konfliktów",
+        "Analiza przypadków klinicznych pod kątem barier komunikacyjnych"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Szumska Monika"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności z zakresu komunikacji interpersonalnej i społecznej, niezbędne w pracy higienistki stomatologicznej. Obejmuje teorię komunikacji, techniki rozwiązywania problemów interpersonalnych oraz praktyczne zastosowanie wiedzy w relacjach z pacjentami, zespołem medycznym i mediami."
+    },
+    {
+      "discipline": "Organizacja ochrony zdrowia w Polsce i na świecie",
+      "semester": "1 rok studiów (semestr 1 lub 2)",
+      "topics": [
+        "System ochrony zdrowia: definicje, cele, funkcje, elementy składowe",
+        "Reformy polskiego systemu ochrony zdrowia",
+        "Klasyczna koncepcja podstawowej opieki zdrowotnej; Organizacja podstawowej opieki zdrowotnej w Polsce: struktura, zadania i zakres udzielanych świadczeń zdrowotnych",
+        "Organizacja opieki specjalistycznej w Polsce",
+        "Klasyczne modele systemów zdrowotnych (Bismarcka, Beveridge'a, rynkowy, Siemaszki); Ewolucja systemów zdrowotnych",
+        "Udziałowcy w polskim systemie ochrony zdrowia",
+        "Rola płatnika w polskim systemie ochrony zdrowia",
+        "Założenia organizacyjne form opieki zdrowotnej w Polsce: Organizacja publicznej służby krwi, Organizacja ratownictwa medycznego, Organizacja lecznictwa uzdrowiskowego, Organizacja opieki długoterminowej, Opieka paliatywna i hospicyjna",
+        "Narodowy Instytut Zdrowia Publicznego - Państwowy Zakład Higieny, Państwowa Inspekcja Sanitarna: struktura, organizacja i zadania",
+        "Zastosowanie rozwiązań systemowych w wybranych krajach świata"
+      ],
+      "exam_questions": [
+        "Omów główne elementy składowe systemu ochrony zdrowia w Polsce.",
+        "Porównaj klasyczne modele systemów zdrowotnych (Bismarcka, Beveridge'a, rynkowy, Siemaszki).",
+        "Jakie są główne reformy polskiego systemu ochrony zdrowia i jakie miały konsekwencje?",
+        "Jakie są zadania Narodowego Instytutu Zdrowia Publicznego - Państwowego Zakładu Higieny?",
+        "Scharakteryzuj rolę płatnika w polskim systemie ochrony zdrowia."
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Ryć Krzysztof",
+        "Skrzypczak Zbigniew",
+        "Nojszewska Elżbieta",
+        "Mokrzycka Anna",
+        "Kowalska Iwona"
+      ],
+      "summary": "Celem przedmiotu jest opanowanie przez studentów wiedzy dotyczącej organizacji ochrony zdrowia w Polsce, krajach Unii Europejskiej oraz krajach pozaeuropejskich w kontekście reform systemów zdrowotnych. Student nabędzie umiejętność interpretacji zmian zachodzących w systemach zdrowotnych i czynników mających wpływ na ich funkcjonowanie."
+    },
+    {
+      "discipline": "Finansowanie ochrony zdrowia",
+      "semester": "V",
+      "topics": [
+        "Rola zarządzania finansami w ochronie zdrowia",
+        "Źródła i struktura finansowania ochrony zdrowia",
+        "Podmioty w opiece zdrowotnej i możliwe relacje między nimi",
+        "Modele finansowania opieki zdrowotnej",
+        "Metody finansowania świadczeń opieki zdrowotnej",
+        "Rola i zadania ekonomiki zdrowia"
+      ],
+      "exam_questions": [
+        "Test wiedzy jednokrotnego wyboru z zakresu finansowania ochrony zdrowia w Polsce, Unii Europejskiej i krajach pozaeuropejskich"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Suchecka Jolanta",
+        "Ryć Krzysztof",
+        "Skrzypczak Zbigniew",
+        "Morris Stephen",
+        "Devlin Nancy",
+        "Parkin David"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy dotyczącej systemów finansowania ochrony zdrowia w Polsce i na świecie, metod płatności za świadczenia zdrowotne oraz umiejętności analizy wydatków na ochronę zdrowia. Zakres obejmuje zagadnienia ekonomiki zdrowia, modele finansowania i rolę podmiotów w systemie opieki zdrowotnej."
+    },
+    {
+      "discipline": "Nadzór sanitarno-epidemiologiczny",
+      "semester": "V rok studiów (3 rok studiów I stopnia)",
+      "topics": [
+        "Bieżąca ocena stanu sanitarno-epidemiologicznego Polski",
+        "Zadania Państwowej Inspekcji Sanitarnej",
+        "Obiekty turystyczne, poziom sanitarny, zagrożenia w wyniku przemieszczania się ludności",
+        "Odpady medyczne, komunalne i specyficzne",
+        "Metody redukcji i zapobiegania powstawaniu odpadów",
+        "Choroby zawodowe – rozpoznanie i postępowanie",
+        "Przepisy prawa i procedury działania placówek medycznych w obszarze zapobiegania szerzeniu się zakażeń",
+        "Zasady postępowania w sytuacji zagrożenia epidemiologicznego"
+      ],
+      "exam_questions": [
+        "Omów zadania Państwowej Inspekcji Sanitarnej w kontekście nadzoru sanitarno-epidemiologicznego.",
+        "Wymień i scharakteryzuj główne zagrożenia sanitarno-epidemiologiczne związane z przemieszczaniem się ludności.",
+        "Jakie metody redukcji i zapobiegania powstawaniu odpadów medycznych są stosowane w placówkach ochrony zdrowia?",
+        "Opisz procedury postępowania w przypadku podejrzenia choroby zakaźnej w placówce medycznej.",
+        "Na czym polega nadzór nad chorobami zawodowymi i jakie są obowiązki pracodawcy w tym zakresie?"
+      ],
+      "key_procedures": [
+        "Procedury postępowania w przypadku ognisk epidemicznych",
+        "Metody identyfikacji i eliminacji czynników szkodliwych w środowisku pracy",
+        "Procedury postępowania z odpadami medycznymi i komunalnymi",
+        "Zasady prowadzenia nadzoru sanitarno-epidemiologicznego w placówkach medycznych"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Błachnio-Zabielska Agnieszka",
+        "Autorzy podręczników z zakresu higieny, epidemiologii i zdrowia publicznego (np. podręczniki zalecane przez Zakład Higieny, Epidemiologii i Zaburzeń Metabolicznych)"
+      ],
+      "summary": "Przedmiot ma na celu przekazanie studentom wiedzy i umiejętności z zakresu nadzoru sanitarno-epidemiologicznego, w tym zapobiegania szerzeniu się chorób zakaźnych, postępowania w sytuacjach zagrożeń epidemiologicznych oraz organizacji ochrony zdrowia. Obejmuje zagadnienia związane z higieną komunalną, ochroną środowiska i regulacjami prawnymi w ochronie zdrowia."
+    },
+    {
+      "discipline": "Marketing społeczny w ochronie zdrowia",
+      "semester": "V rok studiów I stopnia",
+      "topics": [
+        "Podstawowe pojęcia i definicje marketingu społecznego",
+        "Dobór celu i grupy docelowej w kampanii prozdrowotnej",
+        "Marketing mix w kampanii prozdrowotnej",
+        "Monitoring i ewaluacja kampanii prozdrowotnej",
+        "Kwestie etyczne w marketingu społecznym"
+      ],
+      "exam_questions": [
+        "Omów etapy tworzenia kampanii społecznej w obszarze ochrony zdrowia.",
+        "Jakie czynniki behawioralne, społeczno-ekonomiczne i środowiskowe wpływają na stan zdrowia populacji?",
+        "W jaki sposób można wykorzystać marketing mix w kampanii prozdrowotnej?",
+        "Jakie są kluczowe kwestie etyczne związane z wykorzystaniem marketingu społecznego w ochronie zdrowia?"
+      ],
+      "key_procedures": [],
+      "key_materials": [],
+      "key_authors": [
+        "Czerw Andrzej",
+        "Jacennik Barbara",
+        "Kotler Philip",
+        "Lee Nancy",
+        "Piasecka Anna"
+      ],
+      "summary": "Celem przedmiotu jest zapoznanie studentów z zasadami planowania, realizacji i ewaluacji kampanii społecznych w ochronie zdrowia. Zakres obejmuje tworzenie skutecznych komunikatów perswazyjnych, dobór grup docelowych oraz analizę wpływu czynników społecznych i środowiskowych na zachowania zdrowotne."
+    },
+    {
+      "discipline": "Podstawy rehabilitacji narządu żucia",
+      "semester": "III rok, 5 lub 6 semestr",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Metody rehabilitacji narządu żucia",
+        "Zabiegi diagnostyczne, lecznicze i rehabilitacyjne w rehabilitacji narządu żucia",
+        "Zastosowanie zabiegów fizykoterapeutycznych w jednostkach chorobowych",
+        "Techniki terapii manualnej w rehabilitacji stawu skroniowo-żuchwowego",
+        "Program fizjoterapii regionu ustno-twarzowego",
+        "Redukcja napięcia mięśniowego i poprawa parametrów kinetycznych",
+        "Rehabilitacja bólu i dyskomfortu w regionie ustno-twarzowym"
+      ],
+      "exam_questions": [
+        "Opisz stosunki topograficzne między narządami twarzoczaszki i szyi oraz ich znaczenie w rehabilitacji narządu żucia.",
+        "Wymień i scharakteryzuj wybrane metody rehabilitacji narządu żucia stosowane w dysfunkcjach stawu skroniowo-żuchwowego.",
+        "Jakie są cele, wskazania, przeciwwskazania i zasady wykonywania podstawowych czynności diagnostycznych, leczniczych i rehabilitacyjnych w rehabilitacji narządu żucia?",
+        "Przedstaw techniki terapii manualnej stosowane w rehabilitacji stawu skroniowo-żuchwowego zgodnie z metodami Amerykańskiej Akademii Bólu Ustno-twarzowego.",
+        "Jakie zabiegi fizykoterapeutyczne można zastosować w rehabilitacji pacjentów z dysfunkcjami narządu żucia?"
+      ],
+      "key_procedures": [
+        "Techniki terapii manualnej w rehabilitacji stawu skroniowo-żuchwowego",
+        "Zabiegi fizykoterapeutyczne (np. laseroterapia, elektroterapia, ultradźwięki)",
+        "Program fizjoterapii regionu ustno-twarzowego",
+        "Metody redukcji napięcia mięśniowego",
+        "Techniki usprawniania funkcji stawu skroniowo-żuchwowego"
+      ],
+      "key_materials": [],
+      "key_authors": [
+        "Hojan-Jezierska Dorota",
+        "Matthews-Brzozowska Teresa",
+        "Kubisz Leszek",
+        "Okeson Jeffrey P.",
+        "Grocholewicz Katarzyna",
+        "Czerwińska-Niezabitowska Barbara",
+        "Kulesa-Mrowiecka Małgorzata",
+        "Kleinrok Maria"
+      ],
+      "summary": "Przedmiot ma na celu nabycie umiejętności doboru, zastosowania i interpretacji badań diagnostycznych oraz metod rehabilitacji narządu żucia, z uwzględnieniem indywidualnych potrzeb pacjenta. Obejmuje zagadnienia z zakresu fizjoterapii, terapii manualnej i fizykoterapii, ukierunkowane na redukcję bólu, poprawę funkcji stawu skroniowo-żuchwowego oraz usprawnienie narządu żucia."
+    },
+    {
+      "discipline": "Stomatologia zintegrowana wieku dorosłego",
+      "semester": "6 (trzeci rok studiów, drugi semestr)",
+      "topics": [
+        "Podstawy wzajemnych oddziaływań pomiędzy zębami, przyzębiem oraz pozostałymi elementami środowiska jamy ustnej i czynnikami zewnętrznymi w zdrowiu i chorobie",
+        "Zmiany narządu żucia w okresie starzenia się",
+        "Zasady przeprowadzania podstawowego wywiadu medycznego",
+        "Objawy, przebieg i sposoby postępowania w określonych jednostkach chorobowych jamy ustnej, głowy i szyi",
+        "Zasady leczenia próchnicy zębów oraz podstawowe procedury kliniczne rekonstrukcji tkanek twardych zębów i leczenia endodontycznego",
+        "Podstawowe zagadnienia dotyczące zmian patologicznych zębów, przyzębia i jamy ustnej związanych z chorobą nowotworową",
+        "Związki pomiędzy chorobami ogólnoustrojowymi a zdrowiem jamy ustnej",
+        "Etiologia, diagnostyka i leczenie chorób przyzębia",
+        "Etiologia, objawy i leczenie chorób błony śluzowej jamy ustnej",
+        "Zasady przygotowania pacjenta do zabiegów chirurgicznych i periodontologicznych",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Skład i rola śliny i płytki nazębnej w jamie ustnej oraz metody ich wykrywania i badania",
+        "Metody stosowane w zabiegach domowej higienizacji i środki pomocnicze w utrzymaniu higieny jamy ustnej i protez",
+        "Rodzaje zabiegów profilaktycznych w stomatologii i sposób ich przeprowadzenia",
+        "Zasady postępowania w urazach, złamaniach, krwawieniach, oparzeniach, odmrożeniach",
+        "Zasady pielęgnacji chorego w trakcie i po radioterapii",
+        "Zasady zintegrowanej opieki stomatologicznej nad pacjentem w zależności od wieku",
+        "Ocena zmian w poszczególnych elementach narządu żucia w różnych okresach życia",
+        "Przeprowadzanie wywiadu lekarskiego z pacjentem lub jego rodziną",
+        "Edukacja zdrowotna dostosowana do wieku pacjenta",
+        "Instruktaż higieniczno-żywieniowy"
+      ],
+      "exam_questions": [
+        "Omów podstawowe wzajemne oddziaływania pomiędzy zębami, przyzębiem a czynnikami zewnętrznymi w zdrowiu i chorobie jamy ustnej.",
+        "Jakie są główne zmiany narządu żucia w okresie starzenia się i jakie mają one konsekwencje kliniczne?",
+        "Schwyczaj jednostki chorobowe jamy ustnej, głowy i szyi z uwzględnieniem grup wiekowych – omów objawy, przebieg i postępowanie.",
+        "Jakie są zasady leczenia próchnicy zębów oraz podstawowe procedury kliniczne rekonstrukcji tkanek twardych zębów?",
+        "W jaki sposób higienistka stomatologiczna może edukować pacjenta w zakresie zapobiegania chorobom jamy ustnej?"
+      ],
+      "key_procedures": [
+        "Podstawowe badania stomatologiczne",
+        "Przygotowanie pacjenta do zabiegów chirurgicznych i periodontologicznych",
+        "Zabiegi profilaktyczne w stomatologii",
+        "Instruktaż higieniczno-żywieniowy",
+        "Edukacja pacjenta w zakresie higieny jamy ustnej"
+      ],
+      "key_materials": [
+        "Materiały stomatologiczne do rekonstrukcji tkanek twardych zębów",
+        "Środki pomocnicze do higienizacji jamy ustnej i protez",
+        "Materiały stosowane w zabiegach profilaktycznych"
+      ],
+      "key_authors": [
+        "Pawińska Małgorzata",
+        "Autorzy podręczników z zakresu periodontologii, stomatologii zachowawczej i endodoncji",
+        "Autorzy publikacji z zakresu higieny i profilaktyki stomatologicznej",
+        "Autorzy materiałów dydaktycznych z zakresu stomatologii zintegrowanej"
+      ],
+      "summary": "Przedmiot ma na celu powtórzenie i pogłębienie wiedzy z zakresu stomatologii zintegrowanej, ze szczególnym uwzględnieniem wieku dorosłego. Skupia się na kształtowaniu umiejętności współpracy w zespole stomatologicznym, edukacji pacjenta oraz nieinwazyjnych metodach profilaktyki i terapii schorzeń jamy ustnej. Program obejmuje zagadnienia z zakresu anatomii, fizjologii, patologii, diagnostyki i leczenia chorób narządu żucia oraz integracji wiedzy interdyscyplinarnej."
+    },
+    {
+      "discipline": "Opieka stomatologiczna nad pacjentem ze szczególnymi potrzebami",
+      "semester": "5 lub 6 (rok III)",
+      "topics": [
+        "Specyfika opieki stomatologicznej nad osobą niesamodzielną i ze szczególnymi potrzebami",
+        "Podstawowe pojęcia dotyczące opieki, zdrowia i choroby",
+        "Prawa pacjenta i wpływ opieki stacjonarnej na stan psychiczny chorego",
+        "Komunikacja z pacjentem i jego rodziną, wsparcie emocjonalne w chorobie",
+        "Komunikacja z osobami niepełnosprawnymi (słuchowo, wzrokowo, intelektualnie)",
+        "Ocena samodzielności pacjenta",
+        "Pojęcia: potrzeba czystości, higiena osobista, zabieg higieniczny",
+        "Zasady wykonywania zabiegów higienicznych u osób dorosłych, w wieku starczym i pacjentów leżących",
+        "Komunikacja z rodziną chorego i opiekunami",
+        "Zabiegi profilaktyczne w stomatologii i ich przeprowadzenie",
+        "Organizacja ochrony zdrowia w Polsce i wybranych krajach",
+        "Podstawy ubezpieczeń społecznych w Polsce i na świecie",
+        "Zasady opieki stomatologicznej nad dziećmi i osobami dorosłymi z niepełnosprawnością",
+        "Zasady pielęgnacji chorego w trakcie i po radioterapii"
+      ],
+      "exam_questions": [
+        "Omów specyfikę opieki stomatologicznej nad osobą niesamodzielną ze szczególnymi potrzebami.",
+        "Jakie są prawa pacjenta w kontekście opieki stomatologicznej?",
+        "W jaki sposób komunikować się z pacjentem niepełnosprawnym słuchowo?",
+        "Jakie są zasady wykonywania zabiegów higienicznych u pacjenta leżącego?",
+        "Omów metody profilaktyki indywidualnej i grupowej w zależności od wieku pacjenta."
+      ],
+      "key_procedures": [
+        "Zabiegi higieniczne jamy ustnej u osób niesamodzielnych",
+        "Edukacja pacjenta w zakresie zapobiegania próchnicy i chorób dziąseł",
+        "Planowanie działań profilaktycznych w stomatologii",
+        "Pielęgnacja jamy ustnej u pacjentów po radioterapii",
+        "Komunikacja z rodziną i opiekunami pacjenta"
+      ],
+      "key_materials": [
+        "Środki pomocnicze do higienizacji jamy ustnej",
+        "Materiały do profilaktyki indywidualnej i grupowej",
+        "Wyposażenie do zabiegów stomatologicznych u osób ze szczególnymi potrzebami"
+      ],
+      "key_authors": [
+        "Dąbrowska Ewa",
+        "Autorzy podręczników z zakresu gerostomatologii i opieki nad pacjentami ze szczególnymi potrzebami"
+      ],
+      "summary": "Przedmiot ma na celu przygotowanie studentów do opieki stomatologicznej nad pacjentami niesamodzielnymi, niepełnosprawnymi, obłożnie chorymi oraz w podeszłym wieku. Obejmuje zagadnienia związane z komunikacją, higieną, profilaktyką oraz organizacją opieki, uwzględniając aspekty psychologiczne i społeczne."
+    },
+    {
+      "discipline": "Kształcenie umiejętności praktycznych w stomatologicznym gabinecie specjalistycznym",
+      "semester": "III, V, VI rok studiów I stopnia",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Mianownictwo anatomiczne w języku polskim i angielskim",
+        "Wzajemne oddziaływania pomiędzy zębami, przyzębiem, elementami środowiska jamy ustnej i czynnikami zewnętrznymi w zdrowiu i chorobie",
+        "Normy zgryzowe na różnych etapach rozwoju osobniczego i odchylenia od norm",
+        "Etiopatogeneza i profilaktyka nieprawidłowości zębowo-zgryzowych",
+        "Zmiany patologiczne w różnych schorzeniach narządu żucia",
+        "Zasady organizacji i zarządzania gabinetem stomatologicznym",
+        "Prawa i obowiązki pracownika, pracodawcy, instytucji oraz służb w zakresie BHP, ochrony pracy i ochrony środowiska",
+        "Zagrożenia dla zdrowia, życia, mienia i środowiska związane z szkodliwymi czynnikami w środowisku pracy",
+        "Zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w stomatologii",
+        "Przepisy prawa i procedury zapobiegania szerzeniu się zakażeń i chorób zakaźnych",
+        "Wyposażenie i zasady działania sprzętu i aparatury w gabinecie stomatologicznym",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów ogólnostomatologicznych i specjalistycznych",
+        "Narzędzia i instrumentarium stosowane w poszczególnych specjalnościach stomatologicznych",
+        "Przepisy prawa oraz zasady prowadzenia dokumentacji medycznej",
+        "Specyfika prowadzenia dokumentacji z uwzględnieniem dokumentacji fotograficznej i modeli diagnostycznych",
+        "Zasady przeprowadzania podstawowego wywiadu medycznego",
+        "Zasady i procedury wykonywania badania wstępnego i kwalifikacji pacjentów do wybranych zabiegów stomatologicznych",
+        "Wskaźniki stosowane w ocenie zdrowia jamy ustnej",
+        "Potrzeby zdrowotne rekomendowane przez ekspertów",
+        "Podstawowe pojęcia opisujące stan zdrowia populacji i metody określania potrzeb zdrowotnych społeczeństwa",
+        "Rodzaje zabiegów wykonywanych w poszczególnych specjalnościach stomatologicznych",
+        "Zasady asystowania w trakcie zabiegów stomatologicznych (praca na 4 i 6 rąk)",
+        "Zasady wykonywania zabiegów stomatologicznych zgodnie z zasadami ergonomii pracy",
+        "Definicja oraz klasyfikacja podstawowych i pomocniczych materiałów stomatologicznych",
+        "Podstawowe wymagania stawiane materiałom w stomatologii",
+        "Skład, budowa, sposób wiązania, właściwości, przeznaczenie i sposób użycia materiałów stomatologicznych"
+      ],
+      "exam_questions": [
+        "Opisz stosunki topograficzne między narządami twarzoczaszki i szyi.",
+        "Jakie są podstawowe nazewnictwo anatomiczne w języku polskim i angielskim dotyczące narządu żucia?",
+        "Omów wzajemne oddziaływania pomiędzy zębami, przyzębiem a środowiskiem jamy ustnej w kontekście zdrowia i choroby.",
+        "Wymień normy zgryzowe na różnych etapach rozwoju osobniczego i scharakteryzuj odchylenia od norm.",
+        "Schwytuj etiopatogenezę i profilaktykę nieprawidłowości zębowo-zgryzowych.",
+        "Jakie zmiany patologiczne występują w różnych schorzeniach narządu żucia?",
+        "Jakie są zasady organizacji i zarządzania gabinetem stomatologicznym?",
+        "Omów prawa i obowiązki pracownika oraz pracodawcy w zakresie bezpieczeństwa i higieny pracy.",
+        "Wymień zagrożenia dla zdrowia i życia związane z szkodliwymi czynnikami w środowisku pracy w gabinecie stomatologicznym.",
+        "Jakie są zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w stomatologii?",
+        "Jakie przepisy prawa regulują procedury zapobiegania szerzeniu się zakażeń w placówkach medycznych?",
+        "Opisz wyposażenie i zasady działania podstawowego sprzętu stomatologicznego.",
+        "Jak przygotować gabinet i pacjenta do zabiegów ogólnostomatologicznych i specjalistycznych?",
+        "Wymień narzędzia i instrumentarium stosowane w stomatologii zachowawczej.",
+        "Jakie są zasady prowadzenia dokumentacji medycznej w gabinecie stomatologicznym?",
+        "Jak prowadzić dokumentację z uwzględnieniem dokumentacji fotograficznej i modeli diagnostycznych?",
+        "Jak przeprowadzić podstawowy wywiad medyczny z pacjentem stomatologicznym?",
+        "Jakie są zasady i procedury wykonywania badania wstępnego i kwalifikacji pacjentów do zabiegów stomatologicznych?",
+        "Wymień i opisz wskaźniki stosowane w ocenie zdrowia jamy ustnej.",
+        "Jakie są rekomendowane potrzeby zdrowotne w stomatologii według ekspertów?",
+        "Omów podstawowe pojęcia opisujące stan zdrowia populacji i metody określania potrzeb zdrowotnych społeczeństwa.",
+        "Wymień rodzaje zabiegów wykonywanych w ortodoncji.",
+        "Jakie są zasady asystowania w trakcie zabiegów stomatologicznych (praca na 4 i 6 rąk)?",
+        "Jakie są zasady ergonomii pracy podczas wykonywania zabiegów stomatologicznych?",
+        "Podaj klasyfikację podstawowych materiałów stomatologicznych i ich zastosowanie.",
+        "Jakie wymagania stawia się materiałom stomatologicznym?",
+        "Omów skład, budowę i właściwości kompozytów stomatologicznych."
+      ],
+      "key_procedures": [
+        "Asystowanie w trakcie zabiegów stomatologicznych (praca na 4 i 6 rąk)",
+        "Sterylizacja narzędzi i wyposażenia gabinetu",
+        "Przygotowanie gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Wykonywanie badania wstępnego i kwalifikacja pacjentów do zabiegów",
+        "Prowadzenie dokumentacji medycznej z uwzględnieniem dokumentacji fotograficznej",
+        "Zabiegi profilaktyczne w stomatologii dziecięcej",
+        "Procedury ortodontyczne (np. zakładanie aparatów ortodontycznych)",
+        "Zabiegi chirurgiczne w stomatologii (np. ekstrakcja zębów)",
+        "Zabiegi protetyczne (np. przygotowanie uzupełnień protetycznych)",
+        "Zabiegi periodontologiczne (np. skaling i root planing)",
+        "Procedury aseptyki i antyseptyki w gabinecie stomatologicznym",
+        "Zabiegi zachowawcze (np. leczenie próchnicy)",
+        "Praca z wykorzystaniem ergonomii (solo i w zespole)"
+      ],
+      "key_materials": [
+        "Kompozyty stomatologiczne",
+        "Amalgamaty",
+        "Cementy glass-jonomerowe",
+        "Materiały do wypełnień czasowych",
+        "Materiały do leczenia endodontycznego (np. gutaperka, cementy endodontyczne)",
+        "Materiały do protez stałych i ruchomych (np. akryle, ceramika)",
+        "Materiały do ortodoncji (np. ligatury, druty ortodontyczne)",
+        "Środki dezynfekcyjne i sterylizacyjne",
+        "Materiały do profilaktyki próchnicy (np. lakiery fluorowe)",
+        "Materiały do chirurgii stomatologicznej (np. materiały szwy, kościozastępcze)",
+        "Materiały do periodontologii (np. materiały do przeszczepów tkankowych)",
+        "Materiały do diagnostyki (np. materiały do wycisków)",
+        "Środki antyseptyczne do jamy ustnej"
+      ],
+      "key_authors": [
+        "Łuczaj-Cepowicz Elżbieta hab. n. med.",
+        "Borysewicz-Lewicka Maria prof. dr hab. n. med.",
+        "Dudkiewicz-Zając Elżbieta dr hab. n. med.",
+        "Kaczmarek Urszula dr hab. n. med.",
+        "Kamiński Ryszard prof. dr hab. n. med.",
+        "Kielbassa Anna prof. dr hab. n. med.",
+        "Klimek Lidia prof. dr hab. n. med.",
+        "Kowalski Jacek prof. dr hab. n. med.",
+        "Kubica Barbara dr hab. n. med.",
+        "Lipińska-Kowalska Elżbieta dr hab. n. med.",
+        "Mierzwińska-Nastalska Ewa prof. dr hab. n. med.",
+        "Niedzielska Iwona prof. dr hab. n. med.",
+        "Olczak-Kowalczyk Danuta prof. dr hab. n. med.",
+        "Piątkowska Joanna dr hab. n. med.",
+        "Radwańska Anna dr hab. n. med.",
+        "Szymańska Jolanta prof. dr hab. n. med.",
+        "Turska-Szybka Anna dr hab. n. med.",
+        "Wiercińska-Drapało Anna prof. dr hab. n. med.",
+        "Wójtowicz Anna dr hab. n. med.",
+        "Ziętek Marian prof. dr hab. n. med."
+      ],
+      "summary": "Przedmiot ma na celu utrwalenie wiedzy teoretycznej oraz praktyczne doskonalenie umiejętności niezbędnych do pracy w specjalistycznym gabinecie stomatologicznym. Studenci zdobywają kompetencje w zakresie asystowania przy zabiegach, prowadzenia dokumentacji medycznej, stosowania materiałów stomatologicznych oraz przestrzegania zasad bezpieczeństwa i higieny pracy."
+    },
+    {
+      "discipline": "Stomatologia estetyczna",
+      "semester": "6",
+      "topics": [
+        "Wskazania i przeciwskazania do zabiegów stomatologii estetycznej. Etiologia przebarwień zębów",
+        "Metody oceny koloru",
+        "Infiltracja zmian próchnicowych",
+        "Piaskowanie zębów",
+        "Wybielanie zębów wybranymi metodami",
+        "Licówki kompozytowe i porcelanowe"
+      ],
+      "exam_questions": [
+        "Omów wskazania i przeciwskazania do zabiegów stomatologii estetycznej.",
+        "Scharakteryzuj metody oceny koloru zębów.",
+        "Opisz procedurę infiltracji zmian próchnicowych.",
+        "Wyjaśnij zasady i techniki piaskowania zębów.",
+        "Porównaj metody wybielania zębów i ich skuteczność.",
+        "Omów techniki wykonywania licówek kompozytowych i porcelanowych."
+      ],
+      "key_procedures": [
+        "Infiltracja zmian próchnicowych",
+        "Piaskowanie zębów",
+        "Wybielanie zębów",
+        "Wykonywanie licówek kompozytowych",
+        "Wykonywanie licówek porcelanowych",
+        "Asystowanie przy zabiegach stomatologicznych (praca na 4 i 6 rąk)"
+      ],
+      "key_materials": [
+        "Materiały do infiltracji zmian próchnicowych",
+        "Piaskarki stomatologiczne i środki ścierne",
+        "Materiały wybielające",
+        "Kompozyty stomatologiczne",
+        "Porcelana stomatologiczna",
+        "Środki do dezynfekcji i sterylizacji"
+      ],
+      "key_authors": [
+        "Bagińska Joanna"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z zasadami i technikami stomatologii estetycznej, w tym z metodami oceny koloru zębów, procedurami wybielania, piaskowania, infiltracji zmian próchnicowych oraz wykonywania licówek kompozytowych i porcelanowych. Kurs kształtuje umiejętności asystowania przy zabiegach estetycznych oraz prowadzenia dokumentacji medycznej."
+    },
+    {
+      "discipline": "Organizacja, komunikacja i zarządzanie laboratorium techniki dentystycznej",
+      "semester": "6 (III rok studiów pierwszego stopnia)",
+      "topics": [
+        "Organizacja pracy w pracowni techniki dentystycznej z uwzględnieniem przepisów BHP, ochrony przeciwpożarowej, ochrony środowiska i ergonomii",
+        "Materiały stosowane w stomatologii, technice protetycznej, ortodontycznej i ektoprotetycznej",
+        "Normy prawne oraz przepisy sanitarno-epidemiologiczne regulujące funkcjonowanie pracowni",
+        "Patomechanizm oddziaływania materiałów techniczno-dentystycznych na tkanki i narządy jamy ustnej",
+        "Zasady użytkowania wyposażenia pracowni oraz przechowywania i racjonalnego gospodarowania materiałami",
+        "Dokumentacja wykonywanych prac protetycznych i ortodontycznych",
+        "Zasady współpracy członków zespołu stomatologicznego",
+        "Narzędzia i instrumentarium stosowane w poszczególnych specjalnościach stomatologicznych",
+        "Rodzaje protez i kliniczne oraz podstawowe techniczno-laboratoryjne procedury wykonawstwa protez",
+        "Zasady przygotowania pacjenta do leczenia protetycznego",
+        "Metody stosowane w zabiegach domowej higienizacji jamy ustnej i środki pomocnicze",
+        "Podstawowe pojęcia z zakresu nadzoru sanitarno-epidemiologicznego",
+        "Postępowanie w przypadku ekspozycji na choroby zakaźne w gabinecie stomatologicznym",
+        "Prawa pacjenta i tajemnica lekarska w kontekście pracy laboratorium techniki dentystycznej"
+      ],
+      "exam_questions": [
+        "Omów organizację pracy w laboratorium techniki dentystycznej z uwzględnieniem przepisów BHP i ergonomii.",
+        "Scharakteryzuj materiały stosowane w technice protetycznej i ich wpływ na tkanki jamy ustnej.",
+        "Jakie są podstawowe procedury wykonywania protez stomatologicznych w laboratorium?",
+        "Jakie przepisy sanitarno-epidemiologiczne regulują funkcjonowanie pracowni techniki dentystycznej?",
+        "Opisz zasady współpracy między technikiem dentystycznym a zespołem stomatologicznym.",
+        "Jakie dokumenty powinny być prowadzone w laboratorium techniki dentystycznej?"
+      ],
+      "key_procedures": [
+        "Procedury wykonywania wycisków i modeli orientacyjnych uzębienia",
+        "Procedury przygotowania pacjenta do leczenia protetycznego",
+        "Postępowanie w przypadku ekspozycji na choroby zakaźne",
+        "Zasady obsługi aparatury diagnostycznej i sprzętu stomatologicznego",
+        "Zasady prowadzenia dokumentacji w laboratorium techniki dentystycznej"
+      ],
+      "key_materials": [
+        "Materiały pomocnicze w protetyce stomatologicznej (np. masy wyciskowe, materiały modelowe)",
+        "Materiały stosowane w technice protetycznej (np. akryle, ceramika, metale)",
+        "Środki pomocnicze do higienizacji jamy ustnej i protez"
+      ],
+      "key_authors": [
+        "Chorzewski Marcin",
+        "Brak danych o innych kluczowych autorach w syllabusie"
+      ],
+      "summary": "Przedmiot ma na celu wyposażenie studentów w wiedzę i umiejętności niezbędne do organizacji pracy w laboratorium techniki dentystycznej, z uwzględnieniem aspektów prawnych, bezpieczeństwa i współpracy z zespołem stomatologicznym. Obejmuje zagadnienia związane z materiałami, procedurami oraz dokumentacją, kluczowe dla praktyki zawodowej technika dentystycznego."
+    },
+    {
+      "discipline": "Stomatologia zintegrowana wieku rozwojowego",
+      "semester": "6 (trzeci rok studiów I stopnia)",
+      "topics": [
+        "Podstawy wzajemnych oddziaływań pomiędzy zębami, przyzębiem oraz środowiskiem jamy ustnej i czynnikami zewnętrznymi w zdrowiu i chorobie",
+        "Normy zgryzowe na różnych etapach rozwoju osobniczego i odchylenia od norm",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów ogólnostomatologicznych i specjalistycznych",
+        "Zasady przeprowadzania podstawowego wywiadu medycznego",
+        "Zasady i procedury wykonywania badania wstępnego i kwalifikacji pacjentów do wybranych zabiegów stomatologicznych",
+        "Wskaźniki stosowane w ocenie zdrowia jamy ustnej",
+        "Skład, budowa, sposób wiązania, właściwości oraz przeznaczenie i sposób użycia materiałów stomatologicznych",
+        "Rola rtęci i fluoru w stomatologii i profilaktyce stomatologicznej, negatywne skutki ich wykorzystywania",
+        "Zasady leczenia próchnicy zębów oraz podstawowe procedury kliniczne rekonstrukcji tkanek twardych zębów i leczenia endodontycznego w zależności od wieku pacjenta",
+        "Zmiany patologiczne zębów, przyzębia i jamy ustnej związane z chorobą nowotworową",
+        "Etiologia, objawy i leczenie chorób błony śluzowej jamy ustnej",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Skład i rola śliny i płytki nazębnej w jamie ustnej oraz metody ich wykrywania i badania",
+        "Metody stosowane w zabiegach domowej higienizacji i środki pomocnicze zalecane w celu utrzymania właściwej higieny jamy ustnej i protez",
+        "Wskazania, przeciwskazania, instrumentarium i sposób wykonania profesjonalnych zabiegów higienizacyjnych",
+        "Zasady prowadzenia ciężarnej w zakresie podstawowej opieki stomatologicznej",
+        "Interpretacja zjawisk społecznych w kontekście zdrowia i choroby",
+        "Pojęcia stresu, sytuacji stresowej, bólu, lęku i dentofobii",
+        "Zasady opieki stomatologicznej nad dzieckiem i osobą dorosłą z niepełnosprawnością, obłożnie chorą i z chorobą nowotworową",
+        "Zasady pielęgnacji chorego w trakcie i po radioterapii",
+        "Zasady zintegrowanej opieki stomatologicznej nad pacjentem w zależności od wieku"
+      ],
+      "exam_questions": [
+        "Omów wzajemne oddziaływania pomiędzy zębami, przyzębiem a środowiskiem jamy ustnej w kontekście zdrowia i choroby.",
+        "Jakie są normy zgryzowe na różnych etapach rozwoju osobniczego i jakie odchylenia od norm występują?",
+        "Jakie są zasady przygotowania gabinetu i pacjenta do zabiegów stomatologicznych?",
+        "Jak przeprowadzić podstawowy wywiad medyczny w stomatologii?",
+        "Jakie procedury stosuje się w badaniu wstępnym i kwalifikacji pacjentów do zabiegów stomatologicznych?",
+        "Jakie wskaźniki służą do oceny zdrowia jamy ustnej?",
+        "Omów skład, budowę i właściwości materiałów stomatologicznych.",
+        "Jakie są zalety i zagrożenia związane z użyciem rtęci i fluoru w stomatologii?",
+        "Jakie są zasady leczenia próchnicy zębów oraz rekonstrukcji tkanek twardych zębów?",
+        "Jakie zmiany patologiczne zębów i przyzębia są związane z chorobą nowotworową?",
+        "Jakie są etiologia, objawy i leczenie chorób błony śluzowej jamy ustnej?",
+        "Jakie zalecenia przedzabiegowe i pozabiegowe obowiązują w stomatologii?",
+        "Jakie metody służą do badania składu i roli śliny oraz płytki nazębnej?",
+        "Jakie środki pomocnicze zaleca się do utrzymania higieny jamy ustnej?",
+        "Jakie są wskazania i przeciwskazania do profesjonalnych zabiegów higienizacyjnych?",
+        "Jakie są zasady opieki stomatologicznej nad ciężarną?",
+        "Jak interpretować zjawiska społeczne w kontekście zdrowia i choroby?",
+        "Jakie są pojęcia stresu, bólu, lęku i dentofobii w stomatologii?",
+        "Jakie są zasady opieki stomatologicznej nad pacjentami z niepełnosprawnością lub chorobą nowotworową?",
+        "Jakie są zasady pielęgnacji chorego w trakcie i po radioterapii?",
+        "Jakie są zasady zintegrowanej opieki stomatologicznej w zależności od wieku pacjenta?"
+      ],
+      "key_procedures": [
+        "Podstawowe badanie stomatologiczne",
+        "Procedury kwalifikacji pacjentów do zabiegów stomatologicznych",
+        "Profesjonalne zabiegi higienizacyjne",
+        "Leczenie próchnicy zębów",
+        "Rekonstrukcja tkanek twardych zębów",
+        "Leczenie endodontyczne",
+        "Postępowanie profilaktyczno-lecznicze w zależności od wieku pacjenta"
+      ],
+      "key_materials": [
+        "Materiały stomatologiczne (kompozyty, amalgamaty, cementy, materiały do wypełnień czasowych i stałych)",
+        "Środki do higienizacji domowej (pasty, szczoteczki, nici dentystyczne, irygatory)",
+        "Środki pomocnicze do utrzymania higieny jamy ustnej i protez (płyny do płukania, tabletki do wykrywania płytki nazębnej)",
+        "Materiały do dezynfekcji i sterylizacji narzędzi stomatologicznych"
+      ],
+      "key_authors": [
+        "Kamińska Inga",
+        "Autorzy podręczników z zakresu stomatologii dziecięcej, higieny stomatologicznej i profilaktyki stomatologicznej (np. Woźniak K., Jodkowska E., Kaczmarek U., Grodzka A., Wierzbicka M.)"
+      ],
+      "summary": "Przedmiot ma na celu integrację wiedzy z zakresu stomatologii wieku rozwojowego, profilaktyki oraz edukacji zdrowotnej. Umożliwia studentom zdobycie umiejętności kompleksowego podejścia do pacjenta, oceny stanu jamy ustnej oraz planowania postępowania profilaktyczno-leczniczego z uwzględnieniem wieku i indywidualnych potrzeb pacjenta."
+    },
+    {
+      "discipline": "Podstawy gerostomatologii",
+      "semester": "V (semestr letni) lub VI (semestr zimowy) – rok studiów III",
+      "topics": [
+        "Epidemiologia chorób jamy ustnej u osób starszych",
+        "Specyfika planowania leczenia jamy ustnej u osób starszych",
+        "Zakażenie odogniskowe a ogólny stan zdrowia",
+        "Planowanie profilaktyki stomatologicznej u starszych osób",
+        "Zespoły chorobowe z cechami przedwczesnej starości (progeria)",
+        "Promocja zdrowia jamy ustnej w wieku podeszłym",
+        "Zmiany narządu żucia w okresie starzenia się",
+        "Instruktaż higieniczno-dietetyczny",
+        "Specyfika postępowania stomatologicznego u ludzi w podeszłym wieku",
+        "Opieka stomatologiczna nad pacjentami w wieku starszym w gabinecie stomatologicznym i miejscu zamieszkania",
+        "Uwarunkowania ogólnoustrojowe a narząd żucia"
+      ],
+      "exam_questions": [
+        "Omów epidemiologię chorób jamy ustnej u osób starszych i jej znaczenie w planowaniu profilaktyki stomatologicznej.",
+        "Jakie są specyficzne wyzwania w leczeniu stomatologicznym pacjentów w podeszłym wieku?",
+        "Wyjaśnij związek między zakażeniem odogniskowym a ogólnym stanem zdrowia pacjenta.",
+        "Jakie metody profilaktyki indywidualnej i grupowej są zalecane dla osób starszych?",
+        "Opisz zasady opieki stomatologicznej nad pacjentami w wieku starszym w miejscu zamieszkania."
+      ],
+      "key_procedures": [
+        "Procedury kliniczne rekonstrukcji tkanek twardych zębów",
+        "Leczenie endodontyczne w zależności od wieku pacjenta",
+        "Zabiegi pielęgnacyjne i profilaktyczne u osób starszych",
+        "Metody domowej higienizacji jamy ustnej i protez",
+        "Postępowanie stomatologiczne u pacjentów z niepełnosprawnością"
+      ],
+      "key_materials": [
+        "Środki pomocnicze do utrzymania higieny jamy ustnej",
+        "Materiały do rekonstrukcji tkanek twardych zębów",
+        "Środki do leczenia endodontycznego",
+        "Pomoce dydaktyczne do edukacji zdrowotnej"
+      ],
+      "key_authors": [
+        "Dąbrowska Ewa",
+        "Autorzy podręczników z zakresu geriatrii i stomatologii geriatrycznej (np. Podsiadło D., Wójcik A., Kaczmarek U.)"
+      ],
+      "summary": "Przedmiot ma na celu zapoznanie studentów z epidemiologią, specyfiką leczenia i profilaktyki chorób jamy ustnej u osób starszych. Obejmuje zagadnienia związane z opieką stomatologiczną nad pacjentami geriatrycznymi, uwzględniając uwarunkowania ogólnoustrojowe i metody edukacji zdrowotnej dostosowane do wieku pacjenta."
+    },
+    {
+      "discipline": "Kształcenie umiejętności praktycznych w stomatologii ogólnej",
+      "semester": "III, V, VI",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Mianownictwo anatomiczne w języku polskim i angielskim",
+        "Normy zgryzowe na różnych etapach rozwoju osobniczego i odchylenia od norm",
+        "Etiopatogeneza i profilaktyka nieprawidłowości zębowo-zgryzowych",
+        "Zmiany patologiczne w różnych schorzeniach narządu żucia",
+        "Organizacja i zarządzanie gabinetem stomatologicznym",
+        "Prawa i obowiązki pracownika, pracodawcy oraz służb BHP",
+        "Zagrożenia dla zdrowia i życia w środowisku pracy stomatologicznej",
+        "Zasady aseptyki, antyseptyki, dezynfekcji i sterylizacji w stomatologii",
+        "Przepisy prawa i procedury zapobiegania szerzeniu się zakażeń",
+        "Wyposażenie i zasady działania sprzętu i aparatury w gabinecie stomatologicznym",
+        "Przygotowanie gabinetu i pacjenta do zabiegów ogólnostomatologicznych i specjalistycznych",
+        "Narzędzia i instrumentarium stosowane w poszczególnych specjalnościach stomatologicznych",
+        "Przepisy prawa oraz zasady prowadzenia dokumentacji medycznej",
+        "Specyfika dokumentacji z uwzględnieniem dokumentacji fotograficznej i modeli diagnostycznych",
+        "Zasady przeprowadzania podstawowego wywiadu medycznego",
+        "Procedury wykonywania badania wstępnego i kwalifikacji pacjentów do zabiegów stomatologicznych",
+        "Wskaźniki stosowane w ocenie zdrowia jamy ustnej",
+        "Potrzeby zdrowotne rekomendowane przez ekspertów",
+        "Metody określania potrzeb zdrowotnych społeczeństwa",
+        "Rodzaje zabiegów wykonywanych w poszczególnych specjalnościach stomatologicznych",
+        "Zasady asystowania w trakcie zabiegów stomatologicznych (praca na 4 i 6 rąk)",
+        "Zasady wykonywania zabiegów stomatologicznych zgodnie z zasadami ergonomii pracy",
+        "Definicja oraz klasyfikacja podstawowych i pomocniczych materiałów stomatologicznych",
+        "Podstawowe wymagania stawiane materiałom w stomatologii",
+        "Skład, budowa, sposób wiązania, właściwości oraz przeznaczenie materiałów stomatologicznych",
+        "Rola rtęci i fluoru w stomatologii i profilaktyce stomatologicznej",
+        "Materiały pomocnicze w protetyce stomatologicznej"
+      ],
+      "exam_questions": [
+        "Opisz stosunki topograficzne między narządami twarzoczaszki i szyi.",
+        "Wymień i scharakteryzuj normy zgryzowe na różnych etapach rozwoju osobniczego.",
+        "Jakie są podstawowe zasady aseptyki i antyseptyki w gabinecie stomatologicznym?",
+        "Omów procedury zapobiegania szerzeniu się zakażeń w placówce stomatologicznej.",
+        "Schwytuj definicję i klasyfikację materiałów stomatologicznych stosowanych w protetyce."
+      ],
+      "key_procedures": [
+        "Asystowanie w zabiegach stomatologicznych (praca na 4 i 6 rąk)",
+        "Przygotowanie gabinetu i pacjenta do zabiegów ogólnostomatologicznych",
+        "Sterylizacja narzędzi i wyposażenia stomatologicznego",
+        "Wykonywanie badania wstępnego i kwalifikacja pacjentów do zabiegów",
+        "Prowadzenie dokumentacji medycznej z uwzględnieniem dokumentacji fotograficznej"
+      ],
+      "key_materials": [
+        "Materiały stomatologiczne (wypełnieniowe, protetyczne, endodontyczne)",
+        "Środki dezynfekcyjne i sterylizacyjne",
+        "Materiały pomocnicze w protetyce (np. masy wyciskowe, materiały modelowe)",
+        "Środki antyseptyczne i aseptyczne",
+        "Materiały do dokumentacji (np. folie fotograficzne, masy modelowe)"
+      ],
+      "key_authors": [
+        "Łuczaj-Cepowicz Elżbieta hab. n. med.",
+        "Podstawy stomatologii dziecięcej - autorzy podręczników z zakresu stomatologii dziecięcej",
+        "Materiałoznawstwo stomatologiczne - autorzy podręczników z zakresu materiałów stomatologicznych",
+        "Periodontologia kliniczna - autorzy podręczników z zakresu periodontologii",
+        "Radiologia stomatologiczna - autorzy podręczników z zakresu radiologii stomatologicznej"
+      ],
+      "summary": "Przedmiot ma na celu utrwalenie i praktyczne doskonalenie umiejętności niezbędnych do pracy w gabinecie stomatologii ogólnej. Obejmuje zagadnienia z zakresu anatomii, materiałoznawstwa, ergonomii, aseptyki, dokumentacji medycznej oraz współpracy z pacjentem, przygotowując studentów do samodzielnego wykonywania zabiegów stomatologicznych zgodnie z obowiązującymi standardami."
+    },
+    {
+      "discipline": "Asystowanie w implantologii stomatologicznej",
+      "semester": "5 lub 6 (rok studiów III)",
+      "topics": [
+        "Stosunki topograficzne między narządami twarzoczaszki i szyi",
+        "Zmiany patologiczne w schorzeniach narządu żucia",
+        "Zasady organizacji i zarządzania gabinetem stomatologicznym",
+        "Prawa i obowiązki pracownika w zakresie bezpieczeństwa i higieny pracy",
+        "Przepisy prawa dotyczące zapobiegania zakażeniom i chorobom zakaźnym",
+        "Wyposażenie i zasady działania sprzętu w gabinecie stomatologicznym",
+        "Zasady przygotowania gabinetu i pacjenta do zabiegów stomatologicznych",
+        "Narzędzia i instrumentarium stosowane w implantologii stomatologicznej",
+        "Przepisy prawa i zasady prowadzenia dokumentacji medycznej",
+        "Zasady przeprowadzania wywiadu medycznego i kwalifikacji pacjentów do zabiegów",
+        "Zasady asystowania w zabiegach stomatologicznych (praca na 4 i 6 rąk)",
+        "Zasady ergonomii pracy w stomatologii",
+        "Objawy, przebieg i postępowanie w jednostkach chorobowych jamy ustnej",
+        "Wady wrodzone i nabyte w obrębie twarzoczaszki",
+        "Związki między chorobami ogólnoustrojowymi a zdrowiem jamy ustnej",
+        "Zasady chirurgii stomatologicznej i szczękowo-twarzowej",
+        "Zasady przygotowania pacjenta do zabiegów chirurgicznych i periodontologicznych",
+        "Zalecenia przedzabiegowe i pozabiegowe w stomatologii",
+        "Zapobieganie chorobom jamy ustnej",
+        "Etiopatogeneza bakteryjnych chorób jamy ustnej",
+        "Metody oceny parametrów życiowych pacjenta",
+        "Zasady działania urządzeń ultradźwiękowych i laserowych",
+        "Przygotowanie materiału opatrunkowego, narzędzi i bielizny do sterylizacji",
+        "Techniki mycia rąk"
+      ],
+      "exam_questions": [
+        "Opisz zasady organizacji stanowiska pracy w gabinecie implantologicznym zgodnie z zasadami ergonomii i przepisami BHP.",
+        "Wymień i scharakteryzuj podstawowe narzędzia i instrumentarium stosowane w implantologii stomatologicznej.",
+        "Jakie są kluczowe kroki przygotowania gabinetu i pacjenta do zabiegu implantologicznego?",
+        "Opisz procedury aseptyki i antyseptyki obowiązujące podczas asystowania przy zabiegach implantologicznych.",
+        "Jakie dokumenty medyczne są niezbędne do prowadzenia dokumentacji pacjenta w gabinecie implantologicznym?"
+      ],
+      "key_procedures": [
+        "Asystowanie przy zabiegach implantologicznych (praca na 4 i 6 rąk)",
+        "Sterylizacja narzędzi i materiałów stomatologicznych",
+        "Przygotowanie stanowiska pracy zgodnie z zasadami ergonomii",
+        "Obsługa i konserwacja sprzętu stomatologicznego",
+        "Postępowanie w przypadku zakażeń krzyżowych",
+        "Techniki dekontaminacji środowiska gabinetu",
+        "Przygotowanie pacjenta do zabiegu chirurgicznego",
+        "Zasady prowadzenia dokumentacji medycznej"
+      ],
+      "key_materials": [
+        "Materiały opatrunkowe (gazy, kompresy, szwy)",
+        "Środki dezynfekcyjne i antyseptyczne",
+        "Materiały do sterylizacji (woreczki, taśmy sterylizacyjne)",
+        "Anestezjologiczne środki miejscowe",
+        "Materiały do odkażania rąk i powierzchni",
+        "Instrumentarium implantologiczne (wiertła, implanty, śruby gojące)",
+        "Środki ochrony indywidualnej (rękawiczki, maski, okulary, fartuchy)",
+        "Materiały do dezynfekcji narzędzi"
+      ],
+      "key_authors": [
+        "Antonowicz Bożena",
+        "Blicharski Jan",
+        "Dembowska Ewa",
+        "Górska Romana",
+        "Kaczmarek Urszula",
+        "Kielan Waldemar",
+        "Klimek Lidia",
+        "Koczorowski Jacek",
+        "Kowalski Jacek",
+        "Krupa Andrzej",
+        "Lisicki Maciej",
+        "Mierzwińska-Nastalska Ewa",
+        "Niedzielska Izabela",
+        "Olszewski Waldemar",
+        "Piątkowski Janusz",
+        "Różyło-Kalinowska Izabela",
+        "Szymańska-Jurek Anna",
+        "Wierzbicka Maria",
+        "Wojciechowska-Szwarc Anna"
+      ],
+      "summary": "Przedmiot przygotowuje studentów do asystowania w gabinetach implantologicznych, obejmując organizację stanowiska pracy, procedury aseptyki, obsługę sprzętu, prowadzenie dokumentacji oraz współpracę z lekarzem dentystą. Celem jest wyposażenie studentów w praktyczne umiejętności niezbędne do pracy w zespole stomatologicznym, z uwzględnieniem zasad ergonomii, bezpieczeństwa i higieny pracy."
+    }
+  ]
+}
