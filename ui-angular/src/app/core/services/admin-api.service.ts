@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { AdminConfig, BotConfig, BotUser, SaveBotPayload, SaveUserPayload } from '../../entities/admin.models';
+import { AdminConfig, BotConfig, BotUser, LlmEnginesResponse, LlmTestResult, SaveBotPayload, SaveUserPayload } from '../../entities/admin.models';
 
 @Injectable({ providedIn: 'root' })
 export class AdminApiService {
@@ -25,5 +25,13 @@ export class AdminApiService {
 
   deleteUser(botId: string, userId: number): Observable<{ ok: boolean; users: BotUser[] }> {
     return this.http.delete<{ ok: boolean; users: BotUser[] }>(`/admin/bots/${botId}/users/${userId}`);
+  }
+
+  getEngines(): Observable<LlmEnginesResponse> {
+    return this.http.get<LlmEnginesResponse>('/admin/llm/engines');
+  }
+
+  testLlm(engine?: string): Observable<LlmTestResult> {
+    return this.http.post<LlmTestResult>('/admin/llm/test', engine ? { engine } : {});
   }
 }

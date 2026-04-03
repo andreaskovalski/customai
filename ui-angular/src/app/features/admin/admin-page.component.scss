@@ -23,6 +23,120 @@
     font-weight: 600;
     margin: 0;
   }
+
+  &__actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+}
+
+.llm-engine-select {
+  background: #1e1e2e;
+  color: var(--text, #e0e0e0);
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  height: 34px;
+
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+// ── LLM Test panel ───────────────────────────────────────
+
+.llm-test-panel {
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border: 1px solid #444;
+  background: #1e1e2e;
+  font-size: 0.875rem;
+
+  &--ok  { border-color: #2a7a2a; background: #0f1f0f; }
+  &--fail { border-color: #7a2a2a; background: #1f0f0f; }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+.llm-test-status {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.llm-test-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.llm-test-label {
+  color: #888;
+  min-width: 72px;
+}
+
+.llm-test-response {
+  font-style: italic;
+  color: #aad;
+}
+
+.llm-test-error {
+  color: #f08080;
+}
+
+.llm-engine-badge {
+  background: #2a4a7a;
+  color: #9cf;
+  border-radius: 4px;
+  padding: 1px 7px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.llm-fallback-badge {
+  background: #4a3a0a;
+  color: #ffc;
+  border-radius: 4px;
+  padding: 1px 7px;
+  font-size: 0.8rem;
+}
+
+.llm-engines-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+}
+
+.llm-engine-chip {
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 0.78rem;
+  background: #2a2a3a;
+  color: #999;
+  border: 1px solid #444;
+
+  &--active {
+    background: #1a3a1a;
+    color: #8f8;
+    border-color: #2a7a2a;
+    font-weight: 600;
+  }
 }
 
 // ── Error / spinner ──────────────────────────────────────
@@ -247,9 +361,27 @@
   }
 
   &__id { font-family: monospace; font-size: 0.9rem; }
+  &__alias { min-width: 180px; }
   &__toggle { width: 60px; }
   &__prompt { min-width: 280px; }
   &__save-prompt { margin-top: 8px; }
+
+  input[type='text'] {
+    width: 100%;
+    background: #12121c;
+    border: 1px solid #3a3a50;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.88rem;
+    box-sizing: border-box;
+
+    &:focus {
+      outline: none;
+      border-color: #4c8bf5;
+    }
+  }
 
   textarea {
     width: 100%;
@@ -332,7 +464,8 @@
   border-top: 1px dashed #2e2e48;
   flex-wrap: wrap;
 
-  input[type='number'] {
+  input[type='number'],
+  input[type='text'] {
     background: #12121c;
     border: 1px solid #3a3a50;
     border-radius: 6px;
@@ -343,5 +476,9 @@
     width: 180px;
 
     &:focus { outline: none; border-color: #4c8bf5; }
+  }
+
+  input[type='text'] {
+    width: 220px;
   }
 }

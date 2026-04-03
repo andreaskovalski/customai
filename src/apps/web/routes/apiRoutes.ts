@@ -318,7 +318,8 @@ export function registerApiRoutes(deps: ApiRoutesDeps): void {
           activeUserProfile
         )
         : await askLLM(effectiveMessage, contextStore, llmClient, contextWindow, activeUserProfile);
-      return res.json({ response: answer, engine: activeEngine, purpose, scopeKey });
+      const respondedEngine = llmClient.getLastEngine();
+      return res.json({ response: answer, engine: respondedEngine, purpose, scopeKey });
     } catch (err) {
       const message = err instanceof Error ? err.message : COMMON_MESSAGES.UNKNOWN_ERROR;
       console.error('askLLM error:', message);

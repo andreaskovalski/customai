@@ -1,6 +1,6 @@
 import { Injectable, signal, computed } from '@angular/core';
 import { AdminApiService } from '../../core/services/admin-api.service';
-import { BotConfig, BotUser, SaveBotPayload, SaveUserPayload, UserRole } from '../../entities/admin.models';
+import { BotConfig, BotUser, LlmTestEngineInfo, LlmTestResult, SaveBotPayload, SaveUserPayload, UserRole } from '../../entities/admin.models';
 
 @Injectable()
 export class AdminFacade {
@@ -9,6 +9,9 @@ export class AdminFacade {
   readonly error = signal<string | null>(null);
 
   readonly botCount = computed(() => this.bots().length);
+  readonly llmTestResult = signal<LlmTestResult | null>(null);
+  readonly llmTesting = signal(false);
+  readonly availableEngines = signal<LlmTestEngineInfo[]>([]);
 
   constructor(private readonly api: AdminApiService) {}
 
@@ -24,6 +27,10 @@ export class AdminFacade {
         this.error.set(err?.message ?? 'Ошибка загрузки конфига');
         this.loading.set(false);
       }
+    });
+    this.api.getEngines().subscribe({
+      next: ({ engines }) => this.availableEngines.set(engines),
+      error: () => {}
     });
   }
 
@@ -102,5 +109,23 @@ export class AdminFacade {
 
   clearError(): void {
     this.error.set(null);
+  }
+
+  testLlm(engine?: string): void {
+    this.llmTesting.set(true);
+    this.llmTestResult.set(null);
+    this.api.testLlm(engine).subscribe({
+      next: (result) => {
+        this.llmTestResult.set(result);
+        if (result.configuredEngines?.length) {
+          this.availableEngines.set(result.configuredEngines);
+        }
+        this.llmTesting.set(false);
+      },
+      error: (err) => {
+        this.llmTestResult.set({ ok: false, requestedEngine: engine ?? '', latencyMs: 0, configuredEngines: [], error: err?.error?.error ?? err?.message ?? 'Request failed' });
+        this.llmTesting.set(false);
+      }
+    });
   }
 }

@@ -1,6 +1,7 @@
 import { Express, Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
+import { createLLMClient, listProviders } from '../../../core/llmClient';
 
 const BOTS_CONFIG_FILE = path.resolve(process.cwd(), 'bots.config.json');
 
@@ -324,5 +325,97 @@ export function registerAdminRoutes(app: Express): void {
       ok: true,
       users: bot.users.map((u) => ({ id: u.id, role: u.role, alias: u.alias, prompt: extractPrompt(u) }))
     });
+  });
+
+  // GET /admin/llm/engines — list configured LLM engines
+  app.get('/admin/llm/engines', (_req: Request, res: Response) => {
+    const PROVIDER_KEY_MAP: Record<string, string> = {
+      mistral: 'MISTRAL_API_KEY',
+      openai: 'OPENAI_API_KEY',
+      anthropic: 'ANTHROPIC_API_KEY'
+    };
+    const MODEL_ENV_MAP: Record<string, string> = {
+      mistral: 'MISTRAL_MODEL',
+      openai: 'OPENAI_MODEL',
+      anthropic: 'ANTHROPIC_MODEL'
+    };
+    const MODEL_DEFAULT_MAP: Record<string, string> = {
+      mistral: 'mistral-large-latest',
+      openai: 'gpt-4o-mini',
+      anthropic: 'claude-3-5-sonnet-latest'
+    };
+    const activeEngine = String(process.env.LLM_ENGINE || 'mistral').toLowerCase();
+    const available = listProviders().filter(
+      (name) => name in PROVIDER_KEY_MAP && Boolean(process.env[PROVIDER_KEY_MAP[name]]?.trim())
+    );
+    const engines = available.map((name) => ({
+      engine: name,
+      model: process.env[MODEL_ENV_MAP[name]] || MODEL_DEFAULT_MAP[name] || name,
+      active: name === activeEngine
+    }));
+    return res.json({ engines });
+  });
+
+  // POST /admin/llm/test — test active LLM with a ping message
+  app.post('/admin/llm/test', async (req: Request, res: Response) => {
+    const requestedEngine = String(req.body?.engine || process.env.LLM_ENGINE || 'mistral').toLowerCase();
+    const maxTokens = Number(process.env.MAX_TOKENS || 500);
+    const timeout = Number(process.env.LLM_TIMEOUT_MS || 20000);
+
+    const PROVIDER_KEY_MAP: Record<string, string> = {
+      mistral: 'MISTRAL_API_KEY',
+      openai: 'OPENAI_API_KEY',
+      anthropic: 'ANTHROPIC_API_KEY'
+    };
+    const MODEL_ENV_MAP: Record<string, string> = {
+      mistral: 'MISTRAL_MODEL',
+      openai: 'OPENAI_MODEL',
+      anthropic: 'ANTHROPIC_MODEL'
+    };
+    const MODEL_DEFAULT_MAP: Record<string, string> = {
+      mistral: 'mistral-large-latest',
+      openai: 'gpt-4o-mini',
+      anthropic: 'claude-3-5-sonnet-latest'
+    };
+
+    const availableEngines = listProviders().filter(
+      (name) => name in PROVIDER_KEY_MAP && Boolean(process.env[PROVIDER_KEY_MAP[name]]?.trim())
+    );
+
+    const configuredEngines = availableEngines.map((name) => ({
+      engine: name,
+      model: process.env[MODEL_ENV_MAP[name]] || MODEL_DEFAULT_MAP[name] || name,
+      active: name === requestedEngine
+    }));
+
+    const startMs = Date.now();
+    try {
+      const llmClient = createLLMClient({ engine: requestedEngine, maxTokens, timeout });
+      const answer = await llmClient.callLLM([
+        { role: 'user', content: 'Reply with exactly: "OK"' }
+      ]);
+      const respondedEngine = llmClient.getLastEngine();
+      const model = process.env[MODEL_ENV_MAP[respondedEngine]] || MODEL_DEFAULT_MAP[respondedEngine] || respondedEngine;
+
+      return res.json({
+        ok: true,
+        requestedEngine,
+        respondedEngine,
+        model,
+        fallbackUsed: respondedEngine !== requestedEngine,
+        latencyMs: Date.now() - startMs,
+        response: answer.trim(),
+        configuredEngines
+      });
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Unknown error';
+      return res.status(502).json({
+        ok: false,
+        requestedEngine,
+        error: message,
+        latencyMs: Date.now() - startMs,
+        configuredEngines
+      });
+    }
   });
 }

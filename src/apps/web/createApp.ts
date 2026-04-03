@@ -68,7 +68,7 @@ export function createWebApp() {
 
   const angularDistDir = path.join(process.cwd(), 'ui-angular', 'dist', 'ui-angular', 'browser');
   const angularIndexPath = path.join(angularDistDir, 'index.html');
-  const apiPrefixes = ['/models', '/chat', '/upload', '/files', '/context', '/clear', '/admin/'];
+  const apiPrefixes = ['/models', '/upload', '/files', '/context', '/clear', '/admin/'];
 
   // Serve Angular index for deep links (e.g. /admin), but keep API routes untouched.
   app.get('*', (req: Request, res: Response, next) => {

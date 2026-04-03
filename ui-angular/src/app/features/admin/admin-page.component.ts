@@ -20,6 +20,7 @@ interface BotForm {
 interface UserForm {
   id: string;
   role: UserRole;
+  alias: string;
 }
 
 @Component({
@@ -36,6 +37,11 @@ export class AdminPageComponent implements OnInit {
   readonly bots = this.facade.bots;
   readonly loading = this.facade.loading;
   readonly error = this.facade.error;
+  readonly llmTestResult = this.facade.llmTestResult;
+  readonly llmTesting = this.facade.llmTesting;
+  readonly availableEngines = this.facade.availableEngines;
+
+  selectedTestEngine = '';
 
   expandedBotId: string | null = null;
 
@@ -45,6 +51,7 @@ export class AdminPageComponent implements OnInit {
 
   userForms: Record<string, UserForm> = {};
   userPromptDrafts: Record<string, string> = {};
+  userAliasDrafts: Record<string, string> = {};
 
   constructor() {}
 
@@ -124,7 +131,7 @@ export class AdminPageComponent implements OnInit {
 
   getUserForm(botId: string): UserForm {
     if (!this.userForms[botId]) {
-      this.userForms[botId] = { id: '', role: 'user' };
+      this.userForms[botId] = { id: '', role: 'user', alias: '' };
     }
     return this.userForms[botId];
   }
@@ -133,9 +140,14 @@ export class AdminPageComponent implements OnInit {
     const form = this.getUserForm(botId);
     const userId = Number(form.id);
     if (!Number.isInteger(userId) || userId <= 0) return;
-    this.facade.saveUser(botId, { id: userId, role: form.role });
+    this.facade.saveUser(botId, {
+      id: userId,
+      role: form.role,
+      alias: form.alias.trim() || undefined
+    });
     form.id = '';
     form.role = 'user';
+    form.alias = '';
   }
 
   toggleRole(botId: string, user: BotUser): void {
@@ -152,6 +164,28 @@ export class AdminPageComponent implements OnInit {
 
   setUserPromptDraft(botId: string, userId: number, value: string): void {
     this.userPromptDrafts[this.userPromptKey(botId, userId)] = value;
+  }
+
+  getUserAliasDraft(botId: string, user: BotUser): string {
+    const key = this.userAliasKey(botId, user.id);
+    if (!(key in this.userAliasDrafts)) {
+      this.userAliasDrafts[key] = user.alias || '';
+    }
+    return this.userAliasDrafts[key];
+  }
+
+  setUserAliasDraft(botId: string, userId: number, value: string): void {
+    this.userAliasDrafts[this.userAliasKey(botId, userId)] = value;
+  }
+
+  saveUserAlias(botId: string, user: BotUser): void {
+    const alias = this.getUserAliasDraft(botId, user).trim();
+    this.facade.saveUser(botId, {
+      id: user.id,
+      role: user.role,
+      alias: alias || undefined,
+      prompt: user.prompt || ''
+    });
   }
 
   saveUserPrompt(botId: string, user: BotUser): void {
@@ -190,6 +224,10 @@ export class AdminPageComponent implements OnInit {
 
   private userPromptKey(botId: string, userId: number): string {
     return `${botId}:${userId}`;
+  }
+
+  private userAliasKey(botId: string, userId: number): string {
+    return `${botId}:${userId}:alias`;
   }
 
   trackByBotId(_: number, bot: BotConfig): string { return bot.id; }

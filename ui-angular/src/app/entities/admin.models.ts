@@ -53,3 +53,25 @@ export interface SaveUserPayload {
   alias?: string;
   prompt?: string;
 }
+
+export interface LlmTestEngineInfo {
+  engine: string;
+  model: string;
+  active: boolean;
+}
+
+export interface LlmEnginesResponse {
+  engines: LlmTestEngineInfo[];
+}
+
+export interface LlmTestResult {
+  ok: boolean;
+  requestedEngine: string;
+  respondedEngine?: string;
+  model?: string;
+  fallbackUsed?: boolean;
+  latencyMs: number;
+  response?: string;
+  error?: string;
+  configuredEngines: LlmTestEngineInfo[];
+}
