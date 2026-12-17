@@ -1,0 +1,91 @@
+{
+  "bots": [
+    {
+      "id": "support",
+      "purpose": "assistant",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN",
+      "users": [
+        {
+          "id": 100000001,
+          "role": "superuser",
+          "alias": "Admin"
+        },
+        {
+          "id": 100000002,
+          "role": "user",
+          "alias": "Alice",
+          "context": {
+            "mission": "Help with documents, finance and operations - practical and brief.",
+            "traits": {
+              "name": "Focus Assistant",
+              "character": "detail-oriented, structured, result-driven",
+              "style": "short, step by step"
+            },
+            "notes": "Clarify the goal and output format first, then give a ready draft or checklist."
+          },
+          "systemPrompts": {
+            "default": "You are a general-purpose assistant. Answer in the user's language, give the practical result first, then a short explanation.",
+            "search": "Separate confirmed facts from assumptions and show what each conclusion is based on.",
+            "fileTask": "Extract key facts from files first, then give a ready result."
+          }
+        },
+        {
+          "id": 100000003,
+          "role": "user"
+        }
+      ],
+      "modules": [
+        {
+          "key": "search",
+          "enabled": true
+        },
+        {
+          "key": "ocr",
+          "enabled": true
+        },
+        {
+          "key": "geo",
+          "enabled": true
+        }
+      ],
+      "contextWindow": 8,
+      "timeout": 20000,
+      "defaultSearchCountry": "PL",
+      "llm": {
+        "engine": "mistral",
+        "maxTokens": 3000,
+        "timeout": 20000
+      }
+    },
+    {
+      "id": "support2",
+      "purpose": "assistant",
+      "tokenEnv": "TELEGRAM_BOT_TOKEN_SECOND",
+      "users": [
+        {
+          "id": 100000001,
+          "role": "superuser",
+          "alias": "Admin"
+        }
+      ],
+      "modules": [
+        {
+          "key": "search",
+          "enabled": true
+        },
+        {
+          "key": "ocr",
+          "enabled": true
+        }
+      ],
+      "contextWindow": 8,
+      "timeout": 20000,
+      "defaultSearchCountry": "PL",
+      "llm": {
+        "engine": "mistral",
+        "maxTokens": 3000,
+        "timeout": 20000
+      }
+    }
+  ]
+}

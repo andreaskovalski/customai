@@ -1,0 +1,24 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log
+coverage/
+.vscode/
+.idea/
+.copilot-workflow/
+dist/
+uploads/
+*.log
+.runtime/
+src/tokens_secret
+
+# runtime data / personal config
+bots.config.json
+/context.json
+/memorystore.json
+/textstore.json
+/syllabi.json
+*.traineddata
+/tmp/
+/uploads/
+CLAUDE.md

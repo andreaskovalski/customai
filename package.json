@@ -1,0 +1,60 @@
+{
+  "name": "customai",
+  "version": "1.0.0",
+  "description": "Provider-agnostic LLM assistant platform: Express API, Angular UI and multi-bot Telegram runtime with provider fallback, OCR, and web/YouTube/PDF parsing.",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "start:bot": "tsx src/bot.ts",
+    "start:app:bot": "npm run ui:build && concurrently -n web,bot -c cyan,green \"npm run start\" \"npm run start:bot\"",
+    "dev": "tsx watch src/server.ts",
+    "ui:dev": "npm --prefix ui-angular run start",
+    "ui:build": "npm --prefix ui-angular run build",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:restart": "pm2 restart ecosystem.config.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start:web:dist": "npm run build && node dist/server.js",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": [
+    "llm",
+    "typescript",
+    "telegram-bot",
+    "angular",
+    "express",
+    "ocr",
+    "rag"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "axios": "^1.4.0",
+    "cheerio": "^1.1.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "jsdom": "^29.0.1",
+    "mammoth": "^1.9.1",
+    "md5": "^2.3.0",
+    "node-cache": "^5.1.2",
+    "node-telegram-bot-api": "^0.67.0",
+    "open-graph-scraper": "^6.11.0",
+    "pdf-parse": "^2.4.5",
+    "pdf2pic": "^3.1.1",
+    "tesseract.js": "^5.0.4",
+    "word-extractor": "^1.0.4",
+    "youtube-transcript": "^1.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jsdom": "^28.0.1",
+    "@types/md5": "^2.3.6",
+    "@types/node": "^24.6.1",
+    "@types/node-telegram-bot-api": "^0.64.10",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,260 @@
+<div class="admin-page">
+  <header class="admin-header">
+    <h1>Управление ботами</h1>
+    <div class="admin-header__actions">
+      <select class="llm-engine-select" [(ngModel)]="selectedTestEngine"
+              [disabled]="llmTesting() || !availableEngines().length">
+        <option value="">авто ({{ availableEngines().length ? availableEngines()[0].engine : '...' }})</option>
+        @for (eng of availableEngines(); track eng.engine) {
+          <option [value]="eng.engine">{{ eng.engine }} · {{ eng.model }}</option>
+        }
+      </select>
+      <button class="btn btn--secondary" (click)="facade.testLlm(selectedTestEngine || undefined)" [disabled]="llmTesting()">
+        {{ llmTesting() ? 'Тестирую...' : '⚡ Тест LLM' }}
+      </button>
+      <button class="btn btn--primary" (click)="openAddBot()">+ Добавить бота</button>
+    </div>
+  </header>
+
+  @if (llmTestResult()) {
+    <div class="llm-test-panel" [class.llm-test-panel--ok]="llmTestResult()!.ok" [class.llm-test-panel--fail]="!llmTestResult()!.ok">
+      <div class="llm-test-panel__header">
+        <span class="llm-test-status">{{ llmTestResult()!.ok ? '✅ LLM доступен' : '❌ LLM недоступен' }}</span>
+        <button class="btn btn--ghost btn--sm" (click)="facade.llmTestResult.set(null)">✕</button>
+      </div>
+      @if (llmTestResult()!.ok) {
+        <div class="llm-test-panel__body">
+          <div class="llm-test-row">
+            <span class="llm-test-label">Движок:</span>
+            <span class="llm-engine-badge">{{ llmTestResult()!.respondedEngine }}</span>
+            @if (llmTestResult()!.fallbackUsed) {
+              <span class="llm-fallback-badge">↩ fallback от {{ llmTestResult()!.requestedEngine }}</span>
+            }
+          </div>
+          <div class="llm-test-row">
+            <span class="llm-test-label">Модель:</span>
+            <code>{{ llmTestResult()!.model }}</code>
+          </div>
+          <div class="llm-test-row">
+            <span class="llm-test-label">Задержка:</span>
+            <span>{{ llmTestResult()!.latencyMs }} мс</span>
+          </div>
+          <div class="llm-test-row">
+            <span class="llm-test-label">Ответ:</span>
+            <span class="llm-test-response">{{ llmTestResult()!.response }}</span>
+          </div>
+        </div>
+      } @else {
+        <div class="llm-test-panel__body">
+          <span class="llm-test-error">{{ llmTestResult()!.error }}</span>
+        </div>
+      }
+      @if (llmTestResult()!.configuredEngines.length) {
+        <div class="llm-engines-list">
+          @for (eng of llmTestResult()!.configuredEngines; track eng.engine) {
+            <span class="llm-engine-chip" [class.llm-engine-chip--active]="eng.active">
+              {{ eng.engine }} · {{ eng.model }}
+            </span>
+          }
+        </div>
+      }
+    </div>
+  }
+
+  @if (error()) {
+    <div class="admin-error">
+      {{ error() }}
+      <button class="btn btn--ghost btn--sm" (click)="facade.clearError()">✕</button>
+    </div>
+  }
+
+  @if (loading()) {
+    <div class="admin-spinner">Загрузка...</div>
+  }
+
+  <!-- ── Bot form modal ─────────────────────────────── -->
+  @if (showBotForm) {
+    <div class="modal-overlay" (click)="cancelBotForm()">
+      <div class="modal" (click)="$event.stopPropagation()">
+        <h2>{{ editingBotId ? 'Редактировать бота' : 'Новый бот' }}</h2>
+        <form (ngSubmit)="submitBotForm()" #botFormEl="ngForm">
+
+          <div class="form-row">
+            <label>ID бота *</label>
+            <input name="botId" [(ngModel)]="botForm.id" required
+                   [disabled]="!!editingBotId" placeholder="support" />
+          </div>
+
+          <div class="form-row">
+            <label>Purpose</label>
+            <select name="purpose" [(ngModel)]="botForm.purpose">
+              <option value="assistant">assistant</option>
+              <option value="support">support</option>
+              <option value="analysis">analysis</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label>tokenEnv</label>
+            <input name="tokenEnv" [(ngModel)]="botForm.tokenEnv"
+                   placeholder="TELEGRAM_BOT_TOKEN" />
+          </div>
+
+          <div class="form-row form-row--2col">
+            <div>
+              <label>LLM Engine</label>
+              <select name="llmEngine" [(ngModel)]="botForm.llmEngine">
+                <option value="mistral">mistral</option>
+                <option value="openai">openai</option>
+                <option value="anthropic">anthropic</option>
+                <option value="ollama">ollama</option>
+              </select>
+            </div>
+            <div>
+              <label>Max tokens</label>
+              <input type="number" name="llmMaxTokens" [(ngModel)]="botForm.llmMaxTokens" min="100" />
+            </div>
+          </div>
+
+          <div class="form-row form-row--2col">
+            <div>
+              <label>Context window</label>
+              <input type="number" name="contextWindow" [(ngModel)]="botForm.contextWindow" min="1" />
+            </div>
+            <div>
+              <label>Country</label>
+              <input name="country" [(ngModel)]="botForm.defaultSearchCountry" placeholder="PL" maxlength="2" />
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn--ghost" (click)="cancelBotForm()">Отмена</button>
+            <button type="submit" class="btn btn--primary" [disabled]="!botFormEl.valid">Сохранить</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  }
+
+  <!-- ── Bot list ───────────────────────────────────── -->
+  @if (!loading() && bots().length === 0) {
+    <div class="admin-empty">Нет ботов. Добавьте первого.</div>
+  }
+
+  <ul class="bot-list">
+    @for (bot of bots(); track bot.id) {
+      <li class="bot-card" [class.bot-card--expanded]="isExpanded(bot.id)">
+
+        <!-- Card header -->
+        <div class="bot-card__header" (click)="toggleBot(bot.id)">
+          <div class="bot-card__info">
+            <span class="bot-card__id">{{ bot.id }}</span>
+            <span class="bot-card__purpose tag tag--{{ bot.purpose }}">{{ bot.purpose }}</span>
+            <span class="bot-card__users-count">{{ bot.users.length }} юзер(ов)</span>
+          </div>
+          <div class="bot-card__actions" (click)="$event.stopPropagation()">
+            <button class="btn btn--ghost btn--sm" (click)="openEditBot(bot)" title="Редактировать">✏️</button>
+            <button class="btn btn--danger btn--sm" (click)="confirmDeleteBot(bot)" title="Удалить бота">🗑️</button>
+            <span class="bot-card__chevron">{{ isExpanded(bot.id) ? '▲' : '▼' }}</span>
+          </div>
+        </div>
+
+        <!-- Expanded: users section -->
+        @if (isExpanded(bot.id)) {
+          <div class="bot-card__body">
+
+            <!-- User list -->
+            @if (bot.users.length === 0) {
+              <p class="users-empty">Нет юзеров. Добавьте первого.</p>
+            } @else {
+              <table class="users-table">
+                <thead>
+                  <tr>
+                    <th>Telegram ID</th>
+                    <th>Алиас</th>
+                    <th>Роль</th>
+                    <th>Суперюзер</th>
+                    <th>Промпт</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (user of bot.users; track user.id) {
+                    <tr>
+                      <td class="users-table__id">{{ user.id }}</td>
+                      <td class="users-table__alias">
+                        <input
+                          type="text"
+                          [ngModel]="getUserAliasDraft(bot.id, user)"
+                          (ngModelChange)="setUserAliasDraft(bot.id, user.id, $event)"
+                          name="alias_{{ bot.id }}_{{ user.id }}"
+                          placeholder="Ольга"
+                          (blur)="saveUserAlias(bot.id, user)" />
+                      </td>
+                      <td>
+                        <span class="tag" [class.tag--superuser]="user.role === 'superuser'"
+                              [class.tag--user]="user.role === 'user'">
+                          {{ roleLabel(user.role) }}
+                        </span>
+                      </td>
+                      <td class="users-table__toggle">
+                        <label class="toggle">
+                          <input type="checkbox"
+                                 [checked]="user.role === 'superuser'"
+                                 (change)="toggleRole(bot.id, user)" />
+                          <span class="toggle__slider"></span>
+                        </label>
+                      </td>
+                      <td class="users-table__prompt">
+                        <textarea
+                          rows="3"
+                          [ngModel]="getUserPromptDraft(bot.id, user)"
+                          (ngModelChange)="setUserPromptDraft(bot.id, user.id, $event)"
+                          name="prompt_{{ bot.id }}_{{ user.id }}"
+                          placeholder="Персональный system prompt для этого пользователя"></textarea>
+                        <button class="btn btn--primary btn--sm users-table__save-prompt"
+                                type="button"
+                                (click)="saveUserPrompt(bot.id, user)">Сохранить промпт</button>
+                      </td>
+                      <td>
+                        <button class="btn btn--danger btn--sm"
+                                (click)="confirmDeleteUser(bot.id, user)"
+                                title="Удалить юзера">✕</button>
+                      </td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            }
+
+            <!-- Add user form -->
+            <form class="add-user-form" (ngSubmit)="submitUserForm(bot.id)">
+              <input
+                type="number"
+                placeholder="Telegram user ID"
+                [(ngModel)]="getUserForm(bot.id).id"
+                name="userId_{{ bot.id }}"
+                min="1"
+                required />
+              <input
+                type="text"
+                placeholder="Алиас"
+                [(ngModel)]="getUserForm(bot.id).alias"
+                name="userAlias_{{ bot.id }}"
+                maxlength="80" />
+              <label class="toggle-label">
+                <input type="checkbox"
+                       [checked]="getUserForm(bot.id).role === 'superuser'"
+                       (change)="getUserForm(bot.id).role = getUserForm(bot.id).role === 'superuser' ? 'user' : 'superuser'" />
+                Суперюзер
+              </label>
+              <button class="btn btn--primary btn--sm" type="submit">Добавить</button>
+            </form>
+
+          </div>
+        }
+
+      </li>
+    }
+  </ul>
+</div>
