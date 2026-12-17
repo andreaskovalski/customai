@@ -25,11 +25,11 @@ export interface ChatMessage {
   content: string;
 }
 
-/** Единый контракт любого LLM-провайдера */
+/** The single contract every LLM provider implements */
 export interface LLMProvider {
-  /** Уникальный идентификатор движка, например 'mistral', 'openai', 'anthropic', 'ollama' */
+  /** Unique engine id, for example 'mistral', 'openai', 'anthropic', 'ollama' */
   name: string;
-  /** Отправить список сообщений и вернуть текст ответа */
+  /** Send a list of messages and return the reply text */
   call(messages: ChatMessage[], options: LLMCallOptions): Promise<string>;
 }
 

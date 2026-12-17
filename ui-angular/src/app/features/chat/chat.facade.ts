@@ -58,7 +58,7 @@ export class ChatFacade {
       switchMap(() => this.reloadContext()),
       map(() => void 0),
       catchError(() => {
-        this.appendMessage('assistant', 'Ошибка загрузки списка моделей.');
+        this.appendMessage('assistant', 'Failed to load the model list.');
         return of(void 0);
       }),
       finalize(() => this.busySubject.next(false))
@@ -85,11 +85,11 @@ export class ChatFacade {
     return this.api.clearContext(purpose).pipe(
       tap(() => {
         this.messagesSubject.next([]);
-        this.appendMessage('assistant', 'Контекст очищен.');
+        this.appendMessage('assistant', 'Context cleared.');
       }),
       map(() => void 0),
       catchError(() => {
-        this.appendMessage('assistant', 'Ошибка очистки контекста.');
+        this.appendMessage('assistant', 'Failed to clear the context.');
         return of(void 0);
       }),
       finalize(() => this.busySubject.next(false))
@@ -114,11 +114,11 @@ export class ChatFacade {
           fileName: data.fileName,
           chars: data.chars
         });
-        this.appendMessage('assistant', `Файл загружен: ${data.fileName}. Напишите задачу.`);
+        this.appendMessage('assistant', `File uploaded: ${data.fileName}. Write a task.`);
       }),
       map(() => void 0),
       catchError(() => {
-        this.appendMessage('assistant', 'Ошибка загрузки файла.');
+        this.appendMessage('assistant', 'Failed to upload the file.');
         return of(void 0);
       }),
       finalize(() => this.busySubject.next(false))
@@ -146,12 +146,12 @@ export class ChatFacade {
         if (data?.response) {
           this.appendMessage('assistant', data.response);
         } else {
-          this.appendMessage('assistant', 'Ошибка: ' + (data?.error || 'Unknown error'));
+          this.appendMessage('assistant', 'Error: ' + (data?.error || 'Unknown error'));
         }
       }),
       map(() => void 0),
       catchError(() => {
-        this.appendMessage('assistant', 'Ошибка сети.');
+        this.appendMessage('assistant', 'Network error.');
         return of(void 0);
       }),
       finalize(() => this.busySubject.next(false))

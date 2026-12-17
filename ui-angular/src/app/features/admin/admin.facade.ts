@@ -24,7 +24,7 @@ export class AdminFacade {
         this.loading.set(false);
       },
       error: (err) => {
-        this.error.set(err?.message ?? 'Ошибка загрузки конфига');
+        this.error.set(err?.message ?? 'Failed to load config');
         this.loading.set(false);
       }
     });
@@ -50,7 +50,7 @@ export class AdminFacade {
         this.loading.set(false);
       },
       error: (err) => {
-        this.error.set(err?.error?.error ?? err?.message ?? 'Ошибка сохранения бота');
+        this.error.set(err?.error?.error ?? err?.message ?? 'Failed to save bot');
         this.loading.set(false);
       }
     });
@@ -64,7 +64,7 @@ export class AdminFacade {
         this.loading.set(false);
       },
       error: (err) => {
-        this.error.set(err?.error?.error ?? err?.message ?? 'Ошибка удаления бота');
+        this.error.set(err?.error?.error ?? err?.message ?? 'Failed to delete bot');
         this.loading.set(false);
       }
     });
@@ -80,7 +80,7 @@ export class AdminFacade {
         this.loading.set(false);
       },
       error: (err) => {
-        this.error.set(err?.error?.error ?? err?.message ?? 'Ошибка сохранения юзера');
+        this.error.set(err?.error?.error ?? err?.message ?? 'Failed to save user');
         this.loading.set(false);
       }
     });
@@ -96,7 +96,7 @@ export class AdminFacade {
         this.loading.set(false);
       },
       error: (err) => {
-        this.error.set(err?.error?.error ?? err?.message ?? 'Ошибка удаления юзера');
+        this.error.set(err?.error?.error ?? err?.message ?? 'Failed to delete user');
         this.loading.set(false);
       }
     });

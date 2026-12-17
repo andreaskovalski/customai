@@ -37,7 +37,7 @@ export function createWebApp() {
       contextStore: createContextStore({
         contextFile: scoped.contextFile,
         fallbackContext: {
-          traits: { name: 'CustomAI', character: 'дружелюбная, любознательная', style: 'помогает' },
+          traits: { name: 'CustomAI', character: 'friendly, curious', style: 'helpful' },
           mission: purpose,
           logs: []
         }

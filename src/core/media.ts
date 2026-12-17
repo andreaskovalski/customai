@@ -29,7 +29,7 @@ function isGraphicsMagickMissing(error: unknown): boolean {
 }
 
 function getPdfOcrUnavailableMessage(): string {
-  return 'PDF похож на скан без текстового слоя. Для OCR PDF нужен Python 3 + PyMuPDF или установленный GraphicsMagick/ImageMagick.';
+  return 'The PDF looks like a scan without a text layer. OCR on PDFs needs Python 3 + PyMuPDF or an installed GraphicsMagick/ImageMagick.';
 }
 
 function getPythonCandidates(): string[] {

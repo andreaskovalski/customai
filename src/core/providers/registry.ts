@@ -6,12 +6,12 @@ import { createOllamaProvider } from './ollama';
 
 const providers = new Map<string, LLMProvider>();
 
-/** Зарегистрировать провайдер по имени. Перезаписывает, если имя уже занято. */
+/** Register a provider by name. Overwrites an existing one with the same name. */
 export function registerProvider(provider: LLMProvider): void {
   providers.set(provider.name.toLowerCase(), provider);
 }
 
-/** Получить провайдер по имени. Бросает ошибку если не найден. */
+/** Get a provider by name. Throws if not found. */
 export function getProvider(name: string): LLMProvider {
   const provider = providers.get(name.toLowerCase());
   if (!provider) {
@@ -21,12 +21,12 @@ export function getProvider(name: string): LLMProvider {
   return provider;
 }
 
-/** Список зарегистрированных провайдеров */
+/** Names of registered providers */
 export function listProviders(): string[] {
   return [...providers.keys()];
 }
 
-// Встроенные провайдеры — регистрируются всегда, API-ключ проверяется при вызове
+// Built-in providers are always registered; the API key is checked at call time
 registerProvider(createMistralProvider());
 registerProvider(createOpenAIProvider());
 registerProvider(createAnthropicProvider());

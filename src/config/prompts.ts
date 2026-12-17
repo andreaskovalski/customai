@@ -3,7 +3,7 @@ export const COMMON_MESSAGES = {
 } as const;
 
 export const CORE_MESSAGES = {
-  SEARCH_NO_RESULTS: 'Результатов не найдено.'
+  SEARCH_NO_RESULTS: 'No results found.'
 } as const;
 
 export const WEB_MESSAGES = {
@@ -16,19 +16,19 @@ export const WEB_MESSAGES = {
 } as const;
 
 export const TELEGRAM_UI = {
-  BUTTON_SEARCH: '🔍 Поиск',
-  BUTTON_SEARCH_ALT: 'Поиск',
-  BUTTON_SHARE_LOCATION: '📍 Отправить геолокацию',
-  BUTTON_HELP: 'ℹ️ Помощь',
-  BUTTON_HELP_ALT: 'Помощь',
-  BUTTON_CLEAR: '🗑️ Очистить контекст',
-  BUTTON_CLEAR_ALT: 'Очистить контекст',
-  BUTTON_DELETE_FILES: '📁 Удалить файлы',
-  BUTTON_DELETE_FILES_ALT: 'Удалить файлы',
-  BUTTON_CLEAR_STORE: '🗄️ Очистить хранилище',
-  BUTTON_REMEMBER: '💾 Запомни!',
-  BUTTON_CLEAR_MEMORY: '🧹 Очистить память',
-  BUTTON_MENU: '☰ Меню',
+  BUTTON_SEARCH: '🔍 Search',
+  BUTTON_SEARCH_ALT: 'Search',
+  BUTTON_SHARE_LOCATION: '📍 Share location',
+  BUTTON_HELP: 'ℹ️ Help',
+  BUTTON_HELP_ALT: 'Help',
+  BUTTON_CLEAR: '🗑️ Clear context',
+  BUTTON_CLEAR_ALT: 'Clear context',
+  BUTTON_DELETE_FILES: '📁 Delete files',
+  BUTTON_DELETE_FILES_ALT: 'Delete files',
+  BUTTON_CLEAR_STORE: '🗄️ Clear store',
+  BUTTON_REMEMBER: '💾 Remember!',
+  BUTTON_CLEAR_MEMORY: '🧹 Clear memory',
+  BUTTON_MENU: '☰ Menu',
   CMD_START: '/start',
   CMD_CLEAR: '/clear',
   CMD_CLEANUP: '/cleanup',
@@ -41,56 +41,56 @@ export const TELEGRAM_UI = {
   CMD_SHELL_PREFIX: '/shell ',
   CMD_RESTART: '/restart',
   CMD_STATUS: '/status',
-  LOG_SEARCH: (query: string): string => `Поиск: ${query}`,
+  LOG_SEARCH: (query: string): string => `Search: ${query}`,
   LOG_SEARCH_COMMAND: (query: string): string => `/search ${query}`,
-  LOG_TASK: (userMessage: string): string => `Задача: ${userMessage}`
+  LOG_TASK: (userMessage: string): string => `Task: ${userMessage}`
 } as const;
 
 export const TELEGRAM_MESSAGES = {
-  ACCESS_DENIED: 'Нет доступа.',
-  START: 'Готов.\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы\n\nДля ближайших мест отправьте геолокацию через кнопку "📍 Отправить геолокацию".',
-  SEARCH_FORCE_REPLY: 'Введите запрос для поиска:',
-  CONTEXT_CLEARED: 'Контекст очищен.',
-  UPLOADS_EMPTY: 'Папка uploads пуста.',
-  DELETED_FILES: (count: number): string => `Удалено ${count} файлов.`,
-  HELP: 'Команды:\n\n/search <запрос> - поиск в интернете\n/clear - очистить контекст\n/cleanup - удалить старые файлы\n/clearstore - очистить хранилище распознанных текстов\n/remember - сохранить последний ответ\n/clearmemory - очистить долговременную память\n/menu - показать меню\n\nОтправьте:\n- PDF для анализа\n- Фото для распознавания текста (OCR)\n- Геолокацию (кнопка "📍 Отправить геолокацию") для запросов "рядом"\n\nПосле загрузки файла напишите, что нужно сделать с текстом.',
-  MENU_TITLE: 'Главное меню:',
-  SEARCH_EMPTY: 'Запрос пустой.',
-  SEARCH_USAGE: 'Укажи запрос: /search что искать',
-  SEARCH_ERROR: 'Ошибка поиска.',
+  ACCESS_DENIED: 'Access denied.',
+  START: 'Ready.\n\n/search <query> - web search\n/clear - clear context\n/cleanup - delete old files\n\nFor nearby places, share your location with the button "📍 Share location".',
+  SEARCH_FORCE_REPLY: 'Enter a search query:',
+  CONTEXT_CLEARED: 'Context cleared.',
+  UPLOADS_EMPTY: 'The uploads folder is empty.',
+  DELETED_FILES: (count: number): string => `Deleted ${count} files.`,
+  HELP: 'Commands:\n\n/search <query> - web search\n/clear - clear context\n/cleanup - delete old files\n/clearstore - clear the store of recognized texts\n/remember - save the last answer\n/clearmemory - clear long-term memory\n/menu - show the menu\n\nSend:\n- A PDF to analyze\n- A photo for text recognition (OCR)\n- Your location (button "📍 Share location") for "nearby" queries\n\nAfter uploading a file, write what to do with the text.',
+  MENU_TITLE: 'Main menu:',
+  SEARCH_EMPTY: 'The query is empty.',
+  SEARCH_USAGE: 'Provide a query: /search what to look for',
+  SEARCH_ERROR: 'Search error.',
   LOCATION_SAVED: (latitude: number, longitude: number): string => (
-    `📍 Геолокация сохранена: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}.`
+    `📍 Location saved: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}.`
   ),
-  LOCATION_REQUESTED: 'Для более точных результатов отправьте геолокацию кнопкой "📍 Отправить геолокацию". Пока ищу с приоритетом по Польше.',
-  PHOTO_NOT_FOUND: '📸 Текст не найден на фото.',
-  PHOTO_READY_SUFFIX: '\n\nФайл готов. Напишите задачу для обработки текста.',
-  PHOTO_OCR_ERROR: 'Ошибка при распознавании текста из фото.',
-  PDF_PROCESS_ERROR: 'Ошибка при обработке PDF.',
-  DOC_PROCESS_ERROR: 'Ошибка при обработке документа (DOC/DOCX).',
-  SUPPORTED_TYPES: 'Поддерживается текст, PDF, DOC/DOCX и фото.',
-  LLM_ERROR: 'Ошибка LLM.',
-  STORE_CLEARED: (count: number): string => `🗄️ Хранилище очищено. Удалено записей: ${count}.`,
-  STORE_EMPTY: '🗄️ Хранилище пусто.',
-  TEXT_NOT_FOUND: '⚠️ Распознанный текст не найден в хранилище. Возможно, он был удалён.',
-  MEMORY_SAVED: '💾 Запомнено!',
-  MEMORY_NOTHING_TO_SAVE: '⚠️ Нечего запоминать. Сначала получите ответ от бота.',
-  MEMORY_CLEARED: (count: number): string => `🧹 Долговременная память очищена. Удалено записей: ${count}.`,
-  MEMORY_EMPTY: '🧠 Долговременная память пуста.',
+  LOCATION_REQUESTED: 'For more accurate results, share your location with the "📍 Share location" button. Searching with priority on Poland for now.',
+  PHOTO_NOT_FOUND: '📸 No text found in the photo.',
+  PHOTO_READY_SUFFIX: '\n\nFile ready. Write a task for processing the text.',
+  PHOTO_OCR_ERROR: 'Error while recognizing text from the photo.',
+  PDF_PROCESS_ERROR: 'Error while processing the PDF.',
+  DOC_PROCESS_ERROR: 'Error while processing the document (DOC/DOCX).',
+  SUPPORTED_TYPES: 'Supported: text, PDF, DOC/DOCX and photos.',
+  LLM_ERROR: 'LLM error.',
+  STORE_CLEARED: (count: number): string => `🗄️ Store cleared. Entries deleted: ${count}.`,
+  STORE_EMPTY: '🗄️ The store is empty.',
+  TEXT_NOT_FOUND: '⚠️ Recognized text not found in the store. It may have been deleted.',
+  MEMORY_SAVED: '💾 Remembered!',
+  MEMORY_NOTHING_TO_SAVE: '⚠️ Nothing to remember. Get a reply from the bot first.',
+  MEMORY_CLEARED: (count: number): string => `🧹 Long-term memory cleared. Entries deleted: ${count}.`,
+  MEMORY_EMPTY: '🧠 Long-term memory is empty.',
   PHOTO_RECOGNIZED: (recognizedText: string): string => (
-    `📸 Распознано ~${recognizedText.length} символов:\n\n${recognizedText.slice(0, 1000)}${recognizedText.length > 1000 ? '\n\n...(текст обрезан)' : ''}`
+    `📸 Recognized ~${recognizedText.length} characters:\n\n${recognizedText.slice(0, 1000)}${recognizedText.length > 1000 ? '\n\n...(text truncated)' : ''}`
   ),
   PDF_READY: (length: number): string => (
-    `📄 ~${length} символов\n\nФайл готов. Напишите задачу, например:\n- "подготовь ответы к экзамену"\n- "выдели главное"\n- "создай план"\n\nБот обработает текст файла согласно вашей задаче.`
+    `📄 ~${length} characters\n\nFile ready. Write a task, for example:\n- "prepare answers for the exam"\n- "highlight the key points"\n- "create a plan"\n\nThe bot will process the file text according to your task.`
   ),
   FILE_READY: (fileName: string, length: number): string => (
-    `📄 ${fileName} — ~${length} символов\n\nФайл готов. Напишите задачу, например:\n- "подготовь ответы к экзамену"\n- "выдели главное"\n- "создай план"\n\nБот обработает текст файла согласно вашей задаче.`
+    `📄 ${fileName} — ~${length} characters\n\nFile ready. Write a task, for example:\n- "prepare answers for the exam"\n- "highlight the key points"\n- "create a plan"\n\nThe bot will process the file text according to your task.`
   ),
-  ROLE_ACCESS_DENIED: '⛔️ Команда доступна только суперпользователям.',
-  SHELL_EMPTY: '⚠️ Укажи команду: /shell ls',
+  ROLE_ACCESS_DENIED: '⛔️ This command is for superusers only.',
+  SHELL_EMPTY: '⚠️ Provide a command: /shell ls',
   SHELL_RESULT: (cmd: string, output: string): string => `$ ${cmd}\n\n${output}`,
-  SHELL_ERROR: (err: string): string => `⚠️ Ошибка: ${err}`,
-  RESTART_TRIGGERED: '♻️ Перезапуск...',
-  ADMIN_HELP: '/shell <cmd> — выполнить команду\n/status — статус/uptime бота\n/restart — перезапустить процесс',
+  SHELL_ERROR: (err: string): string => `⚠️ Error: ${err}`,
+  RESTART_TRIGGERED: '♻️ Restarting...',
+  ADMIN_HELP: '/shell <cmd> — run a command\n/status — bot status/uptime\n/restart — restart the process',
   STATUS_REPORT: (id: string, purpose: string, scope: string, uptimeSec: number, pid: number): string => {
     const h = Math.floor(uptimeSec / 3600);
     const m = Math.floor((uptimeSec % 3600) / 60);
@@ -117,49 +117,49 @@ function trim(text: string, maxChars: number): string {
 
 export const TELEGRAM_PROMPTS = {
   SYSTEM: (contextSnippet: string, mission: string, currentDate: string): string => (
-    `${contextSnippet}\nMission: ${mission}\nТекущая дата: ${currentDate}\n\n` +
-    `Правила:\n` +
-    `- Отвечай строго на языке пользователя.\n` +
-    `- Кратко, без приветствий и вводных фраз ("Конечно!", "Отличный вопрос!" и т.п.).\n` +
-    `- Не упоминай, что ты AI или языковая модель.\n` +
-    `- Если в тексте нумерованный список вопросов — сохраняй структуру "вопрос → ответ".`
+    `${contextSnippet}\nMission: ${mission}\nCurrent date: ${currentDate}\n\n` +
+    `Rules:\n` +
+    `- Answer strictly in the user's language.\n` +
+    `- Be brief; no greetings or filler ("Sure!", "Great question!", etc.).\n` +
+    `- Do not mention that you are an AI or a language model.\n` +
+    `- If the text contains a numbered list of questions, keep the "question → answer" structure.`
   ),
   SEARCH: (query: string, searchResults: string, locationNote = ''): string => (
-    `Запрос: "${query}"${locationNote}\n\n` +
-    `Результаты (приоритет: геолокация пользователя → Польша → глобально):\n${searchResults}\n\n` +
-    `Дай краткий фактический ответ. Укажи источники в формате [Название](URL).`
+    `Query: "${query}"${locationNote}\n\n` +
+    `Results (priority: user location → Poland → global):\n${searchResults}\n\n` +
+    `Give a brief, factual answer. Cite sources as [Title](URL).`
   ),
   PDF_SUMMARY: (originalName: string, snippet: string): string => (
-    `Файл: ${originalName}\n\n` +
-    `Краткое содержание (3-5 предложений) и 5 ключевых тезисов списком.\n` +
-    `Если текста нет — скажи об этом.\n\n` +
+    `File: ${originalName}\n\n` +
+    `A short summary (3-5 sentences) and 5 key points as a list.\n` +
+    `If there is no text, say so.\n\n` +
     `${trim(snippet, BUDGET.PDF_SNIPPET)}`
   ),
   TASK_FROM_FILE: (extractedText: string, userMessage: string): string => (
-    `[ТЕКСТ ФАЙЛА]\n${trim(extractedText, BUDGET.TASK_TEXT)}\n\n` +
-    `[ЗАДАЧА]\n${userMessage}\n\n` +
-    `Выполни задачу строго по тексту. Если данных не хватает — укажи явно.\n` +
-    `Формат для списка вопросов:\n**Вопрос:** [текст]\nОтвет: [ответ]\n(каждый пункт — отдельный блок)`
+    `[FILE TEXT]\n${trim(extractedText, BUDGET.TASK_TEXT)}\n\n` +
+    `[TASK]\n${userMessage}\n\n` +
+    `Do the task strictly from the text. If data is missing, say so explicitly.\n` +
+    `Format for a list of questions:\n**Question:** [text]\nAnswer: [answer]\n(each item is a separate block)`
   ),
   QA_BUILD_JSON: (extractedText: string, userMessage: string): string => (
-    `[ТЕКСТ ФАЙЛА]\n${trim(extractedText, BUDGET.QA_BUILD_TEXT)}\n\n` +
-    `[ЗАДАЧА]: ${userMessage}\n\n` +
-    `Если текст — нумерованный список вопросов, верни ТОЛЬКО JSON (без markdown, без пояснений):\n` +
+    `[FILE TEXT]\n${trim(extractedText, BUDGET.QA_BUILD_TEXT)}\n\n` +
+    `[TASK]: ${userMessage}\n\n` +
+    `If the text is a numbered list of questions, return ONLY JSON (no markdown, no explanations):\n` +
     `{"items":[{"question":"...","answer":"..."}]}\n\n` +
-    `Правила: 1) порядок как в тексте; 2) answer — готовый ответ; ` +
-    `3) если НЕ список — {"items":[]}; 4) только JSON.`
+    `Rules: 1) keep the order of the text; 2) answer is the final answer; ` +
+    `3) if it is NOT a list, return {"items":[]}; 4) JSON only.`
   ),
   // Optimization: text trimmed to QA_SINGLE_TEXT chars per call.
   // Full document context is preserved in conversation via PDF summary.
   QA_ANSWER_SINGLE: (extractedText: string, userTask: string, questionIndex: number, questionText: string): string => (
-    `[ФРАГМЕНТ ФАЙЛА]\n${trim(extractedText, BUDGET.QA_SINGLE_TEXT)}\n\n` +
-    `[ЗАДАЧА]: ${userTask}\n\n` +
-    `Ответь ТОЛЬКО на вопрос №${questionIndex}: ${questionText}\n\n` +
-    `Правила: 1) только текст ответа без префиксов; ` +
-    `2) если ответа в тексте нет — дополни из общих знаний, отметь явно; 3) кратко.`
+    `[FILE EXCERPT]\n${trim(extractedText, BUDGET.QA_SINGLE_TEXT)}\n\n` +
+    `[TASK]: ${userTask}\n\n` +
+    `Answer ONLY question #${questionIndex}: ${questionText}\n\n` +
+    `Rules: 1) answer text only, no prefixes; ` +
+    `2) if the text has no answer, fill in from general knowledge and mark it explicitly; 3) be brief.`
   ),
   MEMORY_INJECTION: (entries: string): string => (
-    `\n\nДолговременная память (учитывай при ответах):\n${entries}`
+    `\n\nLong-term memory (take into account when answering):\n${entries}`
   ),
   MEMORY_ENTRY: (index: number, date: string, text: string): string => (
     `[${index}] ${date}: ${text}`
@@ -168,17 +168,17 @@ export const TELEGRAM_PROMPTS = {
 
 const TELEGRAM_PURPOSE_RULES: Record<string, string> = {
   assistant:
-    '- Режим: универсальный ассистент.\n' +
-    '- Дай прямой практичный ответ, если нужно — короткий пошаговый план.\n' +
-    '- Уточняющие вопросы задавай только при реальной нехватке данных.',
+    '- Mode: general-purpose assistant.\n' +
+    '- Give a direct, practical answer; add a short step-by-step plan if needed.\n' +
+    '- Ask clarifying questions only when data is genuinely missing.',
   support:
-    '- Режим: поддержка пользователей.\n' +
-    '- Сначала дай решение/проверки, затем кратко объясни причину проблемы.\n' +
-    '- Если это баг, предложи минимальный воспроизводимый сценарий.',
+    '- Mode: user support.\n' +
+    '- Give the fix/checks first, then briefly explain the cause.\n' +
+    '- If it is a bug, suggest a minimal reproduction.',
   analysis:
-    '- Режим: аналитик.\n' +
-    '- Структурируй вывод в виде: выводы -> риски -> рекомендации.\n' +
-    '- Явно отмечай допущения и границы достоверности данных.'
+    '- Mode: analyst.\n' +
+    '- Structure the output as: findings -> risks -> recommendations.\n' +
+    '- State assumptions and the limits of data reliability explicitly.'
 };
 
 export function getTelegramPurposeRules(purpose: string): string {
@@ -190,9 +190,9 @@ export const WEB_PROMPTS = {
   SYSTEM: (contextSnippet: string, mission: string): string => {
     const currentDate = new Date().toLocaleDateString('ru-RU');
     return (
-      `${contextSnippet}\nMission: ${mission}\nТекущая дата: ${currentDate}\n\n` +
-      `Ты — CustomAI. Отвечай на языке пользователя. Кратко, по делу. ` +
-      `Без шаблонных фраз и упоминаний, что ты AI.`
+      `${contextSnippet}\nMission: ${mission}\nCurrent date: ${currentDate}\n\n` +
+      `You are CustomAI. Answer in the user's language. Be brief and to the point. ` +
+      `No boilerplate phrases and no mentions of being an AI.`
     );
   }
 } as const;

@@ -147,10 +147,6 @@ function loadWebPromptProfiles(env: NodeJS.ProcessEnv = process.env): WebPromptP
           context: user?.context,
           systemPrompts: user?.systemPrompts
         };
-        const hasContext = Boolean(profile.context);
-        const hasPrompt = Boolean(profile.systemPrompts?.default || profile.systemPrompts?.search || profile.systemPrompts?.fileTask);
-        if (!hasContext && !hasPrompt) continue;
-
         const key = `${botId}:${userId}`;
         byKey.set(key, profile);
         profiles.push({

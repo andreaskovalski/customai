@@ -122,7 +122,7 @@ export class AdminPageComponent implements OnInit {
   }
 
   confirmDeleteBot(bot: BotConfig): void {
-    if (!confirm(`Удалить бота «${bot.id}»? Это действие необратимо.`)) return;
+    if (!confirm(`Delete bot "${bot.id}"? This cannot be undone.`)) return;
     this.facade.deleteBot(bot.id);
     if (this.expandedBotId === bot.id) this.expandedBotId = null;
   }
@@ -198,12 +198,12 @@ export class AdminPageComponent implements OnInit {
   }
 
   confirmDeleteUser(botId: string, user: BotUser): void {
-    if (!confirm(`Удалить юзера ${user.id} из бота «${botId}»?`)) return;
+    if (!confirm(`Delete user ${user.id} from bot "${botId}"?`)) return;
     this.facade.deleteUser(botId, user.id);
   }
 
   roleLabel(role: UserRole): string {
-    return role === 'superuser' ? 'Суперюзер' : 'Юзер';
+    return role === 'superuser' ? 'Superuser' : 'User';
   }
 
   // ── Helpers ───────────────────────────────────────────────────────────────

@@ -4,7 +4,7 @@ import { MemoryEntry } from '../../core/memoryStore';
 import { TELEGRAM_PROMPTS, getTelegramPurposeRules } from '../../config/prompts';
 import { ContextStore, LLMClient, PromptVariant, UserPromptProfile } from './types';
 
-/** Форматирует записи памяти для инжекции в системный промпт */
+/** Formats memory entries for injection into the system prompt */
 export function formatMemoryContext(entries: MemoryEntry[], maxEntries = 10): string {
   if (!entries.length) return '';
   return entries
@@ -41,9 +41,9 @@ export function createSystemPrompt(
   const base = TELEGRAM_PROMPTS.SYSTEM(contextSnippet, mission, currentDate);
   const memory = memoryContext ? TELEGRAM_PROMPTS.MEMORY_INJECTION(memoryContext) : '';
   const extraInstructions = [notes, defaultPrompt, variantPrompt].filter(Boolean).join('\n\n');
-  const extraBlock = extraInstructions ? `\n\nИндивидуальные инструкции:\n${extraInstructions}` : '';
+  const extraBlock = extraInstructions ? `\n\nIndividual instructions:\n${extraInstructions}` : '';
 
-  return `${base}\n\nПравила режима (${purpose}):\n${purposeRules}${memory}${extraBlock}`;
+  return `${base}\n\nMode rules (${purpose}):\n${purposeRules}${memory}${extraBlock}`;
 }
 
 export function buildBotMessages(

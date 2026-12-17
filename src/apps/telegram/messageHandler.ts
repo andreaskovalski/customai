@@ -32,7 +32,7 @@ async function processSearch(
   await bot.sendChatAction(chatId, 'typing');
 
   const location = userLocationCache[cacheKey];
-  const NEARBY_RE = /(рядом|поблизости|ближайш|nearby|near\s+me|nearest|gdzie\s+blisko|w\s+pobliżu)/i;
+  const NEARBY_RE = /(nearby|near\s+me|nearest|gdzie\s+blisko|w\s+pobliżu)/i;
   const useLocalSearch = NEARBY_RE.test(query);
   const localizedQuery = useLocalSearch && location
     ? `${query} near latitude ${location.latitude.toFixed(5)} longitude ${location.longitude.toFixed(5)}`
@@ -43,7 +43,7 @@ async function processSearch(
   }
 
   const locationNote = location
-    ? `\nГеолокация пользователя: ${location.latitude.toFixed(5)}, ${location.longitude.toFixed(5)}.`
+    ? `\nUser location: ${location.latitude.toFixed(5)}, ${location.longitude.toFixed(5)}.`
     : '';
 
   const searchResults = await cachedBraveSearch(localizedQuery, { country: defaultSearchCountry, timeout });
@@ -88,7 +88,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // Память строится один раз на входящее сообщение и передаётся во все LLM-вызовы
+    // Memory is built once per incoming message and passed to every LLM call
     const memoryContext = formatMemoryContext(memoryStore.getRecent(10));
     const userPromptProfile = userPromptProfiles.get(userId);
 
@@ -102,7 +102,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Суперпользователь ─────────────────────────────────────────────
+    // ── Superuser ─────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.CMD_SHELL || msg.text?.startsWith(TELEGRAM_UI.CMD_SHELL_PREFIX)) {
       if (!isSuperuser(userId, userRoles)) {
@@ -116,8 +116,8 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       await bot.sendChatAction(chatId, 'typing');
       try {
         const { stdout, stderr } = await execAsync(shellCmd, { timeout: 30_000, cwd: process.cwd() });
-        const out = (stdout + stderr).trim() || '(нет вывода)';
-        const truncated = out.length > 3000 ? out.slice(0, 3000) + '\n…(обрезано)' : out;
+        const out = (stdout + stderr).trim() || '(no output)';
+        const truncated = out.length > 3000 ? out.slice(0, 3000) + '\n…(truncated)' : out;
         await bot.sendMessage(chatId, TELEGRAM_MESSAGES.SHELL_RESULT(shellCmd, truncated));
       } catch (err: unknown) {
         const errMsg = err instanceof Error ? err.message.slice(0, 1000) : COMMON_MESSAGES.UNKNOWN_ERROR;
@@ -145,7 +145,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Команды ───────────────────────────────────────────────────────────────────
+    // ── Commands ───────────────────────────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.CMD_START) {
       await bot.sendMessage(chatId, TELEGRAM_MESSAGES.START, getMainKeyboard());
@@ -169,7 +169,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Хранилище текстов ─────────────────────────────────────────────────────
+    // ── Text store ─────────────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.BUTTON_CLEAR_STORE || msg.text === TELEGRAM_UI.CMD_CLEAR_STORE) {
       const count = textStore.count();
@@ -179,7 +179,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Долговременная память ─────────────────────────────────────────────────
+    // ── Long-term memory ─────────────────────────────────────────────────
 
     if (msg.text === TELEGRAM_UI.BUTTON_REMEMBER || msg.text === TELEGRAM_UI.CMD_REMEMBER) {
       const last = lastMessageCache[cacheKey];
@@ -189,7 +189,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       }
       const id = `mem_${Date.now()}_${userId}`;
       memoryStore.save({ id, text: last.botResponse, source: 'assistant' });
-      // Логируем ссылку в контекст беседы
+      // Log the link into the conversation context
       contextStore.appendLog({
         role: 'assistant',
         message: `[memory:${id}]`,
@@ -218,7 +218,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Поиск ────────────────────────────────────────────────────────────────
+    // ── Search ────────────────────────────────────────────────────────────────
 
     if (msg.reply_to_message?.text === TELEGRAM_MESSAGES.SEARCH_FORCE_REPLY) {
       const query = (msg.text || '').trim();
@@ -262,7 +262,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Фото (OCR) ───────────────────────────────────────────────────────────
+    // ── Photo (OCR) ───────────────────────────────────────────────────────────
 
     if (msg.photo && msg.photo.length > 0) {
       try {
@@ -358,7 +358,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    // ── Текстовое сообщение ───────────────────────────────────────────────────
+    // ── Text message ───────────────────────────────────────────────────
 
     const userMessage = msg.text;
     if (!userMessage) {
@@ -366,7 +366,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
       return;
     }
 
-    const looksLikeNearbyIntent = /(рядом|поблизости|ближайш|nearby|near\s+me|nearest|gdzie\s+blisko|w\s+pobliżu|где\s+купить|где\s+найти)/i.test(userMessage);
+    const looksLikeNearbyIntent = /(nearby|near\s+me|nearest|gdzie\s+blisko|w\s+pobliżu|where\s+to\s+buy|where\s+to\s+find)/i.test(userMessage);
     if (looksLikeNearbyIntent) {
       try {
         await processSearch(
@@ -423,7 +423,7 @@ export function createMessageHandler(deps: MessageHandlerDeps) {
         return;
       }
 
-      // Обычный диалог — предобработка контента (URL, YouTube)
+      // Regular dialogue: pre-process content (URL, YouTube)
       let effectiveMessage = userMessage;
       try {
         const parsed = await detectAndParse(userMessage);

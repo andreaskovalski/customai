@@ -103,7 +103,7 @@ export class ChatPageComponent {
   }
 
   clearContext(): void {
-    if (!confirm('Очистить контекст и логи Custom AI?')) return;
+    if (!confirm('Clear Custom AI context and logs?')) return;
     this.facade
       .clearContext()
       .pipe(takeUntilDestroyed(this.destroyRef))
@@ -134,7 +134,7 @@ export class ChatPageComponent {
   private readAsBase64(file: File): Promise<string> {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();
-      reader.onerror = () => reject(new Error('Не удалось прочитать файл'));
+      reader.onerror = () => reject(new Error('Could not read the file'));
       reader.onload = () => {
         const value = String(reader.result || '');
         const comma = value.indexOf(',');

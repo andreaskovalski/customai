@@ -40,7 +40,7 @@ export function createMemoryStore(storePath: string = 'memorystore.json'): Memor
   function save(entry: Omit<MemoryEntry, 'createdAt'>): MemoryEntry {
     const data = load();
     const full: MemoryEntry = { ...entry, createdAt: Date.now() };
-    data.entries.unshift(full); // новые сверху
+    data.entries.unshift(full); // newest first
     persist(data);
     return full;
   }

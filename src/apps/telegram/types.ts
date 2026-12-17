@@ -12,7 +12,7 @@ export interface CachedFile {
   timestamp: number;
 }
 
-/** Последний ответ бота — сохраняется для команды "Запомни!" */
+/** The bot's last reply, kept for the "Remember!" command */
 export interface LastBotMessage {
   userMessage: string;
   botResponse: string;

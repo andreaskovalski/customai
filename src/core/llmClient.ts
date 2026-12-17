@@ -56,7 +56,7 @@ export function createLLMClient(options: LLMClientOptions = {}) {
         lastError = err;
         const status = (err as { response?: { status?: number } })?.response?.status;
         const code = (err as { code?: string })?.code;
-        if (!isRetryableError(err)) throw err; // 4xx, bad key, invalid request — не повторяем
+        if (!isRetryableError(err)) throw err; // 4xx, bad key, invalid request: do not retry
         console.warn(`[LLM] Engine "${engine}" failed (${status ?? code ?? 'error'}), trying next provider...`);
       }
     }

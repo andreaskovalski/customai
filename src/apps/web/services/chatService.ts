@@ -63,10 +63,10 @@ export async function askLLMFromFile(
   const context = contextStore.getContext();
   const clippedText = fileText.length > 4000 ? `${fileText.slice(0, 4000)}...` : fileText;
   const taskPrompt =
-    `[ФАЙЛ: ${fileName}]\n` +
+    `[FILE: ${fileName}]\n` +
     `${clippedText}\n\n` +
-    `[ЗАДАЧА]\n${userMessage}\n\n` +
-    `Выполни задачу строго по тексту файла. Если данных недостаточно, укажи это явно.`;
+    `[TASK]\n${userMessage}\n\n` +
+    `Do the task strictly from the file text. If data is insufficient, say so explicitly.`;
 
   const messages = buildMessages({
     context,
@@ -76,6 +76,6 @@ export async function askLLMFromFile(
   });
 
   const answer = await llmClient.callLLM(messages);
-  contextStore.appendConversation(`Задача по файлу ${fileName}: ${userMessage}`, answer, { file: fileName });
+  contextStore.appendConversation(`File task ${fileName}: ${userMessage}`, answer, { file: fileName });
   return answer;
 }

@@ -28,7 +28,7 @@ export function startTelegramBotInstance(config: TelegramBotRuntimeConfig): Star
   const contextStore = createContextStore({
     contextFile: config.contextFile,
     fallbackContext: {
-      traits: { name: 'CustomAI', character: 'утилитарный инструмент', style: 'без лишних слов' },
+      traits: { name: 'CustomAI', character: 'utility tool', style: 'no unnecessary words' },
       mission: config.purpose,
       logs: []
     }

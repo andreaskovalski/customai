@@ -13,7 +13,7 @@ export function createAnthropicProvider(options: AnthropicOptions = {}): LLMProv
       const apiKey = options.apiKey || process.env.ANTHROPIC_API_KEY;
       if (!apiKey) throw new Error('ANTHROPIC_API_KEY not set');
 
-      // Anthropic требует отдельного system-сообщения
+      // Anthropic requires a separate system message
       const systemMsg = messages.find(m => m.role === 'system');
       const chatMessages = messages.filter(m => m.role !== 'system');
 

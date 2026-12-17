@@ -1,8 +1,4 @@
-# Установите ваш API-ключ Mistral здесь
-$MISTRAL_API_KEY = "PuShJwJvIbkOv9oa2eQb1nyTtYSUGDQQ"
+# Set MISTRAL_API_KEY in .env before running.
 
-# Устанавливаем переменную окружения
-$env:MISTRAL_API_KEY = $MISTRAL_API_KEY
-
-# Запускаем сервер
+# Start the server
 npm start

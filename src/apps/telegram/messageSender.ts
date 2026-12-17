@@ -1,6 +1,6 @@
 import TelegramBot from 'node-telegram-bot-api';
 
-// Telegram ограничивает текст одного сообщения 4096 символами.
+// Telegram limits a single message to 4096 characters.
 const TELEGRAM_MAX_MESSAGE = 4096;
 const TELEGRAM_CHUNK_DELAY_MS = 300;
 const LONG_TEXT_LIMIT = 15000;
@@ -13,17 +13,17 @@ function splitByQuestionBlocks(text: string): string[] {
   const normalized = text.trim();
   if (!normalized) return [];
 
-  // Базовый сценарий: блоки разделены переводами строки перед новым заголовком "Вопрос"
+  // Base case: blocks are separated by newlines before a new "Question" heading
   const splitByMarker = normalized
-    .split(/\n+(?=(?:\*\*)?\s*Вопрос(?:\s|:|\*|$))/gi)
+    .split(/\n+(?=(?:\*\*)?\s*Question(?:\s|:|\*|$))/gi)
     .map(s => s.trim())
     .filter(Boolean);
 
   if (splitByMarker.length >= 2) return splitByMarker;
 
-  // Fallback на позиционный поиск (если формат необычный)
+  // Fallback to positional search (unusual format)
   const starts: number[] = [];
-  const re = /(?:^|\n)\s*(?:\*\*)?\s*Вопрос(?:\s|:|\*|$).*$/gim;
+  const re = /(?:^|\n)\s*(?:\*\*)?\s*Question(?:\s|:|\*|$).*$/gim;
   let match: RegExpExecArray | null;
   while ((match = re.exec(normalized)) !== null) {
     starts.push(match.index);
@@ -70,10 +70,10 @@ export async function sendStructuredText(bot: TelegramBot, chatId: number, text:
   if (!normalized) return;
 
   if (normalized.length > LONG_TEXT_LIMIT) {
-    const summary = `${normalized.slice(0, 500)}${normalized.length > 500 ? '\n\n...(ответ слишком длинный, отправлен полным текстом в файле)' : ''}`;
+    const summary = `${normalized.slice(0, 500)}${normalized.length > 500 ? '\n\n...(the answer is too long; the full text is sent as a file)' : ''}`;
     await bot.sendMessage(chatId, summary);
     await bot.sendDocument(chatId, Buffer.from(normalized, 'utf-8'), {
-      caption: 'Полный ответ в файле.'
+      caption: 'Full answer in the attached file.'
     }, {
       filename: `response_${Date.now()}.txt`,
       contentType: 'text/plain'
