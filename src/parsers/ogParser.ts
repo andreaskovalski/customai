@@ -1,11 +1,13 @@
 import { OGResult } from './types';
+import { fetchPublicHtml } from './webParser';
 
 export async function parseOpenGraph(url: string): Promise<OGResult> {
   const ogs: any = require('open-graph-scraper');
   const fn = ogs.default || ogs;
 
   try {
-    const { result, error } = await fn({ url, timeout: 10000 });
+    const html = await fetchPublicHtml(url);
+    const { result, error } = await fn({ html, url, timeout: 10000 });
     if (error) {
       return { url, error: typeof error === 'string' ? error : 'OG fetch error' };
     }

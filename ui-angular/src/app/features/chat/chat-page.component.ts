@@ -3,6 +3,7 @@ import { Component, DestroyRef, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { ChatFacade } from './chat.facade';
+import { authHeaders } from '../../core/services/auth';
 
 @Component({
   selector: 'app-chat-page',
@@ -115,7 +116,7 @@ export class ChatPageComponent {
   }
 
   async downloadContext(purpose: string): Promise<void> {
-    const context = await fetch(`/context?purpose=${encodeURIComponent(purpose)}`).then((r) => r.json());
+    const context = await fetch(`/context?purpose=${encodeURIComponent(purpose)}`, { headers: authHeaders() }).then((r) => r.json());
     const blob = new Blob([JSON.stringify(context, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');

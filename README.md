@@ -57,9 +57,20 @@ Production: `npm run pm2:start`.
 | `MISTRAL_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` | Provider keys; every provider with a key joins the fallback chain |
 | `OPENAI_BASE_URL` | Any OpenAI-compatible endpoint |
 | `BRAVE_API_KEY` | Web search |
+| `ADMIN_TOKEN` | Bearer token required by the whole API (`/admin/*`, `/chat`, uploads). Mandatory for non-local access |
+| `HOST` | Bind address, default `127.0.0.1` |
 | `CONTEXT_WINDOW`, `MAX_TOKENS`, `LLM_TIMEOUT_MS` | Context and generation limits |
 
 Per-bot settings (users, roles, modules, engine, prompts) live in `bots.config.json`; see [bots.config.example.json](bots.config.example.json).
+
+## Security
+
+- The API is token-protected (`ADMIN_TOKEN`); without a token only direct loopback connections are accepted. The Angular UI asks for the token on first `401`.
+- No CORS headers: the UI and API share an origin.
+- Server binds to `127.0.0.1` by default; publish it through a reverse proxy.
+- URL fetching (page summaries, OpenGraph) is SSRF-guarded: only http(s), connections to private/loopback/link-local addresses are refused at connect time, redirects are limited and re-checked.
+- `purpose` and storage scope keys are validated, so they cannot escape `.runtime/`.
+- Rate limiting on the API, stricter on `/chat`, `/upload` and `/admin/llm/test`.
 
 ## Scripts
 

@@ -4,17 +4,26 @@ import { createContextStore } from '../../core/contextStore';
 import { createTextStore } from '../../core/textStore';
 import { buildScopeKey, resolveScopedStorePaths } from '../../core/runtimeScope';
 import { registerCommonMiddleware } from './middleware/common';
+import { registerSecurity } from './middleware/security';
 import { registerApiRoutes } from './routes/apiRoutes';
 import { registerAdminRoutes } from './routes/adminRoutes';
 
+const PURPOSE_RE = /^[a-z0-9_-]{1,32}$/;
+
+class HttpError extends Error {
+  constructor(public status: number, message: string) { super(message); }
+}
+
 function normalizePurpose(raw?: string): string {
-  const value = String(raw || '').trim().toLowerCase();
-  return value || 'assistant';
+  const value = String(raw || '').trim().toLowerCase() || 'assistant';
+  if (!PURPOSE_RE.test(value)) throw new HttpError(400, 'Invalid purpose: use 1-32 chars of a-z, 0-9, _ or -');
+  return value;
 }
 
 export function createWebApp() {
   const app = express();
   registerCommonMiddleware(app);
+  registerSecurity(app);
 
   const defaultPurpose = normalizePurpose(process.env.WEB_PURPOSE || process.env.TELEGRAM_BOT_PURPOSE || 'assistant');
   const scopedStores = new Map<string, {
@@ -80,6 +89,12 @@ export function createWebApp() {
         res.status(503).send('Angular UI is not built. Run: npm run ui:build');
       }
     });
+  });
+
+  app.use((err: any, _req: Request, res: Response, _next: express.NextFunction) => {
+    const status = Number(err?.status) || 500;
+    if (status >= 500) console.error(err);
+    res.status(status).json({ error: status >= 500 ? 'Internal error' : err.message });
   });
 
   return app;
