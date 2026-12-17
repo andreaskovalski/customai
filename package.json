@@ -26,7 +26,7 @@
     "ocr",
     "rag"
   ],
-  "author": "",
+  "author": "Andrzej Kowalczuk",
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
