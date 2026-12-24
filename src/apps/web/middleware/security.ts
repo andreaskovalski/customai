@@ -4,7 +4,7 @@ import { rateLimit } from 'express-rate-limit';
 
 const LOOPBACK = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
 
-const PROTECTED_PREFIXES = ['/models', '/upload', '/files', '/context', '/clear', '/admin/'];
+const PROTECTED_PREFIXES = ['/models', '/upload', '/files', '/context', '/clear', '/admin/', '/rag/'];
 
 /** API surface: everything except the static UI and SPA deep links. */
 export function isProtectedPath(method: string, path: string): boolean {
@@ -54,5 +54,5 @@ export function registerSecurity(app: Express): void {
 
   app.use(requireAuth);
   app.use((req, res, next) => (isProtectedPath(req.method, req.path) ? general(req, res, next) : next()));
-  app.post(['/chat', '/upload', '/admin/llm/test'], expensive);
+  app.post(['/chat', '/upload', '/admin/llm/test', '/rag/documents', '/rag/ask'], expensive);
 }

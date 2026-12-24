@@ -1,7 +1,7 @@
 {
   "name": "customai",
   "version": "1.0.0",
-  "description": "Provider-agnostic LLM assistant platform: Express API, Angular UI and multi-bot Telegram runtime with provider fallback, OCR, and web/YouTube/PDF parsing.",
+  "description": "Provider-agnostic LLM assistant platform: Express API, Angular UI and multi-bot Telegram runtime with provider fallback, OCR, web/YouTube/PDF parsing and a RAG knowledge base.",
   "main": "dist/server.js",
   "scripts": {
     "start": "tsx src/server.ts",
@@ -15,7 +15,8 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "start:web:dist": "npm run build && node dist/server.js",
-    "test": "tsx --test test/*.test.ts"
+    "test": "tsx --test test/*.test.ts",
+    "rag:demo": "tsx scripts/rag-demo.ts"
   },
   "keywords": [
     "llm",
@@ -23,7 +24,9 @@
     "telegram-bot",
     "angular",
     "express",
-    "ocr"
+    "ocr",
+    "rag",
+    "embeddings"
   ],
   "author": "Andrzej Kowalczuk",
   "license": "MIT",

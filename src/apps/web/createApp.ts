@@ -7,6 +7,7 @@ import { registerCommonMiddleware } from './middleware/common';
 import { registerSecurity } from './middleware/security';
 import { registerApiRoutes } from './routes/apiRoutes';
 import { registerAdminRoutes } from './routes/adminRoutes';
+import { registerRagRoutes } from './routes/ragRoutes';
 
 const PURPOSE_RE = /^[a-z0-9_-]{1,32}$/;
 
@@ -75,9 +76,11 @@ export function createWebApp() {
 
   registerAdminRoutes(app);
 
+  registerRagRoutes({ app, defaultEngine, maxTokens, timeout });
+
   const angularDistDir = path.join(process.cwd(), 'ui-angular', 'dist', 'ui-angular', 'browser');
   const angularIndexPath = path.join(angularDistDir, 'index.html');
-  const apiPrefixes = ['/models', '/upload', '/files', '/context', '/clear', '/admin/'];
+  const apiPrefixes = ['/models', '/upload', '/files', '/context', '/clear', '/admin/', '/rag/'];
 
   // Serve Angular index for deep links (e.g. /admin), but keep API routes untouched.
   app.get('*', (req: Request, res: Response, next) => {
