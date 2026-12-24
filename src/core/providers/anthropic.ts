@@ -1,6 +1,8 @@
 import axios from 'axios';
 import { ChatMessage, LLMCallOptions, LLMProvider } from '../types';
 
+export const DEFAULT_ANTHROPIC_MODEL = 'claude-sonnet-5-5';
+
 interface AnthropicOptions {
   apiKey?: string;
   model?: string;
@@ -20,7 +22,7 @@ export function createAnthropicProvider(options: AnthropicOptions = {}): LLMProv
       const response = await axios.post(
         'https://api.anthropic.com/v1/messages',
         {
-          model: options.model || process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest',
+          model: options.model || process.env.ANTHROPIC_MODEL || DEFAULT_ANTHROPIC_MODEL,
           max_tokens: callOptions.maxTokens,
           system: systemMsg?.content,
           messages: chatMessages

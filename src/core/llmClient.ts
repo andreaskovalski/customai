@@ -20,7 +20,7 @@ const PROVIDER_KEY_MAP: Record<string, string> = {
 
 function isRetryableError(err: unknown): boolean {
   const status = (err as { response?: { status?: number } })?.response?.status;
-  if (status !== undefined && status >= 500) return true;
+  if (status !== undefined && (status === 429 || status >= 500)) return true;
   const code = (err as { code?: string })?.code;
   return code === 'ECONNABORTED' || code === 'ETIMEDOUT' || code === 'ECONNREFUSED' || code === 'ENOTFOUND';
 }
@@ -56,7 +56,7 @@ export function createLLMClient(options: LLMClientOptions = {}) {
         lastError = err;
         const status = (err as { response?: { status?: number } })?.response?.status;
         const code = (err as { code?: string })?.code;
-        if (!isRetryableError(err)) throw err; // 4xx, bad key, invalid request: do not retry
+        if (!isRetryableError(err)) throw err; // other 4xx (bad key, invalid request): do not retry; 429 fails over
         console.warn(`[LLM] Engine "${engine}" failed (${status ?? code ?? 'error'}), trying next provider...`);
       }
     }

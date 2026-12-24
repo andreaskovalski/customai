@@ -2,6 +2,7 @@ import { Express, Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
 import { createLLMClient, listProviders } from '../../../core/llmClient';
+import { DEFAULT_ANTHROPIC_MODEL } from '../../../core/providers/anthropic';
 
 const BOTS_CONFIG_FILE = path.resolve(process.cwd(), 'bots.config.json');
 
@@ -342,7 +343,7 @@ export function registerAdminRoutes(app: Express): void {
     const MODEL_DEFAULT_MAP: Record<string, string> = {
       mistral: 'mistral-large-latest',
       openai: 'gpt-4o-mini',
-      anthropic: 'claude-3-5-sonnet-latest'
+      anthropic: DEFAULT_ANTHROPIC_MODEL
     };
     const activeEngine = String(process.env.LLM_ENGINE || 'mistral').toLowerCase();
     const available = listProviders().filter(
@@ -375,7 +376,7 @@ export function registerAdminRoutes(app: Express): void {
     const MODEL_DEFAULT_MAP: Record<string, string> = {
       mistral: 'mistral-large-latest',
       openai: 'gpt-4o-mini',
-      anthropic: 'claude-3-5-sonnet-latest'
+      anthropic: DEFAULT_ANTHROPIC_MODEL
     };
 
     const availableEngines = listProviders().filter(

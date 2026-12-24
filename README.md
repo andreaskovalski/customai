@@ -6,7 +6,7 @@ A provider-agnostic LLM assistant platform in TypeScript. One transport-agnostic
 
 ## Highlights
 
-- **Multi-provider LLM layer with automatic failover.** Mistral, OpenAI-compatible endpoints, Anthropic and Ollama behind one `LLMProvider` interface. If the primary engine returns 5xx or times out, the request falls through to any other provider with a configured key; client errors (4xx) are surfaced, not masked.
+- **Multi-provider LLM layer with automatic failover.** Mistral, OpenAI-compatible endpoints, Anthropic and Ollama behind one `LLMProvider` interface. If the primary engine returns 429 or 5xx, or times out, the request falls through to any other provider with a configured key; other client errors (4xx) are surfaced, not masked.
 - **Smart input pre-processing.** YouTube links become transcripts, "summarize this link" requests fetch and clean the full article (Readability), other links produce an OpenGraph preview, and PDF/DOCX uploads are parsed before the model sees them.
 - **OCR for photos and scanned PDFs** (tesseract.js, Russian / English / Polish), with PDF page rendering.
 - **Web search** through Brave Search with a 24h cache and country biasing.

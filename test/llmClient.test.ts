@@ -31,7 +31,15 @@ test('falls back to another configured provider on 5xx', async () => {
   assert.equal(client.getLastEngine(), 'openai');
 });
 
-test('does not fall back on 4xx errors', async () => {
+test('falls back to another configured provider on 429', async () => {
+  registerProvider(fake('mistral', async () => { throw { response: { status: 429 } }; }));
+  registerProvider(fake('openai', async () => 'from-openai'));
+  const client = createLLMClient({ engine: 'mistral' });
+  assert.equal(await client.callLLM(msgs), 'from-openai');
+  assert.equal(client.getLastEngine(), 'openai');
+});
+
+test('does not fall back on other 4xx errors', async () => {
   registerProvider(fake('mistral', async () => { throw { response: { status: 401 } }; }));
   registerProvider(fake('openai', async () => 'from-openai'));
   const client = createLLMClient({ engine: 'mistral' });

@@ -23,8 +23,7 @@
     "telegram-bot",
     "angular",
     "express",
-    "ocr",
-    "rag"
+    "ocr"
   ],
   "author": "Andrzej Kowalczuk",
   "license": "MIT",

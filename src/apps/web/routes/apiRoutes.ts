@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { COMMON_MESSAGES, WEB_MESSAGES } from '../../../config/prompts';
 import { createLLMClient } from '../../../core/llmClient';
+import { DEFAULT_ANTHROPIC_MODEL } from '../../../core/providers/anthropic';
 import { extractPdfText, recognizeImageText } from '../../../core/media';
 import { TextStore } from '../../../core/textStore';
 import { saveBufferToUploads } from '../../../core/uploads';
@@ -93,7 +94,7 @@ function getAvailableModelOptions(env: NodeJS.ProcessEnv = process.env): ModelOp
   }
 
   if (hasValue(env.ANTHROPIC_API_KEY)) {
-    const model = env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest';
+    const model = env.ANTHROPIC_MODEL || DEFAULT_ANTHROPIC_MODEL;
     options.push({ engine: 'anthropic', model, label: `Anthropic: ${model}` });
   }
 
