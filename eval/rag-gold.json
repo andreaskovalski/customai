@@ -1,0 +1,54 @@
+{
+  "documents": [
+    {
+      "source": "backups",
+      "text": "Backups run every night at 03:00 and are kept for fourteen days. Restoring a backup means copying the file back while the process is stopped."
+    },
+    {
+      "source": "restart",
+      "text": "To restart the worker, stop the bot process first, then start it again and watch the logs for the ready line. The web app restarts independently and does not drop Telegram sessions."
+    },
+    {
+      "source": "limits",
+      "text": "The API allows 120 requests per minute per IP address. Chat, upload and RAG endpoints are more expensive and allow 20 requests per minute."
+    },
+    {
+      "source": "access",
+      "text": "A superuser can edit bots, roles and prompt profiles. A regular user can only chat. Access tokens are rotated every ninety days."
+    },
+    {
+      "source": "logs",
+      "text": "Logs of the bot process are rotated weekly. Old logs are compressed and removed after a month."
+    },
+    {
+      "source": "ocr",
+      "text": "Photos and scanned PDF files go through OCR. Russian, English and Polish are recognised."
+    },
+    {
+      "source": "search",
+      "text": "Web search results are cached for 24 hours. The country setting shifts results towards local sites."
+    },
+    {
+      "source": "engines",
+      "text": "If the primary engine times out, the request goes to the next provider that has a key."
+    },
+    {
+      "source": "uploads",
+      "text": "PDF and DOCX uploads are parsed before the model sees them. Larger files are rejected."
+    },
+    {
+      "source": "telegram",
+      "text": "Each Telegram bot has its own users, modules and storage. Bots are described in one JSON file."
+    }
+  ],
+  "cases": [
+    { "id": "backup-time", "question": "When do backups run?", "evidence": "every night at 03:00", "expect": ["03:00"] },
+    { "id": "backup-retention", "question": "How long are backups kept?", "evidence": "kept for fourteen days", "expect": ["fourteen"] },
+    { "id": "restart-order", "question": "What do I stop first to restart the worker?", "evidence": "stop the bot process first", "expect": ["bot process"] },
+    { "id": "limit-chat", "question": "How many chat requests per minute are allowed?", "evidence": "allow 20 requests per minute", "expect": ["20"] },
+    { "id": "token-rotation", "question": "How often are access tokens rotated?", "evidence": "rotated every ninety days", "expect": ["ninety"] },
+    { "id": "paraphrase-permissions", "question": "Who may change what a bot is told to do?", "evidence": "A superuser can edit bots", "expect": ["superuser"] },
+    { "id": "absent-unrelated", "question": "What is the capital of France?" },
+    { "id": "absent-close", "question": "Where are the backups stored?" }
+  ]
+}

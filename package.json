@@ -16,7 +16,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "start:web:dist": "npm run build && node dist/server.js",
     "test": "tsx --test test/*.test.ts",
-    "rag:demo": "tsx scripts/rag-demo.ts"
+    "rag:demo": "tsx scripts/rag-demo.ts",
+    "rag:eval": "tsx scripts/rag-eval.ts"
   },
   "keywords": [
     "llm",

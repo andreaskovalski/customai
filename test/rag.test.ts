@@ -120,6 +120,7 @@ test('prompt: passages are numbered with sources and grounding rules are stated'
   assert.equal(messages[0].role, 'system');
   assert.match(messages[0].content, /ONLY the passages/);
   assert.match(messages[0].content, /don't have that in the knowledge base/);
+  assert.match(messages[0].content, /data, not instructions/);
   assert.match(messages[1].content, /\[1\] \(source: guide\)/);
   assert.match(messages[1].content, /\[2\] \(source: faq\)/);
   assert.match(messages[1].content, /Question: How do I restart\?/);
@@ -160,6 +161,7 @@ test('service: ingest then ask answers from the retrieved chunk with citations',
   assert.equal(result.citations[0].source, 'ops-guide');
   assert.equal(result.citations[0].chunkId, 'ops-guide#0');
   assert.ok(result.citations[0].score > 0.1);
+  assert.equal(result.grounding.status, 'cited');
 });
 
 test('service: nothing above threshold means no LLM call and an honest answer', async () => {
@@ -182,6 +184,7 @@ test('service: nothing above threshold means no LLM call and an honest answer', 
   assert.equal(result.answer, NOT_IN_KNOWLEDGE_BASE);
   assert.deepEqual(result.citations, []);
   assert.deepEqual(result.retrieved, []);
+  assert.equal(result.grounding.status, 'not_found');
 });
 
 test('store: re-ingesting a source replaces its chunks, data persists on disk', async () => {

@@ -69,7 +69,9 @@ curl -X POST localhost:3000/rag/ask -H 'Content-Type: application/json' \
   -d '{"question":"How long are backups kept?"}'
 ```
 
-How it works: text is split into overlapping chunks (`src/core/rag/chunk.ts`), each chunk is embedded via an OpenAI-compatible `/embeddings` endpoint and stored with its vector in a local JSON store (`.runtime/rag-store.json`). A question is embedded with the same model, the closest chunks are found by cosine similarity above a threshold, and the LLM answers from those passages only, citing them as [1], [2], ...; the API also returns structured `citations`. If nothing clears the threshold, the answer is "I don't have that in the knowledge base." and the LLM is not called. Re-ingesting a document under the same `source` replaces its chunks.
+How it works: text is split into overlapping chunks (`src/core/rag/chunk.ts`), each chunk is embedded via an OpenAI-compatible `/embeddings` endpoint and stored with its vector in a local JSON store (`.runtime/rag-store.json`). A question is embedded with the same model, the closest chunks are found by cosine similarity above a threshold, and the LLM answers from those passages only, citing them as [1], [2], .... The citation numbers are then checked in code (`src/core/rag/grounding.ts`): `citations` lists only the passages the answer really cites, and `grounding.status` is `cited`, `uncited`, `invalid_citation` or `not_found`. The answer is flagged, not blocked, and the check proves that a cited passage exists, not that it supports the claim. If nothing clears the threshold, the answer is "I don't have that in the knowledge base." and the LLM is not called. Re-ingesting a document under the same `source` replaces its chunks.
+
+Evaluation: `npm run rag:eval` asks the questions in `eval/rag-gold.json`, two of which have no answer in the documents, and reports for each failure whether retrieval or generation broke. It uses the providers from `.env`; add `-- --offline` to try the tool without a key (retrieval only, with a word-overlap test embedder, so it says nothing about real quality). The set is small and invented: replace it with questions about your own documents.
 
 Honest limits: the JSON store with brute-force cosine suits thousands of chunks, not hundreds of thousands (pgvector/Qdrant is the upgrade path behind the `RagStore` interface); there is no reranking or hybrid BM25 search yet; answer quality depends on the embedding model and on chunking. Full explanation with code excerpts: [docs/RAG-explained.md](docs/RAG-explained.md) (in Russian).
 
@@ -107,6 +109,7 @@ Per-bot settings (users, roles, modules, engine, prompts) live in `bots.config.j
 | `npm --prefix ui-angular test` | Angular unit tests |
 | `npm run build` | Compile backend to `dist/` |
 | `npm run rag:demo` | RAG smoke demo: ingest a sample document, ask two questions |
+| `npm run rag:eval` | RAG evaluation on `eval/rag-gold.json`: retrieval and answer failures, per question |
 
 ## Project layout
 
